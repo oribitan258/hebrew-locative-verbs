@@ -2921,6 +2921,8 @@ Design: [m6_design.md](m6_design.md).
       ("pdftoppm is not installed"). The file exists, but the tool cannot show it. Open it in Edge, or extract the
       text with PyMuPDF.
     - Her M14 sync (item 8) brings all four PDFs.
+  - **Item 8 met (2026-12-01):** record commit `0ad9ea3`. Ori and Efrat both report HEAD = `origin/main` = `0ad9ea3`,
+    no tracked changes, local tags = remote tags, and all four review PDFs present at the expected sizes.
 
 ### D-084 · The final submission package (§9–§10): a separate, clean, compact package; requirement recorded, cleanup deferred (2026-12-01) · accepted (Ori)
 - *Why.* The repository holds the full working record: internal workflow documents, the stage tracker, the

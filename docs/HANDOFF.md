@@ -13,8 +13,7 @@
   - **Squash-merged by Ori as `0c44175`** (tree = the reviewed commit).
     - `src/` / `config/` = `s56-v1`; `annotation/`, `tests/` and every §5 file unchanged.
     - Fast suite passed. Record commit pushed (`main` only, no tag).
-  - **M14** sent. Efrat syncs (`git switch main`, `git pull --ff-only`, `git branch -D section6`); both computers
-    then verify HEAD = `origin/main` and tags = remote tags.
+  - **M14** sent; record commit `0ad9ea3`. **Final sync verified (2026-12-01):** Ori and Efrat both at `0ad9ea3` = `origin/main`, tracked trees clean, tags = remote, all four review PDFs present.
   - **The §5 PDFs "missing" on Efrat's side** were her D-083 tag-pinned checkout (the PDFs came after `s56-v1`), not
     a sync gap. Claude Code also cannot render PDFs on Windows without poppler.
   - **Deliverables now in git:**

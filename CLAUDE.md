@@ -167,7 +167,7 @@ completeness. Local docs commit; no push, no tag.
 - **2026-12-01: E-done DONE = ★ §6 COMPLETE** (D-083 addendum).
   - PR #1 (`efratbou:section6`, `68172d5`) passed every check (hygiene, manifests, chapter QC, PDFs).
   - Ori squash-merged it as `0c44175` (tree = the reviewed commit; `src/` / `config/` = `s56-v1`; §5 unchanged).
-  - The record commit is pushed (`main` only); M14 was sent; Efrat syncs and both verify.
+  - The record commit `0ad9ea3` is pushed (`main` only); M14 was sent. **Final sync verified (2026-12-01):** Ori and Efrat both at `0ad9ea3` = `origin/main`, tracked trees clean, tags = remote, all four review PDFs present.
   - The §5 PDFs Efrat "could not see" were her tag-pinned checkout, not a sync gap.
   - **D-084:** the final submission (§9–§10) = a separate, clean, compact package built from the repo (no internal
     workflow docs, abandoned experiments, temporary or duplicate files, prompts or agent logs; AI disclosure and
