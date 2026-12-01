@@ -1,9 +1,37 @@
-# Session Handoff: stage 3 — G7 DONE (D-082): R2 released as tag `s56-v1` (pushed) → Efrat E7–E12; §5 COMPLETE (D-081); next: WAIT for Efrat's §6 delivery; D4 / old EA paused
+# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; next: WAIT for Ori's opening of §1 / §7–§10; D4 / old EA paused
 
 ## ★ CURRENT POSITION (read first; updated by every `end-of-session`)
 
 - **The ordered workflow is [STAGES.md](STAGES.md).** Every session: `start` (STAGES.md §1) → one stage →
   `end-of-session` (STAGES.md §2: CONTINUE / SEND TO PARTNER / WAIT).
+- **2026-12-01: E-done DONE → ★ §6 COMPLETE** (D-083 addendum E-done).
+  - Efrat's pull request #1 (`efratbou:section6`, `68172d5`) passed Ori's merge check:
+    - hygiene PASS, control 10 / 10, 72 added files, all permitted;
+    - E8 / E9 manifests = the §6 announcement (`f0f8b71` / `s56-v1`, clean);
+    - `RESTRICTED_DATA.json` backup sha256 `e5ec1129…dc54` = M13;
+    - chapter QC OK; PDFs checked.
+  - **Squash-merged by Ori as `0c44175`** (tree = the reviewed commit).
+    - `src/` / `config/` = `s56-v1`; `annotation/`, `tests/` and every §5 file unchanged.
+    - Fast suite passed. Record commit pushed (`main` only, no tag).
+  - **M14** sent. Efrat syncs (`git switch main`, `git pull --ff-only`, `git branch -D section6`); both computers
+    then verify HEAD = `origin/main` and tags = remote tags.
+  - **The §5 PDFs "missing" on Efrat's side** were her D-083 tag-pinned checkout (the PDFs came after `s56-v1`), not
+    a sync gap. Claude Code also cannot render PDFs on Windows without poppler.
+  - **Deliverables now in git:**
+    - [SECTION_5.md](SECTION_5.md) + [supplement](SECTION_5_SUPPLEMENT.md) + [pdf/SECTION_5.pdf](pdf/SECTION_5.pdf),
+      [pdf/SECTION_5_SUPPLEMENT.pdf](pdf/SECTION_5_SUPPLEMENT.pdf);
+    - [SECTION_6.md](SECTION_6.md) + [supplement](SECTION_6_SUPPLEMENT.md) + [pdf/SECTION_6.pdf](pdf/SECTION_6.pdf),
+      [pdf/SECTION_6_SUPPLEMENT.pdf](pdf/SECTION_6_SUPPLEMENT.pdf);
+    - `results/loc/section5*/`, `results/s6/`.
+  - **Restricted §6 data:** Efrat's private backup, available on request.
+  - **D-084 (Ori): the final submission package** (§9–§10) is a separate, clean, compact package built from the repo:
+    - in: report, research code, dependencies, cited results, reproduction instructions, AI disclosure;
+    - out: internal workflow docs, abandoned experiments, temporary or duplicate files, prompts and agent logs.
+
+    No cleanup now.
+  - Known tool issues recorded, not fixed (STAGES §9 B9).
+  - **Next for Ori: WAIT.** No new research section without Ori's opening (§1, §7, §8, §9, §10). D4 and the old EA
+    stay paused.
 - **D-083 (2026-12-01; approved by Ori): how §6 ends.**
   - Efrat owns all of §6: the computations, statistics, tables, figures, analysis, the Hebrew chapter
     `docs/SECTION_6.md` (+ supplement) and its review PDFs, with the §5 conventions.
@@ -24,7 +52,7 @@
     - `scripts/publication_hygiene.py`: tested FAIL on planted violations and PASS on `s56-v1..origin/main`;
       control 10 / 10.
     - `scripts/review_pdf.py`: rebuilds the §5 PDFs pixel-identical.
-  - **Next for Ori: WAIT** for M13 (the pull request).
+  - *(Done: M13 arrived and E-done passed, see above.)*
 - **Review PDFs of §5 (2026-11-29; approved by Ori):** [pdf/SECTION_5.pdf](pdf/SECTION_5.pdf) (11 pages) and
   [pdf/SECTION_5_SUPPLEMENT.pdf](pdf/SECTION_5_SUPPLEMENT.pdf) (22 pages), commit `18d0f24`, pushed (`main` only).
   - Review copies only: the Markdown files stay authoritative; final report formatting is §9 (D-081).

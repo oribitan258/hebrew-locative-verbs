@@ -2873,3 +2873,80 @@ Design: [m6_design.md](m6_design.md).
     protocol; the D-082 docs-only-descendant rule;
   - §5 COMPLETE: `SECTION_5*.md`, `results/loc/section5*/`, `docs/pdf/SECTION_5*.pdf`;
   - **D4 and the old EA stay paused**; EN stays optional; Adi has no §5 role (D-079).
+- *Addendum E-done (2026-12-01): ★ §6 COMPLETE.*
+  - **M13:** pull request #1 from `efratbou:section6`, commit `68172d5`, one commit whose parent is `254751a` (then
+    `origin/main`). Backup `efrat-s6-restricted-20261201.zip`, 7,698,158 bytes, 4,612 files, sha256
+    `e5ec11290b4865a995010536968e1f0cb18083128a5ce76cd3d663ca9ac0dc54`.
+  - **Ori's merge check (item 7; read-only, no data handled, nothing recomputed): all PASS.**
+    1. **Hygiene.** `publication_hygiene.py --range origin/main..68172d5 --profile s6` on Ori's `data/units`:
+       - **PASS**: 72 paths, all added, all in the permitted paths, largest 1.83 MB;
+       - 7,728 Hebrew 8-grams, positive control 10 / 10;
+       - only her noreply email.
+    2. **Provenance.**
+       - **E8 manifests:** `git_commit` `f0f8b71`, `git_tag` `s56-v1`, `dirty` false, `dev_override` false. The ids,
+         counts and the three `classes-R0` parquet sha256 values = the §6 announcement of 2026-11-28.
+       - **E9:** the draws `modern-review-9db391c893` / `modern-template-f1a58cb0a3` and the jobs
+         `review-modern-91ce1bb5ed` / `template-modern-bf11721467`, with their `items_sha256` = the announcement.
+       - **`RESTRICTED_DATA.json`:** 19 jobs, ids and hashes only. The final-file sha256 of the 16 received jobs =
+         `FROZEN_SILVER.json`. The other 3 were never received: Delivery 8 (item 3) and the optional EN job
+         `noun-modern-r3`.
+    3. **Reading.**
+       - **The chapter:** `docs/SECTION_6.md` covers both project.pdf §6 bullets, the limitations (agreement with
+         the Modern test silver, 0.230 = G6) and the feedback to §5, and keeps the D-081 conventions.
+       - **Traceability:** `section6_qc.py --no-write` on the extracted tree: QC OK (386 tagged values, 0 errors,
+         0 untraced).
+       - **The PDFs (8 + 23 pages):** fonts embedded, no local path, footers = page numbers, the Markdown's words
+         and numbers all in the text layer; pages viewed.
+       - **The §5 copy:** `results/s6/evidence/evidence_sources/modern-test.score.json` = Ori's committed §5 copy
+         (`5438d717…`).
+  - **Squash merge** by Ori on GitHub: `0c44175`. Its tree = the reviewed `68172d5` (tree `b8b819c`). `src/` and
+    `config/` = `s56-v1`; `annotation/`, `tests/`, the §5 chapter, PDFs, scripts and `results/loc/` unchanged; fast
+    test suite passed on the merged `main`.
+  - **Non-blocking notes (no review comment; §5 and §6 not reopened):**
+    - In Table 6.5, the semantic field, path / mereological, manner and spatiality are "not determined"; they are
+      discussed only as interpretation. EFRAT §5.9(3) calls them a framework, not expected results.
+    - §6 feedback item 3 (`מוש.C`, `מלק.S`) is a suggestion only; §5 stays COMPLETE (D-078).
+  - **Known tool issues, recorded and not fixed:**
+    - `publication_hygiene.py` crashes when it prints its summary to a piped cp1252 console. The scan itself is
+      complete; run it with `PYTHONIOENCODING=utf-8`.
+    - `review_pdf.py`: Edge returns before the PDF is written, and a relative `--out` path fails. Efrat used an
+      absolute `--out` and a wrapper that waits for Edge.
+    - `gh repo fork <repo> --remote` is rejected by gh 2.106. Efrat added the `fork` remote by hand.
+  - **"Efrat cannot see the §5 PDFs": a checkout state, not a synchronization gap.**
+    - The PDFs came with `18d0f24` (2026-11-29), after `s56-v1` (`f0f8b71`). Item 4 kept her checkout at the tag
+      through E11, and `start` skipped the docs-only pull, so her working tree had no §5 PDFs during the §6 work.
+    - Her `section6` tree held both PDFs with the same blobs as `origin/main`. Before the merge, Ori's `main` =
+      `origin/main` = her fork's `main` = `254751a`, and local tags = remote tags.
+    - A second, independent cause: Claude Code's Read tool cannot render PDF pages on Windows without poppler
+      ("pdftoppm is not installed"). The file exists, but the tool cannot show it. Open it in Edge, or extract the
+      text with PyMuPDF.
+    - Her M14 sync (item 8) brings all four PDFs.
+
+### D-084 · The final submission package (§9–§10): a separate, clean, compact package; requirement recorded, cleanup deferred (2026-12-01) · accepted (Ori)
+- *Why.* The repository holds the full working record: internal workflow documents, the stage tracker, the
+  decisions log, abandoned or superseded experiments, silver prompts and protocols, and partner instructions. That
+  is right for reproducibility and team work, but it is not what a reader of the submission needs. project.pdf §10
+  asks for the report, the relevant data and the relevant code.
+- *Decision (Ori).*
+  1. **At the final submission stage (§9–§10), prepare a separate, clean, compact submission package.** It holds
+     exactly:
+     - the required academic report;
+     - the research code;
+     - its dependencies (lock file / requirements);
+     - the results the report cites;
+     - reproduction instructions.
+  2. **Left out of the package:**
+     - internal workflow documentation (stage tracker, handoffs, partner and session instructions, message
+       templates);
+     - abandoned or superseded experiments;
+     - temporary files and duplicate artefacts;
+     - prompts and agent logs.
+  3. **Kept in the package:**
+     - the required AI disclosure (D-061, D-081 item 4);
+     - scientific transparency: methods, status labels, SILVER = agreement, limitations;
+     - reproducibility: pinned code version, manifests and hashes, the commands that rebuild every cited table.
+  4. **The package is built from the repository, never by deleting from it.** The repository and its history stay
+     the complete record. No corpus text or restricted data enter the package (D-034, D-042, D-083 item 6).
+  5. **Not now.** No cleanup, selection or packaging before Ori opens §9–§10. The package's exact contents are
+     planned then (Plan Mode) and approved by Ori.
+- *Unchanged:* §5 and §6 COMPLETE; §1, §7, §8, §9 and §10 not opened; D4 and the old EA paused.

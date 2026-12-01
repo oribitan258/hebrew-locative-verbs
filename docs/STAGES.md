@@ -257,7 +257,19 @@ only orders the approved work, names who hands what to whom, and says when the n
       computers.
     - New report-only tools: `scripts/publication_hygiene.py`, `scripts/review_pdf.py`.
     - **Next for Ori: WAIT** for M13 (the pull request).
-- §6: Efrat has done EF, E3, E4, ES (parts 1 and 2), E5 and **E6** (deliveries 4–6 received 2026-11-24).
+  - **E-done DONE (2026-12-01; D-083 addendum): ★ §6 COMPLETE.**
+    - M13 = pull request #1 (`efratbou:section6`, `68172d5`). Ori's merge check, all PASS:
+      - hygiene PASS (control 10 / 10, 72 added files, all permitted);
+      - E8 / E9 manifests = the announcement (`f0f8b71`, `s56-v1`, clean);
+      - `RESTRICTED_DATA.json` = M13's backup sha256 `e5ec1129…dc54`;
+      - chapter QC OK; PDFs checked.
+    - Squash-merged by Ori → `0c44175`, tree = the reviewed commit. `src/` / `config/` = `s56-v1`; §5 unchanged.
+    - Record commit pushed (`main` only, no tag); **M14** sent to Efrat; both computers verify the sync (D-083 item
+      8).
+    - **D-084:** the final submission package (§9–§10) is a separate, clean, compact package built from the repo.
+      It is recorded now and **not** started.
+    - **Next for Ori: WAIT.** §1, §7, §8, §9 and §10 need Ori's opening. D4 and the old EA stay paused.
+- §6: **COMPLETE (2026-12-01, E-done; merge `0c44175`).** Earlier: Efrat has done EF, E3, E4, ES (parts 1 and 2), E5 and **E6** (deliveries 4–6 received 2026-11-24).
   **`s56-v1` is released (2026-11-28): her next stage is E7** (the §6 announcement), then E8–E12. **The Mikra audit draw was delivered (`data/outbox/ori-g6/`, M9),
   but EA is ON HOLD (D-076) until Ori decides after D2.** Her progress is in her `STATE.md`.
   - **D3c (2026-11-24): the Modern nouns-r3 list goes to her (`data/outbox/ori-d3c/`, M11) → stage EN (`noun-modern-r3`,
@@ -404,7 +416,7 @@ centrally).
 | **E12** | E11 | §9.3 step 6 (D-083): the fast-forward pull; the review PDFs (`scripts/review_pdf.py`); the private backup + `results/s6/RESTRICTED_DATA.json`; branch `section6`; **hygiene PASS before any push**; fork; one pull request to `main` | `review_pdf.py` "CHECKS OK"; `publication_hygiene.py --profile s6` PASS; `tests/test_repo_hygiene.py`; backup reopened and its sha256 checked | **SEND TO PARTNER** (§8 M13: the pull request link) | WAIT: Ori's merge check |
 | **EN** | Ori's D3c folder (`ori-d3c`, §8 M11; D-077) | No `git` step (the pin `s56-r1.3` is unchanged): check `D3C.json` (sha256 of `nouns_to_label.csv`); place the list at `data/loc/nouns/modern/modern-nouns-r3-74940f4a88/`; `loc silver create --task noun --corpus modern --list <that folder>/nouns_to_label.csv` → `noun-modern-r3` (2,000 items, `items_sha256` = `D3C.json`) → `step` until `finalized` → `deliver` | `items_sha256` = Ori's; QC; frozen | **SEND TO PARTNER** (M2) | Back to the current stage (EA stays on hold) |
 | **EA** | An audit draw folder from Ori (§8 M9; Mikra after G6; *no draw at O5, D-080*; on hold, D-076 / D-078) | Class / identity audit (EFRAT §5.5, §5.6; D-065): `loc silver create --task instances --purpose audit --ids <folder> --source package --package <package>` → `step` until `finalized` → `deliver` | `items_sha256` = Ori's; QC; frozen | **SEND TO PARTNER** (M2) | Back to the current stage |
-| **E-done** | E12's pull request (M13) | **Ori's merge check (D-083 item 7; no data handled, nothing recomputed):** (1) `git fetch origin pull/<n>/head:pr-s6`; `uv run python scripts/publication_hygiene.py --range origin/main..pr-s6 --profile s6` → PASS; (2) the committed manifests: `git_commit` `f0f8b71` (or a D-082 docs-only descendant), `dirty` false, the E8 ids / counts / `classes-R0` hashes and the E9 job ids / `items_sha256` = the §6 announcement; (3) reading `SECTION_6.md` + the PDFs for the §5 conventions. A finding → a review comment, fixed on her branch. Then **squash merge**, `git pull --ff-only`, a docs-only record commit, push, M14; both computers then verify the sync (D-083 item 8) | Ori's acceptance (★) = the merge | **§6 COMPLETE** | — |
+| **E-done** | E12's pull request (M13) | **Ori's merge check (D-083 item 7; no data handled, nothing recomputed):** (1) `git fetch origin pull/<n>/head:pr-s6`; `uv run python scripts/publication_hygiene.py --range origin/main..pr-s6 --profile s6` → PASS; (2) the committed manifests: `git_commit` `f0f8b71` (or a D-082 docs-only descendant), `dirty` false, the E8 ids / counts / `classes-R0` hashes and the E9 job ids / `items_sha256` = the §6 announcement; (3) reading `SECTION_6.md` + the PDFs for the §5 conventions. A finding → a review comment, fixed on her branch. Then **squash merge**, `git pull --ff-only`, a docs-only record commit, push, M14; both computers then verify the sync (D-083 item 8) | Ori's acceptance (★) = the merge | **§6 COMPLETE** | — **done 2026-12-01** (D-083 addendum: all checks PASS; PR #1 squash-merged as `0c44175`; M14) |
 
 **§6 depends on §5 only through releases:** `s56-r1.1` (now), `s56-r1.2` (the D-062 noun-ID fix), `s56-r1.2.1` (D-063 outages + D-064 checks), `s56-r1.3` (only
 if Ori requests a supplement), and
@@ -643,6 +655,18 @@ if Ori requests a supplement), and
     exact steps, the permitted files and the checks are in EFRAT §9.3 step 6 and §10. **Nothing is pushed anywhere
     before `publication_hygiene.py` reports PASS:** a pull request's commits stay on GitHub for good.
   - **Then:** Ori's merge check (E-done) → merge → M14 → you pull, and both computers verify that they are in sync.
+- **2026-12-01: E-done. Your pull request #1 is merged (`0c44175`); §6 is COMPLETE.** Every check passed (D-083
+  addendum E-done). Your D-083 tag pin ends now.
+  - Do the M14 sync (EFRAT §9.3 step 6.9):
+    1. `git switch main`
+    2. `git pull --ff-only`
+    3. `git branch -D section6`
+    4. check: HEAD = `origin/main`; no tracked changes; local tags = remote tags.
+  - After the sync, `docs/pdf/` holds all four review PDFs (§5 and §6). The §5 PDFs came after `s56-v1`, so your
+    tag-pinned checkout did not have them; this was not a sync fault.
+  - If Claude Code says it cannot render a PDF ("pdftoppm is not installed"), the file is fine: open it in Edge, or
+    extract its text with PyMuPDF.
+  - Keep your private backup; the fork may be deleted. No further §6 stage. EA stays on hold; EN stays optional.
 
 ## 7. Efrat's `STATE.md` (local: `data/outbox/efrat-s6/STATE.md`, never git)
 
@@ -732,5 +756,11 @@ Next: start → E<n+1>
 - B8 (D-083, information): Delivery 8 (`review-modern-91ce1bb5ed`, `template-modern-bf11721467`) followed the old E9
   announcement. It is not received (no stage R; Ori's code never reads these labels) and stays with Efrat as a second
   copy. The jobs' hashes reach git in `results/s6/RESTRICTED_DATA.json` with the pull request.
+- B9 (E-done, information; not fixed, D-083 addendum): `publication_hygiene.py` crashes printing its summary to a
+  piped cp1252 console (use `PYTHONIOENCODING=utf-8`); `review_pdf.py` needs an absolute `--out` and a wait for Edge
+  on some computers; `gh repo fork <repo> --remote` is rejected by gh 2.106 (add the remote by hand).
+- B10 (D-084): at §9–§10, a separate, clean, compact submission package (report, research code, dependencies, cited
+  results, reproduction instructions, AI disclosure), built from the repo without deleting from it. Not started; no
+  cleanup before Ori opens §9–§10.
 - B7 (O3, information): the historical `--exclude-typed` lists held 727 rows (Hazal 213, Medieval 199, Haskala 315;
   497 distinct lemmas), not the ~110 estimated in `S56_R1.md`; the pre-registered 85% cut was applied unchanged.

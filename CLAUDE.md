@@ -164,7 +164,16 @@ completeness. Local docs commit; no push, no tag.
   - E12 = one pull request from her fork, adding only new files, after a private backup of the restricted data and
     `scripts/publication_hygiene.py --profile s6` PASS.
   - E-done = Ori's light merge check (STAGES.md §4), then a squash merge and the sync of both computers.
-  - **Next for Ori: WAIT** for M13.
+- **2026-12-01: E-done DONE = ★ §6 COMPLETE** (D-083 addendum).
+  - PR #1 (`efratbou:section6`, `68172d5`) passed every check (hygiene, manifests, chapter QC, PDFs).
+  - Ori squash-merged it as `0c44175` (tree = the reviewed commit; `src/` / `config/` = `s56-v1`; §5 unchanged).
+  - The record commit is pushed (`main` only); M14 was sent; Efrat syncs and both verify.
+  - The §5 PDFs Efrat "could not see" were her tag-pinned checkout, not a sync gap.
+  - **D-084:** the final submission (§9–§10) = a separate, clean, compact package built from the repo (no internal
+    workflow docs, abandoned experiments, temporary or duplicate files, prompts or agent logs; AI disclosure and
+    reproducibility kept). **Not started; no cleanup now.**
+  - **Next for Ori: WAIT** for his opening of §1 / §7 / §8 / §9 / §10. D4 and EA stay paused. No new research
+    section without Ori.
 - **THE ORDERED WORKFLOW IS `docs/STAGES.md`** (both people, through §5 and §6 completion): every session starts with
   `start` (STAGES.md §1: sync, checks, the next eligible stage) and ends with `end-of-session` (STAGES.md §2: update
   the docs, then exactly one of CONTINUE / SEND TO PARTNER / WAIT). One stage per session. Plan files are not durable:
