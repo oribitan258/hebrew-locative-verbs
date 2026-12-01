@@ -1,0 +1,26 @@
+{
+ "dirty": false,
+ "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+ "git_tag": "s56-v1",
+ "inputs": {
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/classes-R0/verb_classes.parquet": "b6e0608f7022b746542646ad462b8bb2319c7c93fbd9c48f4552776d10a73083",
+  "results/loc/section5/mh_never_b.csv": "d0e6153f65849f110bf1feeb6af81f4371974385d09cfb296a5579af81b67e9a",
+  "results/loc/section5/mh_predictions.csv": "d7c2f273b16b4b4442d2cb0c65050b3852c0e485334533e3a1529112c5e6a6b9",
+  "results/loc/section5/verb_by_period.csv": "473465d6e0d6bbc5af7eabd5ccb041592680450dc5eeda79cde58ca19ec80748"
+ },
+ "label_source_note": "SILVER = AI labels (label_source = ai, D-061): agreement with SILVER, never accuracy",
+ "lexicon_sha256": "74940f4a88a9ac089b317d46689a0dc294f93ab335a91b846b2b520ea3a30074",
+ "outputs": {
+  "results/s6/eval/mh_never_b.csv": "8657d29d7bddd5623b9c3d82a07ac0b5eec788b96d8abaf998662b9cbb49b10a",
+  "results/s6/eval/mh_predictions.csv": "5044c01a2ffe16421fbb1c003b19fef85a5f62a2f8d82b3e21be93de8c721d1d",
+  "results/s6/eval/mh_vs_section5.csv": "dab790beba24034b16cb623fb7e25c9396186de23838bbbd2c6d1c4abc7c6a64",
+  "results/s6/eval/paper_confusion.csv": "15a8ab08c0273381f29ffe05f1cdeea41d169c9feb77df2745c9487e9389be3c",
+  "results/s6/eval/paper_prf.csv": "13fa44a4e472174227c089640198ca4f59ecd98f3706a497d67f69f443abcd5c",
+  "results/s6/eval/summary.json": "477886611cd5d63c9204b69e38b2408778109cce73c94641ce4b4fcb57ff89f7"
+ },
+ "primary": "unit / full / all / k = 1, comparable keys",
+ "private_outputs": {},
+ "script": "scripts/section6_eval.py",
+ "script_sha256": "331a0f454949aade6c4fe3669fc1648ec8e747d27ccdebafb231e1a3d8bd1eaf",
+ "what": "section6-eval-v1 (E10b)"
+}

@@ -1,0 +1,22 @@
+{
+ "dirty": false,
+ "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+ "git_tag": "s56-v1",
+ "inputs": {
+  "data/s6/both/review_rows.csv": "0ff8bf617371038b3fb6a07f763aecb1f08ebc846845615ef322f78857a809be",
+  "results/s6/both/summary.json": "8ee2ca3f3c7e60df1975e944ef1720e34dc93826bcc6d90810832376048a36b4"
+ },
+ "label_source_note": "SILVER = AI labels (label_source = ai, D-061): agreement with SILVER, never accuracy",
+ "outputs": {
+  "results/s6/characterize/screen/forms.csv": "76d109ad80e2417562b752eaa950e92ac547d494aebb37f4108d7df5990ca202",
+  "results/s6/characterize/screen/objects.csv": "dad129fcc720e4b165b66f58fc97b91d70d763b3bb14d9f464fe419ec5ecc096",
+  "results/s6/characterize/screen/preps.csv": "82a156020d11b86373d6eef801d3180dce19983e9fdfd9d3a119df2a1a9395ae",
+  "results/s6/characterize/screen/status.csv": "a25344bbe52a288d689c393e2c38928558ab79bbe39c6a012fff182ab017d669",
+  "results/s6/characterize/screen/summary.json": "67c120cdd5d6588897786786f9105b194ad850a70b14af5236a507e48d1ba449",
+  "results/s6/characterize/screen/voice_template.csv": "702c3461e16113621f0009d44ed5d44088cd333d94ce8f648aa2a3feb3f4ae56"
+ },
+ "private_outputs": {},
+ "script": "scripts/section6_screen.py",
+ "script_sha256": "44d1f7a98d1664bf9132dddca5e7f33de5b9ae4eb429ab205753b1eb19a682b0",
+ "what": "section6-screen-v1: artefact screen of the m = 1 units (E11, Ori's instruction)"
+}

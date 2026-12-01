@@ -1,0 +1,938 @@
+{
+  "methodology": "S56-v1",
+  "what": "Phase C draw: review ids (no labels)",
+  "created_utc": "2026-11-30T13:42:17+00:00",
+  "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+  "git_tag": "s56-v1",
+  "git_describe": "s56-v1",
+  "dirty": false,
+  "dev_override": false,
+  "source": {
+    "extract": "modern-all-verbs-66a5e7f8a7",
+    "variant": "R0"
+  },
+  "kind": "review",
+  "corpus": "modern",
+  "draw_id": "modern-review-9db391c893",
+  "draws_version": "draws-c0",
+  "salt": "S56-v1:modern:review:",
+  "n_items": 1000,
+  "items_sha256": "91ce1bb5edee23b57778456d63295dad326073460122bcc99e4a6738b75265fc",
+  "max_candidates": 100,
+  "per_pool": 5,
+  "n_candidates": 100,
+  "candidates": [
+    {
+      "unit": "unit:אמר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 589242
+    },
+    {
+      "unit": "unit:יש",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 418048
+    },
+    {
+      "unit": "unit:קיבל",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 288152
+    },
+    {
+      "unit": "unit:עשה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 266682
+    },
+    {
+      "unit": "unit:הגיע",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 244918
+    },
+    {
+      "unit": "unit:אין",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 239099
+    },
+    {
+      "unit": "unit:אפשר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 162838
+    },
+    {
+      "unit": "unit:היי",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 153812
+    },
+    {
+      "unit": "unit:רצה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 150409
+    },
+    {
+      "unit": "unit:ידע",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 142972
+    },
+    {
+      "unit": "unit:עמד",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 129594
+    },
+    {
+      "unit": "unit:נמצא",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 127827
+    },
+    {
+      "unit": "unit:ביקש",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 122368
+    },
+    {
+      "unit": "unit:ביצע",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 119876
+    },
+    {
+      "unit": "unit:החליט",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 114601
+    },
+    {
+      "unit": "unit:נראה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 111519
+    },
+    {
+      "unit": "unit:עלה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 108266
+    },
+    {
+      "unit": "unit:המשיך",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 107132
+    },
+    {
+      "unit": "unit:קיים",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 101882
+    },
+    {
+      "unit": "unit:בא",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 101734
+    },
+    {
+      "unit": "unit:ניסה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 100054
+    },
+    {
+      "unit": "unit:עבר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 99347
+    },
+    {
+      "unit": "unit:דיבר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 97926
+    },
+    {
+      "unit": "unit:קבע",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 95319
+    },
+    {
+      "unit": "unit:התחיל",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 90736
+    },
+    {
+      "unit": "unit:קרא",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 89322
+    },
+    {
+      "unit": "unit:יצא",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 87929
+    },
+    {
+      "unit": "unit:הצליח",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 87706
+    },
+    {
+      "unit": "unit:כתב",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 86251
+    },
+    {
+      "unit": "unit:דובר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 83766
+    },
+    {
+      "unit": "unit:הציע",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 82838
+    },
+    {
+      "unit": "unit:סיפר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 81255
+    },
+    {
+      "unit": "unit:חזר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 79851
+    },
+    {
+      "unit": "unit:הודיע",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 79200
+    },
+    {
+      "unit": "unit:פעל",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 78477
+    },
+    {
+      "unit": "unit:חשב",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 78371
+    },
+    {
+      "unit": "unit:ראה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 77919
+    },
+    {
+      "unit": "unit:ניהל",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 76251
+    },
+    {
+      "unit": "unit:זכה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 75602
+    },
+    {
+      "unit": "unit:הראה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 75321
+    },
+    {
+      "unit": "unit:כלל",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 75085
+    },
+    {
+      "unit": "unit:נכנס",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 72863
+    },
+    {
+      "unit": "unit:דרש",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 72461
+    },
+    {
+      "unit": "unit:פגע",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 70768
+    },
+    {
+      "unit": "unit:החל",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 70446
+    },
+    {
+      "unit": "unit:גרם",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 69013
+    },
+    {
+      "unit": "unit:שילם",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 69005
+    },
+    {
+      "unit": "unit:ירד",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 66707
+    },
+    {
+      "unit": "unit:ציין",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 66691
+    },
+    {
+      "unit": "unit:רשם",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 66534
+    },
+    {
+      "unit": "unit:פתח",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 66108
+    },
+    {
+      "unit": "unit:הוסיף",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 65868
+    },
+    {
+      "unit": "unit:גילה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 65803
+    },
+    {
+      "unit": "unit:שמע",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 64578
+    },
+    {
+      "unit": "unit:הפך",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 63705
+    },
+    {
+      "unit": "unit:סיים",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 62682
+    },
+    {
+      "unit": "unit:אישר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 60506
+    },
+    {
+      "unit": "unit:פרסם",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 60251
+    },
+    {
+      "unit": "unit:עבד",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 58693
+    },
+    {
+      "unit": "unit:שינה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 58598
+    },
+    {
+      "unit": "unit:מסר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 58270
+    },
+    {
+      "unit": "unit:יצר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 56821
+    },
+    {
+      "unit": "unit:הוביל",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 54858
+    },
+    {
+      "unit": "unit:נשאר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 54551
+    },
+    {
+      "unit": "unit:מכר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 54012
+    },
+    {
+      "unit": "unit:השתתף",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 53757
+    },
+    {
+      "unit": "unit:הבין",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 53277
+    },
+    {
+      "unit": "unit:בחר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 52460
+    },
+    {
+      "unit": "unit:חייב",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 52382
+    },
+    {
+      "unit": "unit:הסביר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 52155
+    },
+    {
+      "unit": "unit:העריך",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 52054
+    },
+    {
+      "unit": "unit:שאל",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 51306
+    },
+    {
+      "unit": "unit:ערך",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 51121
+    },
+    {
+      "unit": "unit:הרג",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 51007
+    },
+    {
+      "unit": "unit:רכש",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 50983
+    },
+    {
+      "unit": "unit:החזיק",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 50598
+    },
+    {
+      "unit": "unit:שימש",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 50424
+    },
+    {
+      "unit": "unit:הכיר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 46289
+    },
+    {
+      "unit": "unit:צירף",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 46214
+    },
+    {
+      "unit": "unit:הצביע",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 46186
+    },
+    {
+      "unit": "unit:פגש",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 44910
+    },
+    {
+      "unit": "unit:העניק",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 44290
+    },
+    {
+      "unit": "unit:פיתח",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 43939
+    },
+    {
+      "unit": "unit:הבטיח",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 43796
+    },
+    {
+      "unit": "unit:הסכים",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 43410
+    },
+    {
+      "unit": "unit:עסק",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 43395
+    },
+    {
+      "unit": "unit:סיפק",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 43384
+    },
+    {
+      "unit": "unit:הופיע",
+      "sources": [
+        "a_and_b",
+        "swap"
+      ],
+      "n_tokens": 42971
+    },
+    {
+      "unit": "unit:צריך",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 42271
+    },
+    {
+      "unit": "unit:השתמש",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 41261
+    },
+    {
+      "unit": "unit:דחה",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 41112
+    },
+    {
+      "unit": "unit:שיחק",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 40946
+    },
+    {
+      "unit": "unit:ניצח",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 40651
+    },
+    {
+      "unit": "unit:הרגיש",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 39989
+    },
+    {
+      "unit": "unit:הזכיר",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 39566
+    },
+    {
+      "unit": "unit:התכוון",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 39539
+    },
+    {
+      "unit": "unit:השיג",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 39289
+    },
+    {
+      "unit": "unit:חי",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 39025
+    },
+    {
+      "unit": "unit:השקיע",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 38659
+    },
+    {
+      "unit": "unit:התייחס",
+      "sources": [
+        "a_and_b",
+        "signatures",
+        "swap"
+      ],
+      "n_tokens": 38330
+    }
+  ],
+  "versions": {
+    "python": "3.12.0",
+    "pyarrow": "25.0.1",
+    "duckdb": "2.0.0",
+    "pyyaml": "6.0.3",
+    "pandas": "3.0.2"
+  },
+  "files": {
+    "ids.csv": {
+      "sha256": "0d687ed9c285b952ea26697058770d2d51a66fae7d2617d9dda82284488b68cd",
+      "bytes": 77010
+    }
+  }
+}

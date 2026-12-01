@@ -1,0 +1,61 @@
+{
+ "confirmed_m1": [
+  "unit:בא",
+  "unit:יצא",
+  "unit:זכה",
+  "unit:נכנס"
+ ],
+ "note": "agreement with SILVER, never accuracy; judgment dimensions not determined (no SILVER job)",
+ "reviewed_units": 100,
+ "template_check": {
+  "agree": 124,
+  "agree_share": 0.9323,
+  "comparable": 133,
+  "lemmas": 200,
+  "mapping": "hebloc.loc.units.TEMPLATE_OF_BINYAN (qal, nifal -> Simple; piel, pual, hitpael -> Intensive; hifil, hofal -> Causative); a multi-value proxy agrees if any value matches",
+  "proxy_unknown": 56,
+  "silver_not_a_verb": 11,
+  "silver_unclear": 17,
+  "single_value_proxy": {
+   "agree": 111,
+   "agree_share": 0.925,
+   "comparable": 120
+  }
+ },
+ "template_job": {
+  "final_sha256": "f6411ea40e54bcb5b8fbd9328933cfe9a023d42e52f7f1323bb9b2447bccc8c1",
+  "frozen_json_sha256": "a9c494aff116dd7b98b18314973243dc56330819c2f0fac4b751ecb855f94caa",
+  "items_sha256": null,
+  "job_id": "template-modern-bf11721467",
+  "label_source": "ai",
+  "qc": {
+   "abstained_unclear": 16,
+   "final_sha256": "f6411ea40e54bcb5b8fbd9328933cfe9a023d42e52f7f1323bb9b2447bccc8c1",
+   "kappa_template": {
+    "ci95": [
+     0.949,
+     0.9938
+    ],
+    "kappa": 0.9747,
+    "n": 200
+   },
+   "label_source": "ai",
+   "n_items": 200,
+   "no_valid_label": 0,
+   "qc_id": "template-modern-bf11721467-6662685c4208",
+   "stops": [],
+   "templates": {
+    "Causative": 21,
+    "Hitpael": 18,
+    "Hufal": 14,
+    "Intensive": 33,
+    "Nifal": 7,
+    "Pual": 7,
+    "Simple": 72,
+    "not_a_verb": 11,
+    "unclear": 17
+   },
+   "use": "the §6 template-proxy check (EFRAT §5.9(3)); SILVER, never validation"
+  }
+ }
+}

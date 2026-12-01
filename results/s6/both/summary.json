@@ -1,0 +1,92 @@
+{
+ "agreement_r0_decided": {
+  "agree": 95,
+  "by_outcome": {
+   "A": {
+    "agree": 88,
+    "n": 426,
+    "share": 0.2066
+   },
+   "B": {
+    "agree": 7,
+    "n": 423,
+    "share": 0.0165
+   }
+  },
+  "items": 849,
+  "note": "R0 outcome A / B vs the SILVER decision on target, non-abstained items; the draw is stratified by R0 outcome: agreement with SILVER, not accuracy, and not a corpus-wide rate",
+  "share": 0.1119
+ },
+ "candidates": 7573,
+ "confirmed_m1": [
+  "unit:בא",
+  "unit:יצא",
+  "unit:זכה",
+  "unit:נכנס"
+ ],
+ "confirmed_m2": [
+  "unit:יצא"
+ ],
+ "job": {
+  "abstention_share": 0.03,
+  "final_sha256": "24acd82a61f183a1d515168dfd76f63af1aff03fd2173eee732035af344122f6",
+  "frozen_json_sha256": "9f49e4f74d86db5ccfd6ac1b788d4cc241221f6c58abc834b64526be71e1c5d7",
+  "items_sha256": null,
+  "job_id": "review-modern-91ce1bb5ed",
+  "kappa_first_run": {
+   "frame": {
+    "ci95": [
+     0.8738,
+     0.9276
+    ],
+    "kappa": 0.9021,
+    "n": 989
+   },
+   "is_target_verb": {
+    "ci95": [
+     0.9153,
+     0.9733
+    ],
+    "kappa": 0.9454,
+    "n": 989
+   },
+   "locative": {
+    "ci95": [
+     0.8248,
+     0.8874
+    ],
+    "kappa": 0.856,
+    "n": 989
+   }
+  },
+  "label_source": "ai",
+  "status": {
+   "abstained": 11,
+   "adjudicated": 61,
+   "agreed": 816,
+   "agreed_ctx": 112
+  },
+  "stops": []
+ },
+ "reviewed_items": 1000,
+ "reviewed_units": 100,
+ "rule": "usable = is_target_verb Y, locative Y, not abstained; CONFIRMED iff >= m Frame A and >= m Frame B (m = 1 exploratory primary; m = 2 sensitivity); fixed before any label was read",
+ "silver_decisions": {
+  "A": 160,
+  "ABSTAINED": 28,
+  "AMBIGUOUS": 2,
+  "B": 7,
+  "NON_LOCATIVE": 680,
+  "NOT_TARGET": 123
+ },
+ "verdict_m1": {
+  "CONFIRMED": 4,
+  "NOT_CONFIRMED": 28,
+  "UNDECIDED": 68
+ },
+ "verdict_m2": {
+  "CONFIRMED": 1,
+  "NOT_CONFIRMED": 31,
+  "UNDECIDED": 68
+ }
+}

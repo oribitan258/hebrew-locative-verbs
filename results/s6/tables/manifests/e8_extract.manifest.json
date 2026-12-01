@@ -1,0 +1,559 @@
+{
+  "methodology": "S56-v1",
+  "what": "extractor output (all-verbs): instances + arguments",
+  "created_utc": "2026-11-30T11:02:17+00:00",
+  "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+  "git_tag": "s56-v1",
+  "git_describe": "s56-v1",
+  "dirty": false,
+  "dev_override": false,
+  "source": {
+    "kind": "package",
+    "package": "C:\\hebloc\\hebloc-analysis-pack",
+    "verification_sha256": "932ae6f9f6d66365377b24669edc8879297d30213e61ccb4955015c953bc38f7"
+  },
+  "corpus": "modern",
+  "mode": "all-verbs",
+  "output_id": "modern-all-verbs-66a5e7f8a7",
+  "extract_version": "extract-r2.0",
+  "lexicon_sha256": "74940f4a88a9ac089b317d46689a0dc294f93ab335a91b846b2b520ea3a30074",
+  "forms_rule": "forms-v3",
+  "units": {
+    "version": "vunit-v1",
+    "units_sha256": "37837aab80d1aa4b9c2ce69856a4a5e72ed73ab31ecc465a6431ae6d58511c0b",
+    "audit": "passed",
+    "auto_links_in_force": true,
+    "allow_unaudited": false,
+    "n_reviewed_accept": 1440
+  },
+  "functions": {
+    "function_sha256": "8bd81ac16ddd3bbb69b1a84ed3b00058f8cd5f5d94c9224eda49b37dcb9b96e3",
+    "status": "approved",
+    "n_listed": 16,
+    "pending": [],
+    "not_listed": [
+      "נראה"
+    ]
+  },
+  "scope": {
+    "runs": [
+      "base-topk-v1__modern-a7",
+      "base-topk-v1__modern-blogs",
+      "base-topk-v1__modern-haaretz-b00",
+      "base-topk-v1__modern-haaretz-b01",
+      "base-topk-v1__modern-haaretz-b02",
+      "base-topk-v1__modern-haaretz-b03",
+      "base-topk-v1__modern-haaretz-b04",
+      "base-topk-v1__modern-haaretz-b05",
+      "base-topk-v1__modern-haaretz-b06",
+      "base-topk-v1__modern-haaretz-b07",
+      "base-topk-v1__modern-haaretz-b08",
+      "base-topk-v1__modern-haaretz-b09",
+      "base-topk-v1__modern-haaretz-b10",
+      "base-topk-v1__modern-haaretz-b11",
+      "base-topk-v1__modern-haaretz-b12",
+      "base-topk-v1__modern-haaretz-b13",
+      "base-topk-v1__modern-haaretz-b14",
+      "base-topk-v1__modern-haaretz-b15",
+      "base-topk-v1__modern-haaretz-b16",
+      "base-topk-v1__modern-haaretz-b17",
+      "base-topk-v1__modern-haaretz-b18",
+      "base-topk-v1__modern-haaretz-b19",
+      "base-topk-v1__modern-knesset",
+      "base-topk-v1__modern-literary",
+      "base-topk-v1__modern-medical",
+      "base-topk-v1__modern-news-other",
+      "base-topk-v1__modern-tapuz"
+    ],
+    "complete": true
+  },
+  "csv_max_rows": 1000000,
+  "counts": {
+    "instances": 19612455,
+    "arguments": 21069756,
+    "in_lexicon": 2073863,
+    "by_link_status": {
+      "reviewed": 3331385,
+      "unlemmatized": 978965,
+      "lexicon": 2073863,
+      "auto": 1920385,
+      "own": 11307857
+    },
+    "function_use": 941921
+  },
+  "versions": {
+    "python": "3.12.0",
+    "pyarrow": "25.0.1",
+    "duckdb": "2.0.0",
+    "pyyaml": "6.0.3",
+    "pandas": "3.0.2"
+  },
+  "files": {
+    "arguments/base-topk-v1__modern-a7.parquet": {
+      "sha256": "0190e125d22cd5426a87bb671ed0cac5bb98e07240839b1d54561012bf912649",
+      "bytes": 25153275,
+      "rows": 2092157
+    },
+    "arguments/base-topk-v1__modern-blogs.csv": {
+      "sha256": "374513684ab2aecc0185df24212c20e35e793a1b66666bb8d340480a2b741a8e",
+      "bytes": 99476412
+    },
+    "arguments/base-topk-v1__modern-blogs.parquet": {
+      "sha256": "e659a40e06caba7595e00f9db6cf6cfe582eb1d867efe83b49c67e7bd3d75e8c",
+      "bytes": 9101334,
+      "rows": 759574
+    },
+    "arguments/base-topk-v1__modern-haaretz-b00.csv": {
+      "sha256": "4f264a1c9d5c42237a5c7b0d10a276b282b853707554727cd6d669a837d79ead",
+      "bytes": 100811384
+    },
+    "arguments/base-topk-v1__modern-haaretz-b00.parquet": {
+      "sha256": "8975ebf6ed345c87b1ae82cc677500a0f772058d7101ed68050b75b1be756653",
+      "bytes": 9874167,
+      "rows": 791652
+    },
+    "arguments/base-topk-v1__modern-haaretz-b01.csv": {
+      "sha256": "ca6243e4bcc7466d5ddd6b862a347f4e0e620718a1ce1d24747d00e069b11841",
+      "bytes": 101815301
+    },
+    "arguments/base-topk-v1__modern-haaretz-b01.parquet": {
+      "sha256": "b4714c1808c7d37a1da8d0e8dde93abc678b40009e58c7401538c92582318cea",
+      "bytes": 10025103,
+      "rows": 799630
+    },
+    "arguments/base-topk-v1__modern-haaretz-b02.csv": {
+      "sha256": "eb70c41998291494cafcd25e72b9a0a89c9d3a4d622711f8d8b9c97fd0ad0a19",
+      "bytes": 100720532
+    },
+    "arguments/base-topk-v1__modern-haaretz-b02.parquet": {
+      "sha256": "f3f5bf3ec445a9f4ecd0360dbef6a6bc3f7d947d55b7c346712b2b3c1f85050f",
+      "bytes": 9826792,
+      "rows": 790698
+    },
+    "arguments/base-topk-v1__modern-haaretz-b03.csv": {
+      "sha256": "f0ebd7cceb0368e23f2066417fb5096a7abb42b79ffb2de3dd15bee581c585c6",
+      "bytes": 101551677
+    },
+    "arguments/base-topk-v1__modern-haaretz-b03.parquet": {
+      "sha256": "e827fdec661909861f96d1e645c2b9a36aae6fe52448eddc2f812007824f933f",
+      "bytes": 9917674,
+      "rows": 797626
+    },
+    "arguments/base-topk-v1__modern-haaretz-b04.csv": {
+      "sha256": "b4bfd30f2d115e470ac587521a9dd329245cc9c5a9d3b96a4236b7af1caf586c",
+      "bytes": 102811482
+    },
+    "arguments/base-topk-v1__modern-haaretz-b04.parquet": {
+      "sha256": "2f2a2238d4e8aa40e44a2a73492ba2a4eea6e5a30696d2b1981f02655554de1c",
+      "bytes": 10130440,
+      "rows": 807176
+    },
+    "arguments/base-topk-v1__modern-haaretz-b05.csv": {
+      "sha256": "726e6f7c139b4628ea5479f3626adb3fd107cc4664caa015456dd8c85bdd1e33",
+      "bytes": 100513868
+    },
+    "arguments/base-topk-v1__modern-haaretz-b05.parquet": {
+      "sha256": "2535fca2e04144861dcecfff91f7f445df65ccdecb5642a6061d0980f54763a4",
+      "bytes": 9767082,
+      "rows": 789521
+    },
+    "arguments/base-topk-v1__modern-haaretz-b06.csv": {
+      "sha256": "3637fbe5bf6768855eae6dd54a3bba45d0230f126e4cbbb1b35ea23010c7fb12",
+      "bytes": 101042372
+    },
+    "arguments/base-topk-v1__modern-haaretz-b06.parquet": {
+      "sha256": "bd0a41533353033542aa9f93e60f37ef0e85e3211b8687a3eb45c1dd7caa1cd1",
+      "bytes": 9936098,
+      "rows": 793367
+    },
+    "arguments/base-topk-v1__modern-haaretz-b07.csv": {
+      "sha256": "0823df317c840ae6ef2ea0edf121d8660c42bb5248b8cd27c11128b20f829cc7",
+      "bytes": 99179631
+    },
+    "arguments/base-topk-v1__modern-haaretz-b07.parquet": {
+      "sha256": "2d502d12c76b6bc0f69e63c42542d29e3c40454187ac3c2803dffe093e6e3c25",
+      "bytes": 9681383,
+      "rows": 778852
+    },
+    "arguments/base-topk-v1__modern-haaretz-b08.csv": {
+      "sha256": "2b8b2cdb9ec4dc125dc6292c2d1cffc5639a8480d6f615c343c5d2d9474a37bd",
+      "bytes": 101782653
+    },
+    "arguments/base-topk-v1__modern-haaretz-b08.parquet": {
+      "sha256": "20031b52c9b5c2c6c3a0a477a88c87f038375223db2ede3fd89b9059045f7f04",
+      "bytes": 9934399,
+      "rows": 799068
+    },
+    "arguments/base-topk-v1__modern-haaretz-b09.csv": {
+      "sha256": "1b3930c4769b1d13a531d3577e74f63d328036fbe619278f273966beb5ae06c6",
+      "bytes": 100384149
+    },
+    "arguments/base-topk-v1__modern-haaretz-b09.parquet": {
+      "sha256": "f314cfc545c7fc7ce4116c7442d41a40ea49b30f3e81281617cc359d210014bd",
+      "bytes": 9785363,
+      "rows": 788310
+    },
+    "arguments/base-topk-v1__modern-haaretz-b10.csv": {
+      "sha256": "ebeccea5c3fabf26e0437822751802208a63fc43f8a296df803cdd11ffb82b97",
+      "bytes": 102853145
+    },
+    "arguments/base-topk-v1__modern-haaretz-b10.parquet": {
+      "sha256": "a8292b4190aa771dcf41ba898f52510b8b198200e6193680639a941a27d9dbbc",
+      "bytes": 10114112,
+      "rows": 807404
+    },
+    "arguments/base-topk-v1__modern-haaretz-b11.csv": {
+      "sha256": "bc3163fd9b3a7e231d2dbbae93db243f99aad371c53fb3e3992c3fcbfc0db291",
+      "bytes": 101670110
+    },
+    "arguments/base-topk-v1__modern-haaretz-b11.parquet": {
+      "sha256": "a66819c4b1ce4562a3f7f03200066dd4ac61f60da4a24ca4b06375440e7afe30",
+      "bytes": 9975447,
+      "rows": 798507
+    },
+    "arguments/base-topk-v1__modern-haaretz-b12.csv": {
+      "sha256": "80454ec25ae5b627ad16daf89bc81d7c7f75dd605725d3119c3a81bfaf8d2c3d",
+      "bytes": 101562746
+    },
+    "arguments/base-topk-v1__modern-haaretz-b12.parquet": {
+      "sha256": "ec5ba981c9b0a6171f0f3cb832a6072fa95e4039707376dbafaebc80784a7c37",
+      "bytes": 9925745,
+      "rows": 797259
+    },
+    "arguments/base-topk-v1__modern-haaretz-b13.csv": {
+      "sha256": "f59843bec7a59086d088940a7d952369419bce3e5cac04e475130ccab1b97604",
+      "bytes": 100332868
+    },
+    "arguments/base-topk-v1__modern-haaretz-b13.parquet": {
+      "sha256": "30eaf7ae00a74a95170fe006741c97e40b0004c260699c75f66ac63c84d770a7",
+      "bytes": 9852731,
+      "rows": 787906
+    },
+    "arguments/base-topk-v1__modern-haaretz-b14.csv": {
+      "sha256": "a43a705ecca3f4a35f9d814f5c61e48a45c10b5970b24680d7e090c8c2dee9ee",
+      "bytes": 100683846
+    },
+    "arguments/base-topk-v1__modern-haaretz-b14.parquet": {
+      "sha256": "c556fd486b2766da14a3d539515e1d3c7cb8230c143517672a55a1a707b32e3b",
+      "bytes": 9876678,
+      "rows": 790128
+    },
+    "arguments/base-topk-v1__modern-haaretz-b15.csv": {
+      "sha256": "2938dfd74945e7a6287c45ef19bccaeb8c1f45ca97d2e50009a4883f03e89e36",
+      "bytes": 101541942
+    },
+    "arguments/base-topk-v1__modern-haaretz-b15.parquet": {
+      "sha256": "b04ff6fd5f0904d9350cc0c97c69cd7bf999373b69975b1496fba0cf07ffb559",
+      "bytes": 9986113,
+      "rows": 797461
+    },
+    "arguments/base-topk-v1__modern-haaretz-b16.csv": {
+      "sha256": "38b9e78d8ab45df4c804b5207142126e1a855d1190159f493473ca5834a56eba",
+      "bytes": 99790136
+    },
+    "arguments/base-topk-v1__modern-haaretz-b16.parquet": {
+      "sha256": "519e7ae7db4c0a190260b13e693983e8c2152f425109cd45fcd693f8e8714857",
+      "bytes": 9705280,
+      "rows": 783577
+    },
+    "arguments/base-topk-v1__modern-haaretz-b17.csv": {
+      "sha256": "b4c76f5c13440501e69edb73781da2bed0f390ad23b6cadfc3424c18b4349b7b",
+      "bytes": 101546151
+    },
+    "arguments/base-topk-v1__modern-haaretz-b17.parquet": {
+      "sha256": "069f98e0924c6049d973279b1a400307992570288f88dfca2edfaaf1fe85cbfe",
+      "bytes": 10009656,
+      "rows": 797895
+    },
+    "arguments/base-topk-v1__modern-haaretz-b18.csv": {
+      "sha256": "8e9a2dfc109243ce9305fed8f64c4b92f84c21cf459546119c7f579c119e2bd4",
+      "bytes": 102085857
+    },
+    "arguments/base-topk-v1__modern-haaretz-b18.parquet": {
+      "sha256": "e1706886d00669162efedffed05e5bbcbb74b332179a2f63c05a0bb3ba029878",
+      "bytes": 10035080,
+      "rows": 801618
+    },
+    "arguments/base-topk-v1__modern-haaretz-b19.csv": {
+      "sha256": "500a5da19b4e03572eef7015ca892c2ea7142cd08bb54313f66a104246164f98",
+      "bytes": 102410043
+    },
+    "arguments/base-topk-v1__modern-haaretz-b19.parquet": {
+      "sha256": "ade373504fc713bd2c27234cac7ced5c890c21377d42a825de9fc595f20857ab",
+      "bytes": 10098458,
+      "rows": 804079
+    },
+    "arguments/base-topk-v1__modern-knesset.parquet": {
+      "sha256": "59a94ec597264a0b60dc07ef370efa65d67b4225bca90e48206a98971529125c",
+      "bytes": 16887274,
+      "rows": 1475485
+    },
+    "arguments/base-topk-v1__modern-literary.csv": {
+      "sha256": "6a29564af88231255bdbede3f8507618482c3e523e6a9cb9407c450f4f6d22ab",
+      "bytes": 25410354
+    },
+    "arguments/base-topk-v1__modern-literary.parquet": {
+      "sha256": "19d0232cb6c5244506db528afe80750e1c472f5876cc527314cb38d866711f37",
+      "bytes": 2416965,
+      "rows": 191401
+    },
+    "arguments/base-topk-v1__modern-medical.csv": {
+      "sha256": "afb39166028c402441a73df504f46725987d3fb62d7fe18e6b23f96629bf64f7",
+      "bytes": 33847984
+    },
+    "arguments/base-topk-v1__modern-medical.parquet": {
+      "sha256": "5af78ba01acc1c09865ddcb7bb39cf5de55466649823ed20209afc934aa7d8fd",
+      "bytes": 3116154,
+      "rows": 267514
+    },
+    "arguments/base-topk-v1__modern-news-other.csv": {
+      "sha256": "130430472fc34502c5bf11d6e712c4f829a8092fb60f22e619fa1b776416fbeb",
+      "bytes": 35744225
+    },
+    "arguments/base-topk-v1__modern-news-other.parquet": {
+      "sha256": "568107767863b1a7f40df129f0cce6024da58b2f0d395a8dfda8e3d5104a36bd",
+      "bytes": 3451744,
+      "rows": 281939
+    },
+    "arguments/base-topk-v1__modern-tapuz.csv": {
+      "sha256": "75eaaae720e76c5fdbe8291a2014c2fa8fe5ae2757685f9d22b565b7781d7803",
+      "bytes": 12719139
+    },
+    "arguments/base-topk-v1__modern-tapuz.parquet": {
+      "sha256": "a4eaadfde755b541c9df6a2a452664c979ba86b9cd5fb60fb4b0ebad5a6eb697",
+      "bytes": 1252151,
+      "rows": 99952
+    },
+    "instances/base-topk-v1__modern-a7.parquet": {
+      "sha256": "acd4f83561cacd0db4363f88c4d7f6d91a96680da3aa896a3f1dbc007020e36f",
+      "bytes": 36385287,
+      "rows": 1909175
+    },
+    "instances/base-topk-v1__modern-blogs.parquet": {
+      "sha256": "dfb9c76270660d8ed103061d81387e7134126b2876f2031c372e93393e1b186d",
+      "bytes": 17789281,
+      "rows": 1015807
+    },
+    "instances/base-topk-v1__modern-haaretz-b00.csv": {
+      "sha256": "5e6c7f04065b2799984cc64a6bf63108021f4fd485b07d7acc522ecb58c78cc1",
+      "bytes": 257016990
+    },
+    "instances/base-topk-v1__modern-haaretz-b00.parquet": {
+      "sha256": "1bef9bf75e5364329ea11dfd6168094e55031a4082222d22a7c276eec00531a0",
+      "bytes": 13008188,
+      "rows": 700749
+    },
+    "instances/base-topk-v1__modern-haaretz-b01.csv": {
+      "sha256": "480b765a965603270e4bd7207ff1615c0e2da8bfecd9cd6ed8b12ec1292b3303",
+      "bytes": 259874472
+    },
+    "instances/base-topk-v1__modern-haaretz-b01.parquet": {
+      "sha256": "1cac78a1d0fca977c5c83079aaef56e891840e3fa7827743364d2d6e61c7de95",
+      "bytes": 13145886,
+      "rows": 708595
+    },
+    "instances/base-topk-v1__modern-haaretz-b02.csv": {
+      "sha256": "01970d0498a4764b6afe40bbaaf2c68f873d288250f38d1301ae13342a28ab5d",
+      "bytes": 256536382
+    },
+    "instances/base-topk-v1__modern-haaretz-b02.parquet": {
+      "sha256": "0a0d66427fbbfc11ec9ecea458d8b1c869a379d07022cfc8373dfd1b9ab9d187",
+      "bytes": 12982471,
+      "rows": 699445
+    },
+    "instances/base-topk-v1__modern-haaretz-b03.csv": {
+      "sha256": "61020161013442f3d0d635cf3e5ad4bd75d94da85834746442986704dac4562f",
+      "bytes": 258867290
+    },
+    "instances/base-topk-v1__modern-haaretz-b03.parquet": {
+      "sha256": "e8c6f2eefaec419f65d0a1bc906fa41793ec5358929686726f5c7316534be121",
+      "bytes": 12991319,
+      "rows": 705831
+    },
+    "instances/base-topk-v1__modern-haaretz-b04.csv": {
+      "sha256": "5b6ba85b37ed398856c41bf885250b96dc6668bdc104b6111af64d161f8a2aab",
+      "bytes": 262411552
+    },
+    "instances/base-topk-v1__modern-haaretz-b04.parquet": {
+      "sha256": "80a7ad64aa2f4760da0cdc330e1b109479d55b5cc7d0745ccb41549448025504",
+      "bytes": 13228445,
+      "rows": 715506
+    },
+    "instances/base-topk-v1__modern-haaretz-b05.csv": {
+      "sha256": "83d8d49d46dd0c1e61f4127cb9344b93041c727ddf2be670fbaf0cc19a99bafb",
+      "bytes": 256080809
+    },
+    "instances/base-topk-v1__modern-haaretz-b05.parquet": {
+      "sha256": "eb42d1a63f4e2042b2bbb459390ae9d425295c12ff50ba296fe1b941855df0df",
+      "bytes": 12868827,
+      "rows": 698227
+    },
+    "instances/base-topk-v1__modern-haaretz-b06.csv": {
+      "sha256": "f97650dcd121bb0a1c9b6e96b25ddc9fc3318a08e252eb5f362ea0bd293ab50d",
+      "bytes": 258393787
+    },
+    "instances/base-topk-v1__modern-haaretz-b06.parquet": {
+      "sha256": "cbeed0113cf96b8c91f03ab59764a0558442e923e56eda7cc29f98af38a62348",
+      "bytes": 13058118,
+      "rows": 704682
+    },
+    "instances/base-topk-v1__modern-haaretz-b07.csv": {
+      "sha256": "e68dc8a7fd1c13fc449660f373ca9f7d42bc5b01201a3de2b6fe202442f66bf2",
+      "bytes": 252431261
+    },
+    "instances/base-topk-v1__modern-haaretz-b07.parquet": {
+      "sha256": "06d2835629638cb522ac57c0ae75dbcec3c669de82d37dba118e7cbd2b784962",
+      "bytes": 12696971,
+      "rows": 688301
+    },
+    "instances/base-topk-v1__modern-haaretz-b08.csv": {
+      "sha256": "2982da0ccfe621a5b0e2ec5c28c79a18eafeb1269a8a2de72180d84fdf0fcd5b",
+      "bytes": 258890200
+    },
+    "instances/base-topk-v1__modern-haaretz-b08.parquet": {
+      "sha256": "f99180fffe13b448f75faab58c269c9fed34929f53dbfb1281798ff2f085e628",
+      "bytes": 13021923,
+      "rows": 705897
+    },
+    "instances/base-topk-v1__modern-haaretz-b09.csv": {
+      "sha256": "11c425cacbe0d30394193c539072643d9423b96ff13a106562658bfd2692eda1",
+      "bytes": 255543930
+    },
+    "instances/base-topk-v1__modern-haaretz-b09.parquet": {
+      "sha256": "addde1d6ecb863076497f4f7729d05c044e97b3f7556c27c02e059c9107c4ac7",
+      "bytes": 12798345,
+      "rows": 696799
+    },
+    "instances/base-topk-v1__modern-haaretz-b10.csv": {
+      "sha256": "4ca90bd9a0d6ebcd3a953582327ad0ebe6e15755add1d7bdadaabf8a16cb1f3b",
+      "bytes": 262539541
+    },
+    "instances/base-topk-v1__modern-haaretz-b10.parquet": {
+      "sha256": "9da51765853246f032720900b2183ab6d34aa76a777442c3a88f0415ec496282",
+      "bytes": 13150069,
+      "rows": 715883
+    },
+    "instances/base-topk-v1__modern-haaretz-b11.csv": {
+      "sha256": "86ce739ffb5a666e9ed42b453bfad2146e6337db061174ae13046a23fb0e31c2",
+      "bytes": 259765609
+    },
+    "instances/base-topk-v1__modern-haaretz-b11.parquet": {
+      "sha256": "2ba2881b86dedbaeac94e8ce7a86234bd66e2856ba86a10efb411121cf043317",
+      "bytes": 13153491,
+      "rows": 708386
+    },
+    "instances/base-topk-v1__modern-haaretz-b12.csv": {
+      "sha256": "0fb6d8f3167f68fb9f130900a702b7cb2d8c40dc42425a5eadf11da854b46104",
+      "bytes": 259030220
+    },
+    "instances/base-topk-v1__modern-haaretz-b12.parquet": {
+      "sha256": "e1bf5021248cd7d23a35788029a7530efcf19a0a6225f40c43d68c82dbd829eb",
+      "bytes": 12985390,
+      "rows": 706266
+    },
+    "instances/base-topk-v1__modern-haaretz-b13.csv": {
+      "sha256": "db26d9e62adcb3fb73290dc99274e2f64f281a5490786190b240d39d2cfe4c4b",
+      "bytes": 255732638
+    },
+    "instances/base-topk-v1__modern-haaretz-b13.parquet": {
+      "sha256": "03996657f903c28758687f3d03828cc65f9e1ae59ef30ab5c186175632d67ba3",
+      "bytes": 12854438,
+      "rows": 697312
+    },
+    "instances/base-topk-v1__modern-haaretz-b14.csv": {
+      "sha256": "350412178d66bc6c77816471bd45b4a9092fe25025d7415214c3b92ffe9b8fd6",
+      "bytes": 256643518
+    },
+    "instances/base-topk-v1__modern-haaretz-b14.parquet": {
+      "sha256": "d8a47b2fa442ae3de89b6b6d67fbdc3e7bbdbd3afece6e8663475fc9cb442a9f",
+      "bytes": 12919733,
+      "rows": 699741
+    },
+    "instances/base-topk-v1__modern-haaretz-b15.csv": {
+      "sha256": "de6d1545bd88bdb327fb4dc2366761c873476f1478d74e541dc0ccf45a9a9afd",
+      "bytes": 259277277
+    },
+    "instances/base-topk-v1__modern-haaretz-b15.parquet": {
+      "sha256": "8c23f94e883766b1b99173592a8985ea7a65fb69cb5d4f569678577f4dea28a5",
+      "bytes": 13183687,
+      "rows": 706920
+    },
+    "instances/base-topk-v1__modern-haaretz-b16.csv": {
+      "sha256": "871e072b3468995acf0e54cb849e918f09ccaa8bbe4038adb1811ec4e557c763",
+      "bytes": 254940096
+    },
+    "instances/base-topk-v1__modern-haaretz-b16.parquet": {
+      "sha256": "e8881145ef0107e8e21476ab2dfd9227a5224cb37e0932e549ac409bf4bcee5f",
+      "bytes": 12726473,
+      "rows": 695151
+    },
+    "instances/base-topk-v1__modern-haaretz-b17.csv": {
+      "sha256": "7b9dd2ed1219a3aab86c2ccf8b046fd2e12838db751f6c0fb06b71b16011739a",
+      "bytes": 258465081
+    },
+    "instances/base-topk-v1__modern-haaretz-b17.parquet": {
+      "sha256": "e29c80f53ac4fbf5a7fad3445c36001058d0e025825d2cdfa72a2c93e155e1fd",
+      "bytes": 13063635,
+      "rows": 704803
+    },
+    "instances/base-topk-v1__modern-haaretz-b18.csv": {
+      "sha256": "d11d176a4c9935289df90ed7bcc431abc27785e4e38e6dc69db3c23a0d18ae4f",
+      "bytes": 260123227
+    },
+    "instances/base-topk-v1__modern-haaretz-b18.parquet": {
+      "sha256": "3a806004fc813db8272baca2f020710fe2e348bb1ecf8081c9111bfb240c162c",
+      "bytes": 13264812,
+      "rows": 709223
+    },
+    "instances/base-topk-v1__modern-haaretz-b19.csv": {
+      "sha256": "c8e2d6aa27b48ea9e7e54aae977c043b43f9cce51b6a805296dfbbf0ded370d2",
+      "bytes": 260918952
+    },
+    "instances/base-topk-v1__modern-haaretz-b19.parquet": {
+      "sha256": "04f481da213dc3e6b819a7673b4c8971c26109db16c7eca6ecf8d7378de202e4",
+      "bytes": 13196655,
+      "rows": 711459
+    },
+    "instances/base-topk-v1__modern-knesset.parquet": {
+      "sha256": "8bf4d699c11b4ad416cedf158ba46a6e9d530e597d419148286708cfd393788d",
+      "bytes": 29867395,
+      "rows": 1754252
+    },
+    "instances/base-topk-v1__modern-literary.csv": {
+      "sha256": "8a098b28fdbeed8df87daaa101913f0999488c27b82e62e74387f190585d5acc",
+      "bytes": 67264877
+    },
+    "instances/base-topk-v1__modern-literary.parquet": {
+      "sha256": "dbb250437455e7f7022750cd5eccc22dafe0c4a8d25efb26ec12041b921b84e1",
+      "bytes": 3586468,
+      "rows": 184699
+    },
+    "instances/base-topk-v1__modern-medical.csv": {
+      "sha256": "3cee52e3977ae597ab394abdf66655f22f7761eff5569721b2700451dfd31097",
+      "bytes": 115591095
+    },
+    "instances/base-topk-v1__modern-medical.parquet": {
+      "sha256": "a4fc00048c6a3c12bf5d0a194983ae90ebc55d22e91d5e46c0d2bd04d616369e",
+      "bytes": 5504767,
+      "rows": 297421
+    },
+    "instances/base-topk-v1__modern-news-other.csv": {
+      "sha256": "594fb976dcc6668b5194d07ece0d55f90f7bf5e97493ea88dbcda184d84c4295",
+      "bytes": 94119283
+    },
+    "instances/base-topk-v1__modern-news-other.parquet": {
+      "sha256": "cb91540491a8da45314631ae0643b392227bd01763f354c49969e0972b836e99",
+      "bytes": 5108007,
+      "rows": 257489
+    },
+    "instances/base-topk-v1__modern-tapuz.csv": {
+      "sha256": "5bc93e3486c362daf17fbd7f688a03fd0361c617484dddd82f2097cdf3e2fe2d",
+      "bytes": 42301430
+    },
+    "instances/base-topk-v1__modern-tapuz.parquet": {
+      "sha256": "01df6f789de12677b844beb835776ec6c11810b0bb9c27838c4f733d555f64cd",
+      "bytes": 2219542,
+      "rows": 114436
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+ "announced_primary_counts": {
+  "A": 5702,
+  "A/B": 5967,
+  "AMBIGUOUS": 326,
+  "B": 3995,
+  "INSUFFICIENT_EVIDENCE": 42967,
+  "NON_LOCATIVE": 4206
+ },
+ "dirty": false,
+ "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+ "git_tag": "s56-v1",
+ "inputs": {
+  "data/loc/draws/review/modern/modern-review-9db391c893/manifest.json": "c9c00b25853b1ce10e66983cd697d648a8888053cfda7996a00b3f48ac0348fe",
+  "data/loc/draws/template/modern/modern-template-f1a58cb0a3/manifest.json": "e3a2ac29cefed0463f3da8a20ee23d83861b512ae26f3d287af26383ded49c15",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/classes-R0/manifest.json": "5452190aeea15121cbb789fe78fdcf3e7b5387e7be7e49cbe2f3f7f2ec56e797",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/classes-R0/verb_classes.parquet": "b6e0608f7022b746542646ad462b8bb2319c7c93fbd9c48f4552776d10a73083",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/manifest.json": "f7a783addf43374f5299ddcac36ff2305deec6a726ecf92fc7696c76d9d60544",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/roles-R0/manifest.json": "1ddc5b0a526bd50ece75d17afd74887617208f31c4d720a2c0a13f336d1aa5b7"
+ },
+ "label_source_note": "SILVER = AI labels (label_source = ai, D-061): agreement with SILVER, never accuracy",
+ "note": "instances and roles-R0 are identified by the E8 manifests (their parquet hashes); they are read, not re-hashed",
+ "outputs": {
+  "results/s6/tables/class_tokens_by_genre.csv": "62a5f1a2af56f07e2f3a6d40d4f07d3c43ef62782949afdb23842a8a957d29a1",
+  "results/s6/tables/classes.csv": "e891115b00077e14fc1730824dce70c962be257a0e35424ac1e4cb1ea085edb5",
+  "results/s6/tables/manifests/e8_classes-R0.manifest.json": "5452190aeea15121cbb789fe78fdcf3e7b5387e7be7e49cbe2f3f7f2ec56e797",
+  "results/s6/tables/manifests/e8_extract.manifest.json": "f7a783addf43374f5299ddcac36ff2305deec6a726ecf92fc7696c76d9d60544",
+  "results/s6/tables/manifests/e8_roles-R0.manifest.json": "1ddc5b0a526bd50ece75d17afd74887617208f31c4d720a2c0a13f336d1aa5b7",
+  "results/s6/tables/manifests/e9_draw_review.manifest.json": "c9c00b25853b1ce10e66983cd697d648a8888053cfda7996a00b3f48ac0348fe",
+  "results/s6/tables/manifests/e9_draw_template.manifest.json": "e3a2ac29cefed0463f3da8a20ee23d83861b512ae26f3d287af26383ded49c15",
+  "results/s6/tables/outcomes_by_genre.csv": "8710565f84ab2267319a22b41c352a87a5b7d8b84a550ed37b41d12edacaea76",
+  "results/s6/tables/unlemmatized.csv": "af20d4f877a041f294355dd8a4071771efe5c71662935d08845adf748a4c94a3",
+  "results/s6/tables/verb_classes_unit_part1.csv": "9407fb1f443999a2c8ef211f3c94051db50d0981fbe4ef503b99161453b00355",
+  "results/s6/tables/verb_classes_unit_part2.csv": "376baa818d52603d621ddf64208eba8efbf70c9426a118343b237f0513a2d387",
+  "results/s6/tables/verb_classes_unit_part3.csv": "8d1b00cadb03d0a137e0271d8fe89d7761422275231a34162ddaadbabd7b6b37"
+ },
+ "primary": "unit / full / all / k = 1 / all keys / >= 1 token",
+ "private_outputs": {
+  "data/s6/tables/verb_classes_unit_all.csv": "25b82490e98443d3f984a919f296bc66e5ea82a4453b9c1a7a1078f6c7807339"
+ },
+ "script": "scripts/section6_tables.py",
+ "script_sha256": "9563b2cefb632efebe3e988093fda7c0b12037ff55b40f2c050fcd53960630ea",
+ "what": "section6-tables-v1 (E10a)"
+}

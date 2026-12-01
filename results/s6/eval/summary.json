@@ -1,0 +1,86 @@
+{
+ "lexicon_sha256": "74940f4a88a9ac089b317d46689a0dc294f93ab335a91b846b2b520ea3a30074",
+ "mh": {
+  "never_B": {
+   "entries": 148,
+   "modern_B_vs_mikra": 0,
+   "modern_B_vs_paper": 2,
+   "violating_entries_paper": [
+    "מוש.C",
+    "מלק.S"
+   ]
+  },
+  "predictions": {
+   "lost_frame_A_survives": {
+    "consistent": 1,
+    "inconsistent": 8
+   },
+   "mh_alternates": {
+    "consistent": 3,
+    "inconsistent": 1,
+    "insufficient_evidence": 1
+   },
+   "mh_manner_locative": {
+    "consistent": 5
+   },
+   "mh_new_alternator": {
+    "consistent": 3,
+    "insufficient_evidence": 6
+   },
+   "preserved_alternation": {
+    "consistent": 16
+   }
+  }
+ },
+ "mh_vs_section5": {
+  "differing_cells": 0,
+  "differing_entries": [],
+  "entries": 44,
+  "never_b_class_differences": []
+ },
+ "note": "agreement with the paper's BH classes, never accuracy; Modern change is expected by §8",
+ "paper": {
+  "k1_comparable": {
+   "agree": 226,
+   "agree_share_of_decided": 0.4201,
+   "decided": 538,
+   "keys": 962,
+   "macro_f1": 0.2511
+  },
+  "k1_exact": {
+   "agree": 41,
+   "agree_share_of_decided": 0.295,
+   "decided": 139,
+   "keys": 147,
+   "macro_f1": 0.2158
+  },
+  "k2_comparable": {
+   "agree": 137,
+   "agree_share_of_decided": 0.3795,
+   "decided": 361,
+   "keys": 962,
+   "macro_f1": 0.1872
+  },
+  "k2_exact": {
+   "agree": 39,
+   "agree_share_of_decided": 0.2955,
+   "decided": 132,
+   "keys": 147,
+   "macro_f1": 0.1903
+  },
+  "k3_comparable": {
+   "agree": 100,
+   "agree_share_of_decided": 0.3584,
+   "decided": 279,
+   "keys": 962,
+   "macro_f1": 0.1508
+  },
+  "k3_exact": {
+   "agree": 36,
+   "agree_share_of_decided": 0.2927,
+   "decided": 123,
+   "keys": 147,
+   "macro_f1": 0.1811
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "copies": {
+  "modern-test.score.json": {
+   "from": "results/loc/section5_figures/evidence_sources/modern-test.score.json",
+   "sha256": "5438d717192a812aa0026ef78d5335cce34276e0fe3e9941810f4dc54b90175f"
+  }
+ },
+ "dirty": false,
+ "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+ "git_tag": "s56-v1",
+ "inputs": {
+  "results/loc/section5_figures/evidence_sources/modern-test.score.json": "5438d717192a812aa0026ef78d5335cce34276e0fe3e9941810f4dc54b90175f",
+  "results/s6/both/candidate_pools.csv": "ee52ce5cf80d1c25721154eff521f67eb32c3ec984682de8c4a202cf37f874e3",
+  "results/s6/both/confirmation.csv": "76e65f0c0a3cb105e74b60fb31da09f4dbf477000505907986d2efe996f09e83",
+  "results/s6/both/review_agreement.csv": "db03672ee147c95c76c1fda6f85f9453cb6da126d791ffc3bb20dda304e8bcc1",
+  "results/s6/both/summary.json": "8ee2ca3f3c7e60df1975e944ef1720e34dc93826bcc6d90810832376048a36b4",
+  "results/s6/characterize/genre.csv": "c588c7f82b0c05e2d728189fed7547a3a6cc0937bc0be7b71c7f98952fefb6be",
+  "results/s6/characterize/screen/forms.csv": "76d109ad80e2417562b752eaa950e92ac547d494aebb37f4108d7df5990ca202",
+  "results/s6/characterize/screen/objects.csv": "dad129fcc720e4b165b66f58fc97b91d70d763b3bb14d9f464fe419ec5ecc096",
+  "results/s6/characterize/screen/preps.csv": "82a156020d11b86373d6eef801d3180dce19983e9fdfd9d3a119df2a1a9395ae",
+  "results/s6/characterize/screen/status.csv": "a25344bbe52a288d689c393e2c38928558ab79bbe39c6a012fff182ab017d669",
+  "results/s6/characterize/screen/summary.json": "67c120cdd5d6588897786786f9105b194ad850a70b14af5236a507e48d1ba449",
+  "results/s6/characterize/screen/voice_template.csv": "702c3461e16113621f0009d44ed5d44088cd333d94ce8f648aa2a3feb3f4ae56",
+  "results/s6/characterize/summary.json": "ef05dca93546ebc1fd94e8267e3e4cf1a24e0c5e740049b731a8901ec04e3c2a",
+  "results/s6/characterize/template_check.csv": "8885706df2b1a1e523e598a1c9908f1f9842f729a09e50052d9f8e86e3f8c69b",
+  "results/s6/characterize/verbs.csv": "001142c280895e15ed953e69fa9bf2236afe4b22d1593b512c492b3afcf56a1b",
+  "results/s6/eval/mh_never_b.csv": "8657d29d7bddd5623b9c3d82a07ac0b5eec788b96d8abaf998662b9cbb49b10a",
+  "results/s6/eval/mh_predictions.csv": "5044c01a2ffe16421fbb1c003b19fef85a5f62a2f8d82b3e21be93de8c721d1d",
+  "results/s6/eval/paper_confusion.csv": "15a8ab08c0273381f29ffe05f1cdeea41d169c9feb77df2745c9487e9389be3c",
+  "results/s6/eval/paper_prf.csv": "13fa44a4e472174227c089640198ca4f59ecd98f3706a497d67f69f443abcd5c",
+  "results/s6/eval/summary.json": "477886611cd5d63c9204b69e38b2408778109cce73c94641ce4b4fcb57ff89f7",
+  "results/s6/tables/class_tokens_by_genre.csv": "62a5f1a2af56f07e2f3a6d40d4f07d3c43ef62782949afdb23842a8a957d29a1",
+  "results/s6/tables/classes.csv": "e891115b00077e14fc1730824dce70c962be257a0e35424ac1e4cb1ea085edb5",
+  "results/s6/tables/outcomes_by_genre.csv": "8710565f84ab2267319a22b41c352a87a5b7d8b84a550ed37b41d12edacaea76",
+  "results/s6/tables/unlemmatized.csv": "af20d4f877a041f294355dd8a4071771efe5c71662935d08845adf748a4c94a3"
+ },
+ "label_source_note": "SILVER = AI labels (label_source = ai, D-061): agreement with SILVER, never accuracy",
+ "n_values": 10698,
+ "outputs": {
+  "results/s6/evidence/evidence_map.csv": "e39aa36cd9f241d5985edf518e49edf8f8e4381f2d048df7ed9b36e6094ee3a7",
+  "results/s6/evidence/evidence_sources/COPIES.json": "97caf90d51c18f97a4c146dcf04c80ea215d28eaa9988b1962338e55fdf8b13c",
+  "results/s6/evidence/evidence_sources/modern-test.score.json": "5438d717192a812aa0026ef78d5335cce34276e0fe3e9941810f4dc54b90175f"
+ },
+ "private_outputs": {},
+ "script": "scripts/section6_evidence.py",
+ "script_sha256": "b51d6f9a160bbb1ebd5dd48d087394fbf55d5e38ab9bbbdf0f8941a8a8696ada",
+ "what": "§6 evidence map: every number the chapter may cite, with its source (E11, D-083)"
+}

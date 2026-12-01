@@ -1,0 +1,53 @@
+{
+  "methodology": "S56-v1",
+  "what": "Phase C draw: template ids (no labels)",
+  "created_utc": "2026-11-30T13:42:20+00:00",
+  "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+  "git_tag": "s56-v1",
+  "git_describe": "s56-v1",
+  "dirty": false,
+  "dev_override": false,
+  "source": {
+    "extract": "modern-all-verbs-66a5e7f8a7"
+  },
+  "kind": "template",
+  "corpus": "modern",
+  "draw_id": "modern-template-f1a58cb0a3",
+  "draws_version": "draws-c0",
+  "salt": "S56-v1:modern:template:",
+  "n_items": 200,
+  "items_sha256": "bf11721467bc7f8ccda35d9b8a8c216c37bec06064fdf28a6f230bcb9d6c31f0",
+  "size": 200,
+  "min_tokens": 20,
+  "min_per_value": 20,
+  "population_by_value": {
+    "Causative": 1268,
+    "Causative|Simple": 4,
+    "Intensive": 1428,
+    "Intensive|Simple": 10,
+    "Simple": 1943,
+    "unknown": 2427
+  },
+  "allocation": {
+    "Simple": 49,
+    "Intensive": 42,
+    "unknown": 56,
+    "Causative": 39,
+    "Causative|Simple": 4,
+    "Intensive|Simple": 10
+  },
+  "note": "verb_key column = the lemma's 5 most frequent forms (shown to the annotator); stratum = the proxy (NOT shown)",
+  "versions": {
+    "python": "3.12.0",
+    "pyarrow": "25.0.1",
+    "duckdb": "2.0.0",
+    "pyyaml": "6.0.3",
+    "pandas": "3.0.2"
+  },
+  "files": {
+    "ids.csv": {
+      "sha256": "bc66f6c0021376b0243464abae64c9e9e595e3cdebf460fd0eecda3ea5e9a306",
+      "bytes": 23873
+    }
+  }
+}

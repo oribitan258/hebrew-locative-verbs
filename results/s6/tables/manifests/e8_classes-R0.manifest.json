@@ -1,0 +1,86 @@
+{
+  "methodology": "S56-v1",
+  "what": "verb classes, identity and swap test (rules-R0@s56-v1)",
+  "created_utc": "2026-11-30T11:24:55+00:00",
+  "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+  "git_tag": "s56-v1",
+  "git_describe": "s56-v1",
+  "dirty": false,
+  "dev_override": false,
+  "source": {
+    "extract": "modern-all-verbs-66a5e7f8a7",
+    "extract_manifest_sha256": "f7a783addf43374f5299ddcac36ff2305deec6a726ecf92fc7696c76d9d60544",
+    "roles_manifest_sha256": "1ddc5b0a526bd50ece75d17afd74887617208f31c4d720a2c0a13f336d1aa5b7"
+  },
+  "classify_version": "classify-r2.0",
+  "resolver_id": "rules-R0@s56-v1",
+  "k": [
+    1,
+    2,
+    3
+  ],
+  "primary_k": 1,
+  "nonlocative_min_examined": 20,
+  "config_sha256": "25584a1c608b90e1f87116df34aa5c164ec46b54086c332f42e9afd61be7cdb9",
+  "rows": {
+    "verb_classes": 1538448,
+    "verb_profiles": 256408,
+    "verb_signatures": 1375898,
+    "verb_preps": 550754,
+    "swap_candidates": 57776
+  },
+  "classes_unit_full_all_k1": {
+    "A": 5702,
+    "A/B": 5967,
+    "AMBIGUOUS": 326,
+    "B": 3995,
+    "INSUFFICIENT_EVIDENCE": 42967,
+    "NON_LOCATIVE": 4206
+  },
+  "versions": {
+    "python": "3.12.0",
+    "pyarrow": "25.0.1",
+    "duckdb": "2.0.0",
+    "pyyaml": "6.0.3",
+    "pandas": "3.0.2"
+  },
+  "files": {
+    "swap_candidates.csv": {
+      "sha256": "efcb386ba535828a3b12905eae2368622fcfaf00a2aafafa5f2e25efb07a6d24",
+      "bytes": 14528008
+    },
+    "swap_candidates.parquet": {
+      "sha256": "6c7f56f28d19d4aa1bb86484f13d5cb6b21c8d936944b64ee94863b678268b7c",
+      "bytes": 3224118,
+      "rows": 57776
+    },
+    "verb_classes.parquet": {
+      "sha256": "b6e0608f7022b746542646ad462b8bb2319c7c93fbd9c48f4552776d10a73083",
+      "bytes": 50530926,
+      "rows": 1538448
+    },
+    "verb_preps.csv": {
+      "sha256": "e85ed870f10b3cd2c05bbee86011346da492c3e7a3de189254d9205cd00a5efb",
+      "bytes": 73517674
+    },
+    "verb_preps.parquet": {
+      "sha256": "2528037013e58a83b1a54333a5509456d7dd865fd6d70acc590ea34a09ad7a74",
+      "bytes": 13752029,
+      "rows": 550754
+    },
+    "verb_profiles.csv": {
+      "sha256": "5f84872d8251e3c6bc438d29a1a00f4f9366ca77e9a603c3b95a00064260ffc7",
+      "bytes": 16350640
+    },
+    "verb_profiles.parquet": {
+      "sha256": "8f7ed9787ac461732695fc4916c5075140172b8cd7d70b12396b12bb54f9fdf2",
+      "bytes": 2052763,
+      "rows": 256408
+    },
+    "verb_signatures.parquet": {
+      "sha256": "ec5f7e17231995a4e97aa63e5259079804be01cb5f0baa3f1eb309b1ad79d850",
+      "bytes": 3877802,
+      "rows": 1375898
+    }
+  }
+}

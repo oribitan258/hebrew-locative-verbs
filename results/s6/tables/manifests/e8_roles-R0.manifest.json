@@ -1,0 +1,310 @@
+{
+  "methodology": "S56-v1",
+  "what": "roles (rules-R0@s56-v1)",
+  "created_utc": "2026-11-30T11:03:34+00:00",
+  "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+  "git_tag": "s56-v1",
+  "git_describe": "s56-v1",
+  "dirty": false,
+  "dev_override": false,
+  "source": {
+    "extract": "modern-all-verbs-66a5e7f8a7",
+    "extract_manifest_sha256": "f7a783addf43374f5299ddcac36ff2305deec6a726ecf92fc7696c76d9d60544"
+  },
+  "resolver_id": "rules-R0@s56-v1",
+  "resolver_version": "resolver-r2.0",
+  "variant": "R0",
+  "config_sha256": "25584a1c608b90e1f87116df34aa5c164ec46b54086c332f42e9afd61be7cdb9",
+  "noun_types_sha256": "88fb829e997efa8eceeed0c2316e15f87a0fa365fe52218f2f3d632322ee6b99",
+  "n_noun_types": 2777,
+  "induced": null,
+  "transitive_min_do_share": 0.2,
+  "rule_zero": {
+    "instance_columns": [
+      "instance_id",
+      "unit_id",
+      "in_lexicon",
+      "members",
+      "has_do",
+      "n_pp",
+      "has_clausal_comp",
+      "lone_min_complement"
+    ],
+    "argument_columns": [
+      "instance_id",
+      "arg_idx",
+      "slot",
+      "do_kind",
+      "head_lemma",
+      "is_pronoun",
+      "head_definite",
+      "ante_lemma"
+    ]
+  },
+  "outcomes": {
+    "AMBIGUOUS": 116440,
+    "UNDETERMINED": 15051831,
+    "B": 671258,
+    "NON_LOCATIVE": 2464991,
+    "A": 1307935
+  },
+  "reasons": {
+    "do_only_untyped": 3092497,
+    "animate_or_unclear_pair": 1760096,
+    "partitive": 65770,
+    "bare_np": 148336,
+    "do_only_locatum_multi_pp": 64687,
+    "idiom": 5812,
+    "clausal_complement": 2459179,
+    "complementary": 1011513,
+    "no_arguments": 3736693,
+    "no_object": 6452665,
+    "do_only_locatum": 474984,
+    "do_only_location_multi_pp": 24498,
+    "multiple_bare_np": 6531,
+    "same_inherent_type": 65483,
+    "do_only_location": 189405,
+    "several_typed_pps": 44426,
+    "elided_object": 9880
+  },
+  "versions": {
+    "python": "3.12.0",
+    "pyarrow": "25.0.1",
+    "duckdb": "2.0.0",
+    "pyyaml": "6.0.3",
+    "pandas": "3.0.2"
+  },
+  "files": {
+    "roles/base-topk-v1__modern-a7.parquet": {
+      "sha256": "c407f584f1bd7e9a872952bd39ec6fd76eb337ed15fd10c274953ea473a44f48",
+      "bytes": 10561861,
+      "rows": 1909175
+    },
+    "roles/base-topk-v1__modern-blogs.parquet": {
+      "sha256": "1dfba8d3249f48e19e166be83dc58d988650fe59ba145e7f31c6540e93f9f884",
+      "bytes": 5104632,
+      "rows": 1015807
+    },
+    "roles/base-topk-v1__modern-haaretz-b00.csv": {
+      "sha256": "b6ea49ca1fa74661f3a751bea6ed98c1d84f63693bacaeef8e745eed21b9e4af",
+      "bytes": 69151455
+    },
+    "roles/base-topk-v1__modern-haaretz-b00.parquet": {
+      "sha256": "ab542cbef861ee2b9c929d6d79cda9448d46077a8b2dda8b29cd52a9a2b1503f",
+      "bytes": 3818170,
+      "rows": 700749
+    },
+    "roles/base-topk-v1__modern-haaretz-b01.csv": {
+      "sha256": "e6d06d6742b33d768b9aace72f26895e4df9d7f5aecb091381f5ad2338310634",
+      "bytes": 69931199
+    },
+    "roles/base-topk-v1__modern-haaretz-b01.parquet": {
+      "sha256": "fa621ab12b88a6f289c13b8ee69c416cf87c644eaadf45cff5ad06da450e8e73",
+      "bytes": 3853467,
+      "rows": 708595
+    },
+    "roles/base-topk-v1__modern-haaretz-b02.csv": {
+      "sha256": "5577bdadd2ea29fb2aec6c139c275f43954e4923f9c4eaf8607d5e5e98e9e3a3",
+      "bytes": 69033981
+    },
+    "roles/base-topk-v1__modern-haaretz-b02.parquet": {
+      "sha256": "4da57de3545eaadd0badd2cee01957364f40c0b1c9ffb41e92b34ca57458042f",
+      "bytes": 3789564,
+      "rows": 699445
+    },
+    "roles/base-topk-v1__modern-haaretz-b03.csv": {
+      "sha256": "92015c3bec6732cc852a5cbaf308532f4f8194a7e7ca4aaeff19383d92612e3b",
+      "bytes": 69679026
+    },
+    "roles/base-topk-v1__modern-haaretz-b03.parquet": {
+      "sha256": "a5aa9fb143756c2f6017019cafe2be2b9b292992bc17bc9ca050f94ee97f48cf",
+      "bytes": 3849260,
+      "rows": 705831
+    },
+    "roles/base-topk-v1__modern-haaretz-b04.csv": {
+      "sha256": "7c1c9bcef9a61b2c8d6ccb2a2bed3c739902376847c6399dede1536dd636c58e",
+      "bytes": 70600236
+    },
+    "roles/base-topk-v1__modern-haaretz-b04.parquet": {
+      "sha256": "189cd7c7d05277d99e895336bea252af1a4b79ea5fe780db9d5a97c641abd04e",
+      "bytes": 3862602,
+      "rows": 715506
+    },
+    "roles/base-topk-v1__modern-haaretz-b05.csv": {
+      "sha256": "27bf134fea7cd5c37487fb2fde0ccda974937cd34ad25359f9d17c0bc91ddae1",
+      "bytes": 68921586
+    },
+    "roles/base-topk-v1__modern-haaretz-b05.parquet": {
+      "sha256": "6cc762b5f179dd053356c82afdfb462d739c233d96b99773ece8d7b5a6c71e51",
+      "bytes": 3837152,
+      "rows": 698227
+    },
+    "roles/base-topk-v1__modern-haaretz-b06.csv": {
+      "sha256": "21c991f5e4d9a68f11b4d987e860adfd54e3d6c2f36353128005db1272f717d5",
+      "bytes": 69554517
+    },
+    "roles/base-topk-v1__modern-haaretz-b06.parquet": {
+      "sha256": "e07c3b5d04f579e7f2993b1750a6d45d04762d24f64dcd5fbf3ded02c0f88481",
+      "bytes": 3800803,
+      "rows": 704682
+    },
+    "roles/base-topk-v1__modern-haaretz-b07.csv": {
+      "sha256": "bb9f2cc707de811e918d5fd936bf3309c08bccea96d33dcd77368976e3c2c989",
+      "bytes": 67948084
+    },
+    "roles/base-topk-v1__modern-haaretz-b07.parquet": {
+      "sha256": "333514ce2903c3ea7a4907a7fb2acd6e7d4fb320a4eb7a47e7b894342fa3f40a",
+      "bytes": 3717498,
+      "rows": 688301
+    },
+    "roles/base-topk-v1__modern-haaretz-b08.csv": {
+      "sha256": "a2589e4a11f60dd13d23dddfee313d22495e54b239c932bf40f1088ce76de696",
+      "bytes": 69711763
+    },
+    "roles/base-topk-v1__modern-haaretz-b08.parquet": {
+      "sha256": "03126e032d3ee20499447cbe105ac42ec2300dc2a8a0a36423054af90530be99",
+      "bytes": 3840499,
+      "rows": 705897
+    },
+    "roles/base-topk-v1__modern-haaretz-b09.csv": {
+      "sha256": "c3ab53a01386220e058b42a3f97118f20111a9321be85df76a725ab8ebaa4856",
+      "bytes": 68781810
+    },
+    "roles/base-topk-v1__modern-haaretz-b09.parquet": {
+      "sha256": "4b5d976282810ecfef44c8fc875b7f2aff29fcdbd52a1ebbdee21ec8144a5f0a",
+      "bytes": 3816772,
+      "rows": 696799
+    },
+    "roles/base-topk-v1__modern-haaretz-b10.csv": {
+      "sha256": "99cbbb36f3cd5d1cf497fc96fe4062b5ea753599c24fda28765d2db6813f94d4",
+      "bytes": 70664103
+    },
+    "roles/base-topk-v1__modern-haaretz-b10.parquet": {
+      "sha256": "b19f1fc306ddc03d5fe4b51ba64b57707054fc6479c5dcb838ca96925a37e471",
+      "bytes": 3927075,
+      "rows": 715883
+    },
+    "roles/base-topk-v1__modern-haaretz-b11.csv": {
+      "sha256": "78b86bf286c0171cb3eedfd080c53e5bc6d01b278dcfc0a397427f7c037dfeeb",
+      "bytes": 69908899
+    },
+    "roles/base-topk-v1__modern-haaretz-b11.parquet": {
+      "sha256": "040834e26b0eaa70aa845ccb77cc0f4b6d496041cdd8de1015547143f4c7f0f7",
+      "bytes": 3855052,
+      "rows": 708386
+    },
+    "roles/base-topk-v1__modern-haaretz-b12.csv": {
+      "sha256": "63618fcea17a275c19f425e076292dd1a4316f44d62d89ccdfe1a363b4cac82e",
+      "bytes": 69694568
+    },
+    "roles/base-topk-v1__modern-haaretz-b12.parquet": {
+      "sha256": "b8d061ae705d7f4ccafd1758f9780579c2701dcd1debf85847223468fe1f67c8",
+      "bytes": 3820459,
+      "rows": 706266
+    },
+    "roles/base-topk-v1__modern-haaretz-b13.csv": {
+      "sha256": "7bad93d1c865530fa66e0bf5ddd72dbc15cc501bfce35501028ed876137038e7",
+      "bytes": 68808152
+    },
+    "roles/base-topk-v1__modern-haaretz-b13.parquet": {
+      "sha256": "4c02446ab60e3ab2c0fd3b1272e55d413328685b5ab67610748cfb1e1c6154f5",
+      "bytes": 3764498,
+      "rows": 697312
+    },
+    "roles/base-topk-v1__modern-haaretz-b14.csv": {
+      "sha256": "cc9cd4eee68fea90d62b4f5596d6076fc10a6f2eb59fd8fe39b13db636f6ae94",
+      "bytes": 69071340
+    },
+    "roles/base-topk-v1__modern-haaretz-b14.parquet": {
+      "sha256": "df4cd8a0e2e546e1a4fae1410cb88554ddfe6132872b47203894e76cdf919781",
+      "bytes": 3783596,
+      "rows": 699741
+    },
+    "roles/base-topk-v1__modern-haaretz-b15.csv": {
+      "sha256": "e3a40bb5abee34dcff12e09248da4025f2bbdc1be50ad4576a75be315db142cb",
+      "bytes": 69727787
+    },
+    "roles/base-topk-v1__modern-haaretz-b15.parquet": {
+      "sha256": "3d109b76b2404f3095f40d5b09d7b1dc9179e3aeb32e16edde6c61dc5e42ce09",
+      "bytes": 3875491,
+      "rows": 706920
+    },
+    "roles/base-topk-v1__modern-haaretz-b16.csv": {
+      "sha256": "2edba373378a310dd0c84963fab256a8061ede8525846056e177497e09db8da9",
+      "bytes": 68615082
+    },
+    "roles/base-topk-v1__modern-haaretz-b16.parquet": {
+      "sha256": "4b494ca94c573697195f673f5277db3cbe867eb5239c6fdff07537b912509765",
+      "bytes": 3801295,
+      "rows": 695151
+    },
+    "roles/base-topk-v1__modern-haaretz-b17.csv": {
+      "sha256": "cd75d3e42831d01fae619f1a6e550982368eb1f4e4c8955fb581a22bbd3ad70d",
+      "bytes": 69551791
+    },
+    "roles/base-topk-v1__modern-haaretz-b17.parquet": {
+      "sha256": "fcd4ff242ec49b727c837be946790aafd9c9c3f815d879804d50f903711a2d14",
+      "bytes": 3827269,
+      "rows": 704803
+    },
+    "roles/base-topk-v1__modern-haaretz-b18.csv": {
+      "sha256": "829ccb11614b91ecfc65b86a1fbfba6dabbc8b885a7a3e3d531b89093d33546f",
+      "bytes": 69991767
+    },
+    "roles/base-topk-v1__modern-haaretz-b18.parquet": {
+      "sha256": "3ff8752017b28b5e05f8588924b284bce9597624f7f03b47d320d59226cc7e13",
+      "bytes": 3924807,
+      "rows": 709223
+    },
+    "roles/base-topk-v1__modern-haaretz-b19.csv": {
+      "sha256": "0ba66258238b8e6e3ded511b675f50ce34050f8e74f3fd4c745a8abe2d549258",
+      "bytes": 70215208
+    },
+    "roles/base-topk-v1__modern-haaretz-b19.parquet": {
+      "sha256": "81bc057c8595169d2c0ffa4480c6efdd6c9f53ac48c1ca94870452e8c7094f37",
+      "bytes": 3841027,
+      "rows": 711459
+    },
+    "roles/base-topk-v1__modern-knesset.parquet": {
+      "sha256": "c4b047d1b47699c24044bf8bb1f1ed66cc5cdf98978fd39b1e015f0e01903870",
+      "bytes": 8648251,
+      "rows": 1754252
+    },
+    "roles/base-topk-v1__modern-literary.csv": {
+      "sha256": "b36bc38818fd0396beb85cbc0839ff5f1a69441cae1336ef23c4578f908c4b5b",
+      "bytes": 18599264
+    },
+    "roles/base-topk-v1__modern-literary.parquet": {
+      "sha256": "3d8b5b73361954c776836c5701ea4acf71b0fd053138132618cb085d98a571a4",
+      "bytes": 945451,
+      "rows": 184699
+    },
+    "roles/base-topk-v1__modern-medical.csv": {
+      "sha256": "ed93b129d79f63aa82d4f6309f351eaf8d66f56a7e5fa259d5d455f3200cf89b",
+      "bytes": 28257097
+    },
+    "roles/base-topk-v1__modern-medical.parquet": {
+      "sha256": "5698c3303e5579dbf05873be7903ec91efe34039cbf338a9ba3e0f7865105897",
+      "bytes": 1566714,
+      "rows": 297421
+    },
+    "roles/base-topk-v1__modern-news-other.csv": {
+      "sha256": "4e67b265fc978b234278a6c5d999a04b262d3fef9d0da50650372c7e91b09a55",
+      "bytes": 25310797
+    },
+    "roles/base-topk-v1__modern-news-other.parquet": {
+      "sha256": "4fb6e11679f35fdcbfdd1456654fb3ef0c504ec7b63f8f6763716e4a2c1db592",
+      "bytes": 1426071,
+      "rows": 257489
+    },
+    "roles/base-topk-v1__modern-tapuz.csv": {
+      "sha256": "6748096e169b4bba19581036cf7cfe12411f1310e5dbe5aaf9671eb9545d800c",
+      "bytes": 11069090
+    },
+    "roles/base-topk-v1__modern-tapuz.parquet": {
+      "sha256": "55ad55c131b8727e8ce5515d147d7c7a757ac293a6fa0dd4ea0933eb14b84c13",
+      "bytes": 618271,
+      "rows": 114436
+    }
+  }
+}

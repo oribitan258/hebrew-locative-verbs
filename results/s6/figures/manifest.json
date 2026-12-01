@@ -1,0 +1,32 @@
+{
+ "dirty": false,
+ "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+ "git_tag": "s56-v1",
+ "inputs": {
+  "results/s6/both/review_agreement.csv": "db03672ee147c95c76c1fda6f85f9453cb6da126d791ffc3bb20dda304e8bcc1",
+  "results/s6/eval/paper_confusion.csv": "15a8ab08c0273381f29ffe05f1cdeea41d169c9feb77df2745c9487e9389be3c",
+  "results/s6/tables/classes.csv": "e891115b00077e14fc1730824dce70c962be257a0e35424ac1e4cb1ea085edb5",
+  "results/s6/tables/outcomes_by_genre.csv": "8710565f84ab2267319a22b41c352a87a5b7d8b84a550ed37b41d12edacaea76"
+ },
+ "label_source_note": "SILVER = AI labels (label_source = ai, D-061): agreement with SILVER, never accuracy",
+ "matplotlib": "3.11.2",
+ "outputs": {
+  "results/s6/figures/f1_classes.png": "2c6120915475de4502750e6665eb72c7048f54a99c7c73580ac523f7e82c9514",
+  "results/s6/figures/f1_classes.svg": "cc604f4aa0b6d155aad5a654b8fac44e63a977dcf0d646ba782740671f227235",
+  "results/s6/figures/f2_genre.png": "2e149d080a9e3be935a7e34b16777f93a9a4b95f5bbd4d0073588bb31bee451d",
+  "results/s6/figures/f2_genre.svg": "a98c937afbd9511c055647c77d04e057a706feb5cbe98f6e4e37bd22997537b0",
+  "results/s6/figures/f3_paper.png": "ca0349768f20f15c06778e84d2e6825581b210689749a2416f64e83b2a42ded0",
+  "results/s6/figures/f3_paper.svg": "b899a66f93c2cfbb23df4839456ccbf08cccf9cfc6a51660d30326efe1bf5844",
+  "results/s6/figures/f4_review.png": "53c289416a3585736129d5901eb9353ff4ac68dcba7f8f1d3e92edbccf1db35a",
+  "results/s6/figures/f4_review.svg": "d5c5fec7b2bb52fdbea5cbc1789b62f9c44555fff463371c01ab1eaea97a62c1",
+  "results/s6/figures/figure_data/f1_n_tokens.csv": "937393ee1aede2ae26b99ee84a42f769e5543cd9630855bda1a410b7b4bf0004",
+  "results/s6/figures/figure_data/f1_n_verbs.csv": "f2254046fd8cc7d1e63ac734aa0292cb78f0fea5b169c3aed94053fcb587def5",
+  "results/s6/figures/figure_data/f2_genre.csv": "cdce6f9840c993b67cbc07324e8153d0fc2e6c63389c8594b06f938e565db834",
+  "results/s6/figures/figure_data/f3_paper.csv": "932285e3ed6a50efa5f8daf264571a482ccb4ff8809d2aec05ad5f5f945027cc",
+  "results/s6/figures/figure_data/f4_review.csv": "acb6210fff63eda2a1a0bba8511154ae2b0fa77aaa604ccc74fa9cec4b233baf"
+ },
+ "private_outputs": {},
+ "script": "scripts/section6_figures.py",
+ "script_sha256": "d8e03d69ed5cfd50e1045e45e29442e0f3213be65bd6dbf9c3097831076d9555",
+ "what": "section6-figures-v1 (E10e)"
+}

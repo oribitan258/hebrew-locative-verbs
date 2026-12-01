@@ -1,0 +1,31 @@
+{
+ "dirty": false,
+ "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+ "git_tag": "s56-v1",
+ "inputs": {
+  "data/loc/draws/review/modern/modern-review-9db391c893/ids.csv": "0d687ed9c285b952ea26697058770d2d51a66fae7d2617d9dda82284488b68cd",
+  "data/loc/draws/review/modern/modern-review-9db391c893/manifest.json": "c9c00b25853b1ce10e66983cd697d648a8888053cfda7996a00b3f48ac0348fe",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/classes-R0/swap_candidates.parquet": "6c7f56f28d19d4aa1bb86484f13d5cb6b21c8d936944b64ee94863b678268b7c",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/classes-R0/verb_classes.parquet": "b6e0608f7022b746542646ad462b8bb2319c7c93fbd9c48f4552776d10a73083",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/classes-R0/verb_profiles.parquet": "8f7ed9787ac461732695fc4916c5075140172b8cd7d70b12396b12bb54f9fdf2",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/classes-R0/verb_signatures.parquet": "ec5f7e17231995a4e97aa63e5259079804be01cb5f0baa3f1eb309b1ad79d850",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/roles-R0/manifest.json": "1ddc5b0a526bd50ece75d17afd74887617208f31c4d720a2c0a13f336d1aa5b7",
+  "data/loc/silver/jobs/review-modern-91ce1bb5ed/FROZEN.json": "9f49e4f74d86db5ccfd6ac1b788d4cc241221f6c58abc834b64526be71e1c5d7",
+  "data/loc/silver/jobs/review-modern-91ce1bb5ed/final/review-modern-91ce1bb5ed_silver.csv": "24acd82a61f183a1d515168dfd76f63af1aff03fd2173eee732035af344122f6",
+  "data/loc/silver/jobs/review-modern-91ce1bb5ed/qc.json": "b3de1d95ccc52686d59435bcc09320b605d3f88fb55f88c9611b8d1f77af8e6f"
+ },
+ "label_source_note": "SILVER = AI labels (label_source = ai, D-061): agreement with SILVER, never accuracy",
+ "outputs": {
+  "results/s6/both/candidate_pools.csv": "ee52ce5cf80d1c25721154eff521f67eb32c3ec984682de8c4a202cf37f874e3",
+  "results/s6/both/candidates.csv": "101be51e187e2efdd9e93da9a6066e117d160121ff7de87431117791414470fe",
+  "results/s6/both/confirmation.csv": "76e65f0c0a3cb105e74b60fb31da09f4dbf477000505907986d2efe996f09e83",
+  "results/s6/both/review_agreement.csv": "db03672ee147c95c76c1fda6f85f9453cb6da126d791ffc3bb20dda304e8bcc1",
+  "results/s6/both/summary.json": "8ee2ca3f3c7e60df1975e944ef1720e34dc93826bcc6d90810832376048a36b4"
+ },
+ "private_outputs": {
+  "data/s6/both/review_rows.csv": "0ff8bf617371038b3fb6a07f763aecb1f08ebc846845615ef322f78857a809be"
+ },
+ "script": "scripts/section6_both.py",
+ "script_sha256": "1d850fb50fcb5bbf13507eea24f1328640cf2722c5034717589aa94d36b16107",
+ "what": "section6-both-v1 (E10c)"
+}

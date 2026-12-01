@@ -1,0 +1,31 @@
+{
+ "note": "SILVER = AI labels; the screen uses only the instances where SILVER found Frame A or B; counts and single word forms only",
+ "rules": "see the docstring of scripts/section6_screen.py (fixed before the first run)",
+ "supporting_instances": 22,
+ "units": {
+  "unit:בא": {
+   "a_all": 2,
+   "b_all": 1,
+   "basis": "intransitive motion verb: the mover is the subject; the Frame A objects look like post-verbal subjects tagged obj, the Frame B objects are bare place nouns (goal / source); no internal Locatum argument",
+   "status": "c_artefact"
+  },
+  "unit:זכה": {
+   "a_all": 1,
+   "b_all": 2,
+   "basis": "זכה ב-פרס ~ זיכה X ב-פרס: transfer of possession, not space; both Frame B forms are spelled like the Piel זיכה (ambiguous), so the strict sensitivity loses Frame B",
+   "status": "d_non_spatial"
+  },
+  "unit:יצא": {
+   "a_all": 4,
+   "b_all": 3,
+   "basis": "intransitive motion verb: the mover is the subject; the Frame A objects look like post-verbal subjects tagged obj, the Frame B objects are bare place nouns (goal / source); no internal Locatum argument; the Frame B ב- phrase is temporal (יום)",
+   "status": "c_artefact"
+  },
+  "unit:נכנס": {
+   "a_all": 8,
+   "b_all": 1,
+   "basis": "intransitive motion verb: the mover is the subject; the Frame A objects look like post-verbal subjects tagged obj, the Frame B objects are bare place nouns (goal / source); no internal Locatum argument",
+   "status": "c_artefact"
+  }
+ }
+}

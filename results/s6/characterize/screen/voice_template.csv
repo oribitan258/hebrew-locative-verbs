@@ -1,0 +1,9 @@
+﻿unit,frame,voice,template_proxy,n
+unit:בא,A,active,Simple,2
+unit:בא,B,active,Simple,1
+unit:זכה,A,active,Simple,1
+unit:זכה,B,active,Simple,2
+unit:יצא,A,active,Simple,4
+unit:יצא,B,active,Simple,3
+unit:נכנס,A,unknown,Simple,8
+unit:נכנס,B,unknown,Simple,1

@@ -1,0 +1,26 @@
+{
+ "dirty": false,
+ "git_commit": "f0f8b711b856ddae1a12d299acea21585a3ad868",
+ "git_tag": "s56-v1",
+ "inputs": {
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/classes-R0/manifest.json": "5452190aeea15121cbb789fe78fdcf3e7b5387e7be7e49cbe2f3f7f2ec56e797",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/classes-R0/verb_classes.parquet": "b6e0608f7022b746542646ad462b8bb2319c7c93fbd9c48f4552776d10a73083",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/classes-R0/verb_preps.parquet": "2528037013e58a83b1a54333a5509456d7dd865fd6d70acc590ea34a09ad7a74",
+  "data/loc/modern/modern-all-verbs-66a5e7f8a7/manifest.json": "f7a783addf43374f5299ddcac36ff2305deec6a726ecf92fc7696c76d9d60544",
+  "data/loc/silver/jobs/template-modern-bf11721467/FROZEN.json": "a9c494aff116dd7b98b18314973243dc56330819c2f0fac4b751ecb855f94caa",
+  "data/loc/silver/jobs/template-modern-bf11721467/final/template_check.csv": "f6411ea40e54bcb5b8fbd9328933cfe9a023d42e52f7f1323bb9b2447bccc8c1",
+  "data/loc/silver/jobs/template-modern-bf11721467/qc.json": "68f623ce823e09351ba8f657037f0f972599fe0a671a5f8c9f60b595fca6ca00",
+  "results/s6/both/confirmation.csv": "76e65f0c0a3cb105e74b60fb31da09f4dbf477000505907986d2efe996f09e83"
+ },
+ "label_source_note": "SILVER = AI labels (label_source = ai, D-061): agreement with SILVER, never accuracy",
+ "outputs": {
+  "results/s6/characterize/genre.csv": "c588c7f82b0c05e2d728189fed7547a3a6cc0937bc0be7b71c7f98952fefb6be",
+  "results/s6/characterize/summary.json": "ef05dca93546ebc1fd94e8267e3e4cf1a24e0c5e740049b731a8901ec04e3c2a",
+  "results/s6/characterize/template_check.csv": "8885706df2b1a1e523e598a1c9908f1f9842f729a09e50052d9f8e86e3f8c69b",
+  "results/s6/characterize/verbs.csv": "001142c280895e15ed953e69fa9bf2236afe4b22d1593b512c492b3afcf56a1b"
+ },
+ "private_outputs": {},
+ "script": "scripts/section6_characterize.py",
+ "script_sha256": "01e79c24986e8ded04f26d16f4f60044acd0a020a53a861b2181040cd55b0142",
+ "what": "section6-characterize-v1 (E10d)"
+}
