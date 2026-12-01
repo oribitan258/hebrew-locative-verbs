@@ -759,7 +759,8 @@ Next: start → E<n+1>
 - B9 (E-done, information; not fixed, D-083 addendum): `publication_hygiene.py` crashes printing its summary to a
   piped cp1252 console (use `PYTHONIOENCODING=utf-8`); `review_pdf.py` needs an absolute `--out` and a wait for Edge
   on some computers; `gh repo fork <repo> --remote` is rejected by gh 2.106 (add the remote by hand).
-- B10 (D-084): at §9–§10, a separate, clean, compact submission package (report, research code, dependencies, cited
+- B10 (D-084, + its addendum of editorial decisions: what goes in the main report, the shared §5 + §6 appendix, the
+  package, or is omitted): at §9–§10, a separate, clean, compact submission package (report, research code, dependencies, cited
   results, reproduction instructions, AI disclosure), built from the repo without deleting from it. Not started; no
   cleanup before Ori opens §9–§10.
 - B7 (O3, information): the historical `--exclude-typed` lists held 727 rows (Hazal 213, Medieval 199, Haskala 315;

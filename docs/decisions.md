@@ -2952,3 +2952,63 @@ Design: [m6_design.md](m6_design.md).
   5. **Not now.** No cleanup, selection or packaging before Ori opens §9–§10. The package's exact contents are
      planned then (Plan Mode) and approved by Ori.
 - *Unchanged:* §5 and §6 COMPLETE; §1, §7, §8, §9 and §10 not opened; D4 and the old EA paused.
+- *Addendum (2026-12-01, approved by Ori): editorial decisions for integrating §5 and §6 into the §9 report and the
+  §10 package.* For future use only: no editing, cleanup, packaging or analysis now.
+  - **Principles.**
+    - The final report is **one document**. The four review PDFs (`docs/pdf/SECTION_5*.pdf`, `SECTION_6*.pdf`) are
+      not submitted as they are.
+    - The report is assembled at §9 **from** the completed chapters. `docs/SECTION_5*.md`, `docs/SECTION_6*.md`, the
+      review PDFs, `results/**`, `scripts/**` and every research artefact stay unchanged in the repo. All cuts below
+      apply only to the assembled report.
+    - Every cut changes presentation, never a result. Each number keeps its status label and its trace to a
+      committed table.
+    - **Destinations:** the **main report** (the chapters); one **shared appendix** for §5 + §6 (about 6–8 pages);
+      the **submission package** (README, results, code); or **omitted** (duplicates).
+  - **Main report: §5.** Chapter 5.1–5.9 in full, with one change: 5.1 is shortened to the claim and the research
+    question, and refers to the paper summary of §1.1 instead of repeating it. Kept in full: Table 5.6, 5.8 and the
+    5.9 conclusions per §5 bullet.
+  - **Main report: §6.** Chapter 6.1–6.9, with these changes:
+    - Table 6.3 is replaced by one sentence citing Table 5.5. It is identical (44 entries, 0 differences).
+    - 6.1–6.2 refer to the shared definitions instead of restating them.
+    - The 6.7 bullet on agreement with the test silver cites Table 5.1 instead of repeating its numbers.
+    - 6.8 "feedback to §5" becomes "implications for §5": items 1–4 are kept; item 5 (a repeat of 6.4) is dropped.
+  - **Main report: shared across §5 and §6.**
+    - One definition block: frames A / B, classes, verb key / unit, SILVER = "agreement, never accuracy", the status
+      labels (primary / sensitivity / descriptive / exploratory).
+    - One bibliography and one note on the paper's page numbering, instead of one per chapter.
+    - The AI disclosure stays in each method section (D-081 item 4), plus the report's one-line acknowledgment.
+    - One sentence in the method section: every number is traceable to a committed table and reproducible (pointing
+      to the package).
+  - **Shared appendix (§5 + §6):**
+    - §5 supplement:
+      - נ1 method details: the lexicon note, argument extraction, the pre-registered R0 / R1 / R2 choice, the
+        evaluation split;
+      - tables נ1 + figure נ1 (the full outcome split), נ2 (classes and sensitivity), נ5 (Table 1 combined keys),
+        נ6 (templates) and נ7 (the nine entries by threshold);
+      - the exploratory-analyses paragraph.
+    - §6 supplement:
+      - נ1 method details: verb units, views, the comparison sets, the candidate sources, the artefact-screen rules,
+        the template check, SILVER κ;
+      - tables נ1 (sensitivity), נ2 (key kinds), נ4 + figure נ1 (per genre), נ5 (paper comparison by key group and
+        threshold) and נ7 (candidate pools);
+      - נ3 (unlemmatized) is optional.
+    - The chapters' pointers to "the supplement" are re-pointed to the appendix.
+  - **Submission package only (not in the report):**
+    - the traceability tables (§5 supplement נ3, 17 pages; §6 supplement נ3, 18 pages), represented by
+      `evidence_map.csv` and the QC scripts;
+    - the reproduction notes (both נ4), in the package README, including the statement that restricted SILVER data
+      is not public (D-083 item 6);
+    - §5 tables נ3 (identity detail) and נ4 (the data of Figure 5.2), as CSVs in the results.
+  - **Omitted (duplicates):**
+    - §6 table נ6 (= Figure 6.2) and נ8 (= Figure 6.3);
+    - §6 Table 6.3 (= Table 5.5);
+    - repeated definitions, references and page-numbering notes.
+  - **Package scope (item 1, made concrete):**
+    - in: the assembled report; the research code (`src/hebloc`, the report-only `scripts/section5_*.py` /
+      `section6_*.py`, `config/`); dependencies (`pyproject.toml`, `uv.lock`); the cited results
+      (`results/stats/`, `results/loc/section5*/`, `results/s6/`); one README with reproduction instructions and
+      the AI disclosure;
+    - out: the item 2 exclusions, plus the review PDFs and the chapter Markdown as separate files (the report
+      replaces them).
+
+    The exact file list is planned and approved when Ori opens §9–§10.
