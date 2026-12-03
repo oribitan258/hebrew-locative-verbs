@@ -3152,16 +3152,16 @@ Design: [m6_design.md](m6_design.md).
 - *Result.* The 10 vector types that the limit never reaches (part of speech, morphology, the verb's own morphology, word2vec) and
   the binyan check are identical. Still 13 of 150 classifiers meet the conditions: "lemmas, window 2" in Modern no longer
   does (F1 0.478 → 0.443), and "words, window 1" in Haskala now does, barely (0.462; chance 0.460). **The conclusions are unchanged.**
-- *Updated.* `results/s7/`, `docs/SECTION_7.md` and its supplement (with review PDFs), and the report copies. Approved by Ori and
-  pushed: D-091.
+- *Updated.* `results/s7/`, `docs/SECTION_7.md` and its supplement (with review PDFs), and the report copies. Approved by Ori;
+  the push: D-091.
 
 ### D-091 · §7 and the language editing of §1–§7 are closed; how §8 begins (2026-12-03) · accepted by Ori
 - *Closed.* Ori approved the correction of D-090 and the updated results. §7 (D-086) and the language editing (D-088, D-089)
   are COMPLETE. The eight PDFs in `docs/report/` equal a fresh build from their source, in text and appearance.
-- *Publication check before the push* (`scripts/publication_hygiene.py`, the 11 unpushed commits): no corpus text (positive
-  control 10 / 10), no secret, no oversized file. Two kinds of finding, both accepted:
+- *Publication check before the push* (`scripts/publication_hygiene.py`, all unpushed commits): **FAIL, so nothing was pushed.** No
+  corpus text (positive control 10 / 10), no secret, no oversized file. Two kinds of finding, **waiting for Ori's decision**:
   - the PDFs lie outside `docs/pdf/`: they are the deliverables that D-089 places in `docs/report/`;
-  - the local user path in this file was already public (as in D-082).
+  - the local user path in this file was already public (as in D-082, where Ori approved the check).
 
   The script is unchanged, so it will report the same two kinds again.
 - *§8 = the next session; not started.*
