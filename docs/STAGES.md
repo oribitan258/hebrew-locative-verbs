@@ -268,7 +268,7 @@ only orders the approved work, names who hands what to whom, and says when the n
     - **Final sync verified (2026-12-01):** Ori and Efrat both at `0ad9ea3` = `origin/main`, tracked trees clean, tags = remote, all four review PDFs present. D-083 item 8 is met; E-done is closed.
     - **D-084:** the final submission package (§9–§10) is a separate, clean, compact package built from the repo.
       It is recorded now and **not** started.
-    - **Next for Ori: §7 (the classifier), by the four stages of D-086** (plan approved 2026-12-03). §1, §8, §9 and §10
+    - **Next for Ori: §7 (the classifier), by the four stages of D-086** (stages 1–3 done 2026-12-03; Ori reviews the results before stage 4). §1, §8, §9 and §10
       need Ori's opening. D4 and the old EA stay paused.
 - §6: **COMPLETE (2026-12-01, E-done; merge `0c44175`).** Earlier: Efrat has done EF, E3, E4, ES (parts 1 and 2), E5 and **E6** (deliveries 4–6 received 2026-11-24).
   **`s56-v1` is released (2026-11-28): her next stage is E7** (the §6 announcement), then E8–E12. **The Mikra audit draw was delivered (`data/outbox/ori-g6/`, M9),

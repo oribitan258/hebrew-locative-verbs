@@ -1,0 +1,16 @@
+﻿corpus,binyan,n_verbs,always_A,mean_of_30
+mikra,Causative,36,0.8611,0.6796
+mikra,Intensive,12,0.3333,0.2611
+mikra,Simple,52,0.5000,0.4981
+hazal,Causative,41,0.8049,0.6472
+hazal,Intensive,18,0.2778,0.3259
+hazal,Simple,76,0.5132,0.4895
+medieval,Causative,39,0.8205,0.6632
+medieval,Intensive,18,0.2778,0.3296
+medieval,Simple,70,0.5286,0.4829
+haskala,Causative,43,0.8140,0.6667
+haskala,Intensive,18,0.2778,0.3389
+haskala,Simple,74,0.5135,0.4716
+modern,Causative,41,0.8049,0.7033
+modern,Intensive,19,0.2632,0.3965
+modern,Simple,74,0.5405,0.4541

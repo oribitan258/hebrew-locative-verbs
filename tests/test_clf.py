@@ -4,8 +4,10 @@ import duckdb
 import numpy as np
 import pandas as pd
 import pytest
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
-from hebloc.clf import dataset, features
+from hebloc.clf import dataset, features, train
 
 
 def tok(sent, i, form, lemma, upos, head, deprel, prefix=None, suffix=None, **kw):
@@ -63,3 +65,34 @@ def test_word2vec_is_weighted_by_frequency():
 def test_labels_come_from_the_paper_only():
     lex = dataset.lexicon()
     assert lex.label.value_counts().to_dict() == {"A": 96, "A/B": 45, "B": 37}
+
+
+def synthetic(signal: float):
+    rng = np.random.default_rng(1)
+    y = np.array(["A"] * 60 + ["A/B"] * 30 + ["B"] * 10)
+    x = rng.normal(size=(100, 300))
+    x[:, :3] += signal * (y[:, None] == np.array(train.LABELS))
+    verbs = pd.DataFrame({"verb": [f"v{i}" for i in range(100)], "root": [f"r{i // 2}" for i in range(100)],
+                          "binyan": "Simple", "label": y, "occurrences": 10})
+    return x, verbs
+
+
+def test_training_finds_a_planted_signal_and_nothing_in_noise(monkeypatch):
+    cfg = dataset.config()
+    cfg["evaluation"]["label_shuffles"] = 20
+    monkeypatch.setattr(dataset, "config", lambda: cfg)
+    for signal, expected in ((8.0, True), (0.0, False)):
+        x, verbs = synthetic(signal)
+        table, _ = train.evaluate({"x": x}, verbs, jobs=1)
+        assert table.set_index("vector").sufficient["x"] == expected
+
+
+def test_folds_keep_roots_together_and_rotation_changes_nothing():
+    x, verbs = synthetic(2.0)
+    y, roots = verbs.label.to_numpy(dtype="U3"), verbs.root.to_numpy()
+    fold = train.make_folds(y, roots, 10, 7)
+    assert pd.Series(fold).groupby(roots).nunique().max() == 1
+    test = fold == 0
+    a, b = train.prepare(x[~test], x[test])
+    plain = make_pipeline(StandardScaler(), train.classifier()).fit(x[~test], y[~test])
+    assert np.allclose(train.classifier().fit(a, y[~test]).predict_proba(b), plain.predict_proba(x[test]), atol=1e-2)
