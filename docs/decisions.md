@@ -3133,3 +3133,5 @@ Design: [m6_design.md](m6_design.md).
 - *§1.1:* Ori approved one content addition, the two central claims of the paper (pp. 1–10). No further additions.
 - *§4 approved (2026-12-03).* The dep share in Hazal is 4.9% everywhere (`deprel.csv`: 4.852%). The verb share in Haskala gets no
   unsupported explanation; the recommendation on the Aramaic verses stays; 4.2.2 makes no causal claim about the period.
+- *§5 and its appendix approved (2026-12-03).* The category *may change* with the binyan (not "is determined by" it). Figure 5.3 of the
+  report copy spells the verb "היזה", as the text does; its data and the original figure are unchanged.
