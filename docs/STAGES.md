@@ -12,7 +12,7 @@ only orders the approved work, names who hands what to whom, and says when the n
 > recorded in the repo (this file, `docs/decisions.md`, `docs/HANDOFF.md`, the protocol). Never rely on a plan file.
 
 **Current position (updated by Ori's `end-of-session`):**
-- **★ NEXT for Ori: plan §9, the final report (D-093).** Eligible in the next session. §8 is COMPLETE; its push waits for Ori.
+- **★ NEXT for Ori: plan §9, the final report, in Plan Mode (D-094).** Eligible in the next session. §8 is COMPLETE and pushed.
 - §5: **P0** done and pushed (2026-11-21). **P1** = the D-062 fix, released as tag `s56-r1.2` (0396a2b, pushed
   2026-11-21).
   - **O1 done (2026-11-21):** job `noun-mikra-r2` frozen (979 lemmas; final sha256 `47dc464e…c064`; κ 0.907;
@@ -273,9 +273,9 @@ only orders the approved work, names who hands what to whom, and says when the n
       (D-090).
     - **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE (D-091)**: approved by Ori and pushed (`main` only).
     - **★ 2026-12-03: §8 is COMPLETE (D-092, D-093)**: DictaBERT vectors in the §7 classifier; chapter `docs/report/chapter_8.pdf`, approved by Ori.
-      Committed locally; **not pushed** (the push needs Ori's approval and a hygiene exception for the PDF).
-    - **NEXT SESSION = §9, the final report (D-093), not started.** Begin with the §9 instructions in `project.pdf` and the open points of
-      D-093; then a plan for Ori's approval. §10 stays closed. D4 and the old EA stay paused.
+      Pushed with Ori's approval (`main` only; the two exceptions are in D-093).
+    - **NEXT SESSION = §9, the final report, not started.** Start in **Plan Mode** and follow Ori's instructions in **D-094**
+      (`docs/decisions.md`): first a plan for Ori's approval. §10 stays closed. D4 and the old EA stay paused.
 - §6: **COMPLETE (2026-12-01, E-done; merge `0c44175`).** Earlier: Efrat has done EF, E3, E4, ES (parts 1 and 2), E5 and **E6** (deliveries 4–6 received 2026-11-24).
   **`s56-v1` is released (2026-11-28): her next stage is E7** (the §6 announcement), then E8–E12. **The Mikra audit draw was delivered (`data/outbox/ori-g6/`, M9),
   but EA is ON HOLD (D-076) until Ori decides after D2.** Her progress is in her `STATE.md`.

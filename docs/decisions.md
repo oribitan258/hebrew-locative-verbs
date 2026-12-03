@@ -3222,9 +3222,37 @@ Design: [m6_design.md](m6_design.md).
   - Against the verb's own morphology it is numerical only (+0.04; −0.05 to 0.14), also when the two are combined (+0.05; −0.04 to 0.14).
   - On the 97 common verbs the advantage over morphology disappears (0.47 and 0.47). The sentence alone gives inconsistent results.
 - *Dropped:* 385 of 46,591 occurrences (0.8%), in texts longer than the model's 512 tokens.
-- *Push: NOT done, not approved.* Before it: `scripts/publication_hygiene.py` on the unpushed commits, and Ori's approval of the exception for
-  `docs/report/chapter_8.pdf` (`11bdd91fee`), as D-091 requires.
-- *Next session = §9, the final report; not started.* Begin with the §9 instructions in `project.pdf`, then a plan for Ori's approval.
+- *Push: approved by Ori (2026-12-03), `main` only.* The publication check (`scripts/publication_hygiene.py`, all unpushed commits) says **FAIL**: no
+  corpus text (positive control 10 / 10), no secret, no oversized file, but two findings. Ori approved these two exceptions, and nothing else:
+  - `docs/report/chapter_8.pdf` (git blob `11bdd91fee`), a PDF outside `docs/pdf/`;
+  - the local user path in this file, already public and excepted in D-091.
+
+  The script and its general rules are unchanged. Any other file or finding, including the PDF of the final report, needs its own approval.
+- *Next session = §9, the final report; not started.* Ori's instructions for it: D-094.
   Open points: those of D-091 (the AI disclosure for §1 and §4; the Jurafsky & Martin draft; page numbers), and a uniform AI disclosure:
   8.6 names Claude Code for the code, the analyses and the text, and chapters 1–7 have no such statement. D-084 (the submission package) belongs to
   §9–§10. §10 stays closed; D4 and the old EA stay paused.
+
+### D-094 · §9, the final report: Ori's instructions for the next session (2026-12-03) · accepted by Ori
+**§9 is not started.** The next session begins in **Plan Mode**. Nothing is written or edited before Ori approves the full plan (the proposed
+structure, the length and the stages). Ori's instructions, verbatim:
+
+> בתחילת הסשן הבא:
+>
+> - קרא בעיון את הוראות סעיף 9 במטלה המקורית והגדר בדיוק מה הדוח נדרש לכלול.
+> - עבור על כל הפרקים המאושרים, הנספחים וקובצי המקור שבתיקיית docs/report.
+> - תכנן כיצד לחבר את כלל הפרקים לדוח אחד רציף, תוך הסרת כפילויות, יצירת מעברים טבעיים בין הפרקים, איחוד המקורות, המספור, המונחים וההפניות.
+> - קבע אילו חלקים מהנספחים ייכללו בדוח הסופי ואילו יישמרו כחומר משלים.
+> - תכנן את המבוא, הסיכום והמסקנות הכוללות על סמך המחקר שכבר ביצענו.
+> - דאג לגילוי נאות, אחיד ומדויק על השימוש בבינה מלאכותית.
+>
+> הדוח חייב לעמוד בדיוק בדרישות המטלה, בלי הרחבות מיותרות ובלי פתיחה מחדש של המחקר.
+>
+> דגש מחייב על העריכה הלשונית: יש לבצע עריכה כוללת של הדוח, לרבות הפרקים שכבר אושרו והחלקים שנכתבו בידי חברי הקבוצה. השפה תהיה עברית אקדמית טבעית, אנושית וסטודנטיאלית, ברורה, תמציתית ומדויקת. יש להימנע מניסוחים מלאכותיים, חזרתיות, משפטים מסורבלים ופרטים טכניים פנימיים שאינם רלוונטיים למרצה.
+>
+> שמור על התוצאות, המשמעות המחקרית וההסתייגויות הקיימות. אין לשנות ממצאים במסגרת העריכה.
+>
+> בסשן הבא נתחיל ב-Plan Mode. הצג תוכנית מלאה להכנת הדוח, לרבות המבנה המוצע, היקפו ושלבי הביצוע, לאישורי לפני תחילת העבודה.
+
+- *Inputs:* the nine approved PDFs in `docs/report/` (chapters 1, 4, 5, 6, 7, 8; appendices of 5, 6, 7) and their text in `docs/report/source/`.
+- *Also in force:* the writing style (D-087), the open points in D-091 and D-093, and the submission package (D-084).

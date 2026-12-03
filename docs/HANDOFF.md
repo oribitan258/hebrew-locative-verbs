@@ -1,8 +1,8 @@
-# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; ★ §1–§8 COMPLETE (D-093; §8 not pushed); NEXT = §9; §10 closed; D4 / old EA paused
+# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; ★ §1–§8 COMPLETE (D-093); NEXT = §9 (D-094); §10 closed; D4 / old EA paused
 
 ## ★ CURRENT POSITION (read first; updated by every `end-of-session`)
 
-- **★ NEXT: `start` → plan §9 (the final report) with Ori (D-093).** Details below.
+- **★ NEXT: `start` → plan §9 (the final report) in Plan Mode, by Ori's instructions in D-094.**
 - **The ordered workflow is [STAGES.md](STAGES.md).** Every session: `start` (STAGES.md §1) → one stage →
   `end-of-session` (STAGES.md §2: CONTINUE / SEND TO PARTNER / WAIT).
 - **2026-12-01: E-done DONE → ★ §6 COMPLETE** (D-083 addendum E-done).
@@ -34,9 +34,9 @@
     (D-090).
   - **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE (D-091)**: approved by Ori and pushed (`main` only).
   - **★ 2026-12-03: §8 is COMPLETE (D-092, D-093)**: DictaBERT vectors in the §7 classifier; chapter `docs/report/chapter_8.pdf`, approved by Ori.
-    Committed locally; **not pushed** (the push needs Ori's approval and a hygiene exception for the PDF).
-  - **NEXT SESSION = §9, the final report (D-093), not started.** Begin with the §9 instructions in `project.pdf` and the open points of
-    D-093; then a plan for Ori's approval. §10 stays closed. D4 and the old EA stay paused.
+    Pushed with Ori's approval (`main` only; the two exceptions are in D-093).
+  - **NEXT SESSION = §9, the final report, not started.** Start in **Plan Mode** and follow Ori's instructions in **D-094**
+    (`docs/decisions.md`): first a plan for Ori's approval. §10 stays closed. D4 and the old EA stay paused.
 - **D-083 (2026-12-01; approved by Ori): how §6 ends.**
   - Efrat owns all of §6: the computations, statistics, tables, figures, analysis, the Hebrew chapter
     `docs/SECTION_6.md` (+ supplement) and its review PDFs, with the §5 conventions.

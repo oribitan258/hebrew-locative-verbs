@@ -20,7 +20,7 @@ Status: **living document.** Part 1 (M0–M6) is done; M7 review is pending.
       (G2), and follows the pre-registered rules of D-059 (addendum).
 - Efrat does no manual data work (D-061); her steps are EFRAT_SECTION_6 §9.2 as amended.
 - **No paid external API** (D-054).
-- **2026-12-03: §1–§8 are complete; §9 is next (D-093).** Still closed until Ori opens them: §10 and §4 R7.
+- **2026-12-03: §1–§8 are complete; §9 is next (D-094).** Still closed until Ori opens them: §10 and §4 R7.
 
 Authoritative spec: `project.pdf` (Hebrew; local copy, not in git). Paper: Doron & Dubnov (2017), *The locative alternation
 in Biblical (and Modern) Hebrew*, `DoronDubnov_revised.pdf`.
@@ -63,7 +63,7 @@ Assignment stages (`project.pdf`):
 tag `s56-v1`; her next stage is E7.** Optional D3 task (2026-11-24): the Modern nouns-r3 list → `noun-modern-r3` (stage EN, M11) → noun types v2.1. **D-083 (2026-12-01): Efrat owns all of §6 (computations, analysis, the Hebrew chapter `docs/SECTION_6.md` + review PDFs); no intermediate deliveries; she stays at `s56-v1` until E11; E12 = one pull request from her fork after a private backup of the restricted data and a publication-hygiene PASS; E-done = Ori's light merge check, then the squash merge and the sync of both computers.** Stages: [STAGES.md](STAGES.md) §4 |
 | §7 | Classifiers (lexical, morphological, syntactic and word2vec features; 10-fold CV; Acc/P/R/F1) | **★ COMPLETE (2026-12-03, D-091):** [SECTION_7.md](SECTION_7.md) and its appendix. Features chosen inside every fold, everything rerun (D-090); approved and pushed |
 | §8 | LLM integration | **★ COMPLETE (2026-12-03, D-092, D-093):** DictaBERT vectors in the §7 classifier; [chapter](report/source/chapter_8.md), results in `results/s8/`. Significantly better than word2vec; not shown to be better than the verb's own morphology |
-| §9 | Report | Partial: the §4 part (`stats_report.md` + draft `stats_analysis.md`), the §5 chapter ([SECTION_5.md](SECTION_5.md), COMPLETE) and the §6 chapter ([SECTION_6.md](SECTION_6.md), COMPLETE); integration and final formatting wait for Ori's opening (D-081, D-084). **The §1–§8 chapters are ready: [report/](report/) (D-089, D-093). §9 is next** |
+| §9 | Report | Partial: the §4 part (`stats_report.md` + draft `stats_analysis.md`), the §5 chapter ([SECTION_5.md](SECTION_5.md), COMPLETE) and the §6 chapter ([SECTION_6.md](SECTION_6.md), COMPLETE); integration and final formatting wait for Ori's opening (D-081, D-084). **The §1–§8 chapters are ready: [report/](report/) (D-089, D-093). §9 is next: Ori's instructions are in D-094** |
 | §10 | Submission (report, data, code) | Not started. Code is in the public repo. **D-084 (2026-12-01):** the submission is a separate, clean, compact package built from the repo (report, research code, dependencies, cited results, reproduction instructions, AI disclosure; no internal workflow docs, abandoned experiments, temporary/duplicate files, prompts or agent logs). The editorial decisions for integrating §5 and §6 (main report / shared appendix / package / omitted) are in the D-084 addendum. Planned and built only when Ori opens §9–§10 |
 | §11 | Personal initiative | Ongoing. Examples: parser accuracy on all of Mikra vs BHSA; full provenance; exact-units merge |
 
