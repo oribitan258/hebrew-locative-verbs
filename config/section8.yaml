@@ -1,0 +1,36 @@
+# Section 8 (DictaBERT): definitions fixed BEFORE any vector is computed or classifier trained (D-092).
+# Do not change them after seeing results. Verbs, labels, folds, classifier and measures: config/section7.yaml.
+
+model:                          # frozen, never fine-tuned; runs locally and offline
+  repo: dicta-il/dictabert      # CC-BY-4.0
+  revision: 8884c6db002aba4002ee638fe4070c92e9ffbbf1
+  dir: data/models/dictabert
+  sha256:
+    model.safetensors: a1c1a5fcbd7e356083f19963397b27615e174d324a5e7a03b38e39c6bb28fbd8
+    vocab.txt: 0fb90bfa35244d26f0065d1fcd0b5becc3da3d44d616a7e2aacaf6320b9fa2d0
+
+occurrences:
+  per_verb: 100                 # at most, per corpus: the smallest md5(salt + instance_id); labels are not used
+  salt: "section8:"
+  same_list: true               # both versions use the same occurrences; one unusable in either is dropped from both
+
+vectors:                        # per occurrence: mean of the last 4 layers; per verb: mean over its occurrences
+  bert_verb: mean of all sub-words of the verb's written word, in its sentence
+  bert_context: the whole written word (with prefixes and suffixes) is replaced by ONE [MASK]; its vector.
+                # every other identified occurrence of the same root in the text is masked too
+combination:
+  bert_verb+own_morph: equal average of the class probabilities of the two classifiers (no learned weights)
+
+evaluation:
+  # chance level: for each of the 200 label shuffles of Section 7, the best of all 33 classifiers (30 + these 3); 95th percentile.
+  # It applies to the new classifiers only. The 30 must reproduce results/s7/predictions.csv exactly.
+  comparisons:                  # macro-F1 difference, averaged over the five corpora (all verbs)
+    - [bert_verb, word2vec]
+    - [bert_verb, own_morph]
+    - [bert_verb+own_morph, own_morph]
+  bootstrap:                    # roots are resampled; the same roots are drawn in all five corpora
+    samples: 10000
+    seed: 8
+    strata: the set of categories of the root's verbs
+    joint_confidence: 0.95      # Bonferroni over the 3 comparisons: each interval is 98.33%
+  improvement: the whole interval is above 0

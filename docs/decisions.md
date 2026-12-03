@@ -3186,3 +3186,26 @@ Design: [m6_design.md](m6_design.md).
   - which draft of Jurafsky & Martin was used in §1 (a question for Efrat);
   - page numbers restart in every PDF.
 - *Closed or paused.* §9 and §10 stay closed; D4 and the old EA stay paused.
+
+### D-092 · §8: DictaBERT vectors in the §7 classifier; the plan (2026-12-03) · accepted by Ori
+- *The lecturer's suggestion (passed on by Ori):* use Dicta's Hebrew word embeddings, feed them to a classifier and check whether
+  they improve the earlier results. §8 is a free choice of an AI tool; this is a suggestion, not a requirement.
+- *Direction.* Contextual vectors of `dicta-il/dictabert`, not another word2vec (§7 already tested a static one). The link "Dicta's
+  LLM models" in project.pdf §8 leads to the DictaBERT collection.
+- *Question.* Does DictaBERT's representation of the verb improve the classification into A, B and A/B, and is the information in
+  the verb itself or in the sentence around it?
+- *Method* (exact definitions: `config/section8.yaml`, fixed before any vector is computed). Three new classifiers on the verbs, folds and
+  classifier of §7: the verb in its sentence; the sentence with the verb masked; the first one combined with the verb's own morphology.
+- *Not chosen:* asking DictaLM for the category directly (only the small model fits this computer; the answer depends on the prompt,
+  and there are no separate data to tune it); correcting the frames of §5–§6 (they are closed).
+- *Technical decisions, taken before execution at Ori's request:*
+  1. **Leakage.** The model stays frozen. A verb's vector uses only its own occurrences, drawn without labels. Filling,
+     standardization and feature choice use the training verbs of each fold; verbs of one root stay together.
+  2. **Sub-words and masking.** The verb is located by its character span. All its sub-words are averaged. Masking replaces the whole
+     word by one `[MASK]`, so its length is hidden too, and also masks other occurrences of the same root. Same occurrences in both.
+  3. **Intervals.** Roots are resampled, the same ones in all five corpora, with Bonferroni over three planned comparisons.
+  4. **Chance level.** The best of all 33 classifiers in every shuffle, not of the 3 new ones only.
+- *Stages:* 1 definitions; 2 vectors; 3 training and analysis (**Ori approves the results**); 4 the Hebrew chapter in `docs/report/`
+  (**Ori approves the chapter, and separately the push**).
+- *STOP* if the model does not load, the verb cannot be located, or a frozen file would change. Weak results are reported; they are never a
+  reason to add models or change definitions. §1–§7 stay unchanged.
