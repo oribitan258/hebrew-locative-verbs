@@ -3135,3 +3135,5 @@ Design: [m6_design.md](m6_design.md).
   unsupported explanation; the recommendation on the Aramaic verses stays; 4.2.2 makes no causal claim about the period.
 - *§5 and its appendix approved (2026-12-03).* The category *may change* with the binyan (not "is determined by" it). Figure 5.3 of the
   report copy spells the verb "היזה", as the text does; its data and the original figure are unchanged.
+- *§6 and its appendix approved (2026-12-03).* The path-verb reading in 6.6.2 is worded as an interpretation that was not checked
+  directly; "no new verb" refers to the checked sample only. The recommendations in 6.8 stay as recommendations for later work.
