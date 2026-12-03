@@ -3116,3 +3116,18 @@ Design: [m6_design.md](m6_design.md).
   versions are new files in the central folder. The editorial cuts of the D-084 addendum still wait for the assembly (§9).
 - *Not now.* No editing or PDF before the next session. §8, §9 and §10 stay closed; D4 and the old EA stay paused; no push
   without Ori's approval.
+
+### D-089 · Language editing of §1–§7: the approved plan (2026-12-03) · accepted by Ori
+- *Scope.* Language editing only. No new content, sources, analyses or calculations; every number, result, conclusion and
+  reservation is kept. Content gaps are shown to Ori separately and never fixed without approval. §8 stays closed.
+- *Order.* 1 → 4 → 5 → 6 → 7 (final check). One section at a time: a PDF, then Ori's approval, then a local commit. No push.
+- *Where.* `docs/report/` (`chapter_N.pdf`, appendices for 5–7) and `docs/report/source/` (edited text, figures). Build:
+  `scripts/review_pdf.py` with an absolute `--out` and `PYTHONUTF8=1`. The source documents stay unchanged.
+- *§2–§3* need no chapter. The existing short opening of §4 is enough; no expansion now.
+- *§1 and §4* come from Efrat's Word file (`docs/currentDOCfor1-4.docx`, local only, never committed). The 16 additional
+  analyses of §4 are kept with their reservation and are never presented as verified.
+- *§5–§6.* Internal names and codes are removed; the traceability and reproduction parts stay in the original supplements;
+  references to the non-existent chapters 2–3 go to the opening of §4, or are dropped.
+- *AI disclosure* for §1 and §4 is handled in the final report.
+- *§1 sources:* Ori approved adding Doron & Dubnov (2017).
+- *§1.1:* Ori approved one content addition, the two central claims of the paper (pp. 1–10). No further additions.
