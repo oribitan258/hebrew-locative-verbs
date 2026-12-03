@@ -3158,12 +3158,21 @@ Design: [m6_design.md](m6_design.md).
 ### D-091 · §7 and the language editing of §1–§7 are closed; how §8 begins (2026-12-03) · accepted by Ori
 - *Closed.* Ori approved the correction of D-090 and the updated results. §7 (D-086) and the language editing (D-088, D-089)
   are COMPLETE. The eight PDFs in `docs/report/` equal a fresh build from their source, in text and appearance.
-- *Publication check before the push* (`scripts/publication_hygiene.py`, all unpushed commits): **FAIL, so nothing was pushed.** No
-  corpus text (positive control 10 / 10), no secret, no oversized file. Two kinds of finding, **waiting for Ori's decision**:
-  - the PDFs lie outside `docs/pdf/`: they are the deliverables that D-089 places in `docs/report/`;
-  - the local user path in this file was already public (as in D-082, where Ori approved the check).
+- *Publication check before the push* (`scripts/publication_hygiene.py`, all unpushed commits): **FAIL; pushed only after Ori's approval.** No
+  corpus text (positive control 10 / 10), no secret, no oversized file. Ori approved these two exceptions
+  (2026-12-03), and nothing else:
+  - these eight PDFs outside `docs/pdf/` (git blob ids):
+    - `docs/report/chapter_1.pdf` (`f6108d5a6a`)
+    - `docs/report/chapter_4.pdf` (`6b24f68cce`)
+    - `docs/report/chapter_5.pdf` (`db26a76e24`)
+    - `docs/report/chapter_5_appendix.pdf` (`4a3478d743`)
+    - `docs/report/chapter_6.pdf` (`cf8944551a`)
+    - `docs/report/chapter_6_appendix.pdf` (`d14dda2c91`)
+    - `docs/report/chapter_7.pdf` (`a47bf0c491`)
+    - `docs/report/chapter_7_appendix.pdf` (`359f5e4cfc`)
+  - the local user path in this file, which was already public.
 
-  The script is unchanged, so it will report the same two kinds again.
+  The script and its general rules are unchanged. Any other file or finding, including the future §8 PDF, needs its own approval.
 - *§8 = the next session; not started.*
   - It begins with the §8 instructions in `project.pdf`, possible research directions and the lecturer's suggestion, which Ori
     brings at the start of the session.

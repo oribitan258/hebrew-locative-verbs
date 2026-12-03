@@ -5,6 +5,8 @@ Test Doron & Dubnov (2017) "Locative Alternation Preposition Identity" (verbs th
 Frame A [Locatum = direct object] and Frame B [Location = direct object] keep the same preposition:
 ב- for putting, מן/מ- for removal) on 5 Hebrew corpora, using Dicta's parser.
 
+**★ NEXT (2026-12-03): `start` → plan §8 with Ori (D-091). §1–§7 are complete; the history follows.**
+
 **CURRENT SCOPE (2026-11-21): stage 3, Phase B + the AI-only SILVER workflow (D-061) RELEASED as R1.1 = tag `s56-r1.1`
 (G1 done: commits ebabdfc + 5341964, pushed). Efrat runs her silver steps (EFRAT_SECTION_6 §9.2 steps 4–9). Ori's
 silver steps run one per session (docs/STAGES.md §3); Phase C NOT started (needs G2).**
@@ -177,7 +179,7 @@ completeness. Local docs commit; no push, no tag.
 - **2026-12-03: the language editing of §1–§7 is finished (D-088, D-089).**
   - Eight PDFs in `docs/report/` (chapters 1, 4, 5, 6, 7; appendices of 5, 6, 7); edited text in `docs/report/source/`.
   - The original §5 / §6 files stay unchanged (D-084). `docs/currentDOCfor1-4.docx` is never committed.
-- **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE** (D-091): approved by Ori. **NOT pushed yet**: the hygiene scan reported FAIL, and Ori decides on its findings (D-091).
+- **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE** (D-091): approved by Ori and pushed (`main` only).
 - **NEXT SESSION = §8** (D-091; opened by Ori for the next session, not started):
   - Begin with the §8 instructions in `project.pdf`, possible research directions and the lecturer's suggestion, which **Ori
     brings at the start of the session**. Do not guess it.

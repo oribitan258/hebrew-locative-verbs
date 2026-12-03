@@ -1,7 +1,8 @@
-# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; ★ §1–§7 COMPLETE, push waits for Ori (D-091); NEXT = §8; §9–§10 closed; D4 / old EA paused
+# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; ★ §1–§7 COMPLETE, pushed (D-091); NEXT = §8; §9–§10 closed; D4 / old EA paused
 
 ## ★ CURRENT POSITION (read first; updated by every `end-of-session`)
 
+- **★ NEXT: `start` → plan §8 with Ori (D-091).** Details below.
 - **The ordered workflow is [STAGES.md](STAGES.md).** Every session: `start` (STAGES.md §1) → one stage →
   `end-of-session` (STAGES.md §2: CONTINUE / SEND TO PARTNER / WAIT).
 - **2026-12-01: E-done DONE → ★ §6 COMPLETE** (D-083 addendum E-done).
@@ -31,7 +32,7 @@
   - Known tool issues recorded, not fixed (STAGES §9 B9).
   - **2026-12-03: the language editing of §1–§7 is finished (D-088, D-089): eight PDFs in `docs/report/`.** The §7 results were corrected
     (D-090).
-  - **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE (D-091)**: approved by Ori. **NOT pushed yet**: the hygiene scan reported FAIL, and Ori decides on its findings (D-091).
+  - **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE (D-091)**: approved by Ori and pushed (`main` only).
   - **NEXT SESSION = §8 (D-091), not started.** Begin with the §8 instructions in `project.pdf`, possible research directions and
     the lecturer's suggestion, which Ori brings. Then as in §7: direction → plan → stages → check of the results → Hebrew
     chapter; the final PDF joins `docs/report/`.

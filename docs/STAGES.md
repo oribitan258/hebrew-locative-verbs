@@ -12,6 +12,7 @@ only orders the approved work, names who hands what to whom, and says when the n
 > recorded in the repo (this file, `docs/decisions.md`, `docs/HANDOFF.md`, the protocol). Never rely on a plan file.
 
 **Current position (updated by Ori's `end-of-session`):**
+- **★ NEXT for Ori: plan §8 (D-091).** Eligible now: Ori opened it on 2026-12-03 and brings the lecturer's suggestion.
 - §5: **P0** done and pushed (2026-11-21). **P1** = the D-062 fix, released as tag `s56-r1.2` (0396a2b, pushed
   2026-11-21).
   - **O1 done (2026-11-21):** job `noun-mikra-r2` frozen (979 lemmas; final sha256 `47dc464e…c064`; κ 0.907;
@@ -270,7 +271,7 @@ only orders the approved work, names who hands what to whom, and says when the n
       It is recorded now and **not** started.
     - **2026-12-03: the language editing of §1–§7 is finished (D-088, D-089): eight PDFs in `docs/report/`.** The §7 results were corrected
       (D-090).
-    - **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE (D-091)**: approved by Ori. **NOT pushed yet**: the hygiene scan reported FAIL, and Ori decides on its findings (D-091).
+    - **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE (D-091)**: approved by Ori and pushed (`main` only).
     - **NEXT SESSION = §8 (D-091), not started.** Begin with the §8 instructions in `project.pdf`, possible research directions and
       the lecturer's suggestion, which Ori brings. Then as in §7: direction → plan → stages → check of the results → Hebrew
       chapter; the final PDF joins `docs/report/`.
