@@ -1,4 +1,4 @@
-# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; next: WAIT for Ori's opening of §1 / §7–§10; D4 / old EA paused
+# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; next: PLAN §7 (D-085, Plan Mode); §1 / §8–§10 closed; D4 / old EA paused
 
 ## ★ CURRENT POSITION (read first; updated by every `end-of-session`)
 
@@ -29,8 +29,9 @@
 
     No cleanup now.
   - Known tool issues recorded, not fixed (STAGES §9 B9).
-  - **Next for Ori: WAIT.** No new research section without Ori's opening (§1, §7, §8, §9, §10). D4 and the old EA
-    stay paused.
+  - **Next for Ori (2026-12-03, D-085): plan §7 (the classifier)** in a fresh session, in Plan Mode, from project.pdf §7
+    and the lecturer's answers in D-085. Nothing is implemented before Ori approves the plan. §1, §8, §9 and §10 stay
+    closed until Ori opens them. D4 and the old EA stay paused.
 - **D-083 (2026-12-01; approved by Ori): how §6 ends.**
   - Efrat owns all of §6: the computations, statistics, tables, figures, analysis, the Hebrew chapter
     `docs/SECTION_6.md` (+ supplement) and its review PDFs, with the §5 conventions.

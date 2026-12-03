@@ -172,8 +172,11 @@ completeness. Local docs commit; no push, no tag.
   - **D-084:** the final submission (§9–§10) = a separate, clean, compact package built from the repo (no internal
     workflow docs, abandoned experiments, temporary or duplicate files, prompts or agent logs; AI disclosure and
     reproducibility kept). **Not started; no cleanup now.**
-  - **Next for Ori: WAIT** for his opening of §1 / §7 / §8 / §9 / §10. D4 and EA stay paused. No new research
-    section without Ori.
+- **2026-12-03: D-085, NEXT = PLAN §7 (the classifier).**
+  - Fresh session, Plan Mode, on Ori's computer. **Read D-085 in `docs/decisions.md` first:** the lecturer's answers
+    verbatim, what they settle and what is still open. Then project.pdf §7.
+  - Nothing is implemented before Ori approves the plan. Never assume an answer to an open question.
+  - §1, §8, §9 and §10 stay closed until Ori opens them. D4 and EA stay paused.
 - **THE ORDERED WORKFLOW IS `docs/STAGES.md`** (both people, through §5 and §6 completion): every session starts with
   `start` (STAGES.md §1: sync, checks, the next eligible stage) and ends with `end-of-session` (STAGES.md §2: update
   the docs, then exactly one of CONTINUE / SEND TO PARTNER / WAIT). One stage per session. Plan files are not durable:
@@ -228,7 +231,7 @@ completeness. Local docs commit; no push, no tag.
   **Since D-061** Claude Code makes all data labels as SILVER, under the protocol, in isolated workspaces, with the
   user's own Claude Code login. It never makes human gold, never labels at run time, and never changes a frozen
   silver job.
-- **Still roadmap-only** (`docs/roadmap.md`) until Ori explicitly opens them: §7 classifiers, the rest of §8, and §4
+- **Still roadmap-only** (`docs/roadmap.md`) until Ori explicitly opens them: §7 classifiers (planning opened, D-085), the rest of §8, and §4
   R7/Part B.
 
 - **New session? Type `start`** → `docs/STAGES.md` §1 (then `docs/HANDOFF.md` "Current position" for detail).
@@ -243,7 +246,7 @@ completeness. Local docs commit; no push, no tag.
     - Central statistics are computed once, on Ori's computer.
   - **Efrat is responsible for §6 on Modern**, on her computer, following `docs/EFRAT_SECTION_6.md`. She reuses the
     shared code and definitions: no frame definitions or extractor of her own.
-  - §7 is out of scope.
+  - §7 is out of scope of this workflow (its planning: D-085).
   - **One shared methodology `S56-v1`** for §5 and §6, written in `docs/EFRAT_SECTION_6.md`, which is
     self-contained. It contains:
     - the exact §5/§6 requirements;

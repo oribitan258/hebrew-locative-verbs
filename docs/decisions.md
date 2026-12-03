@@ -3012,3 +3012,50 @@ Design: [m6_design.md](m6_design.md).
       replaces them).
 
     The exact file list is planned and approved when Ori opens §9–§10.
+
+### D-085 · §7 (classifier): the lecturer's answers; Ori opens the PLANNING of §7 for the next session (2026-12-03) · recorded
+- *Why.* project.pdf §7 left several points open. Ori sent questions to the lecturer. These answers, together with
+  project.pdf §7, are the basis of the §7 plan.
+- *The lecturer's answer (verbatim, passed on by Ori 2026-12-03):*
+
+  > כמובן שלהשתמש בספריה של מסווגים - נתתי שתיים כאלה
+  >
+  > אימון המסווג = להכין אוסף דוגמאות (אפשר רק לפעלים מהמאמר, אפשר לעוד - אם מצאתם כאלה), כאשר כל דוגמא היא זוג של
+  > ווקטור מאפיינים והקטגוריה שלו A/B/A-B. יש הרבה אפשרויות לווקטור המאפיינים, כל אחת מהן מגדירה מסווג אחר (כל אימון
+  > על סוג של ווקטור מאפיינים בונה מודל למסווג אחר):
+  > - מילים
+  > - למות
+  > - חלקי דיבר
+  > - מאפיינים מורפולוגיים
+  > - מאפיינים תחביריים
+  > - שילובים ביניהם
+  > - כל הנ"ל בחלונות שונים (אחד/שנים/שלוש לפני/אחרי, כאלה שקשורים על ידי חץ בניתוח התחבירי)
+  > - הווקטור של הפועל על פי word2vec
+
+- *Said orally (Ori's report, 2026-12-02):* "30 vectors per verb" = 30 **types of representation** per verb, not 30
+  occurrences. The lecturer did not list the 30.
+- *What this settles:*
+  1. **Examples:** pairs of (feature vector, category). The categories are A, B and A/B.
+  2. **Verbs:** the paper's verbs are enough. More verbs are optional, only "if you found such".
+  3. **One vector type = one classifier:** each type of feature vector is trained and evaluated separately.
+  4. **Feature types:** words; lemmas; parts of speech; morphological features; syntactic features; combinations; the
+     verb's word2vec vector.
+  5. **Windows:** all of these (except word2vec) in several windows: 1 / 2 / 3 before / after the verb, and the words
+     linked to it by an arc of the dependency tree.
+  6. **Software:** an existing classifier library, not our own implementation.
+- *Still open (ask; never assume):*
+  - **Which two classifier libraries** the lecturer gave. They are not named in `project.pdf` (text or links) or in
+    `nlp-intro-short.pptx` (slides or notes). Ori checks the lecturer's messages or the course site.
+  - **Which Dicta word2vec model.** project.pdf says one exists, but gives no link. The fallbacks in roadmap R5 need
+    Ori's approval.
+- *To settle in the plan (our choices, stated in the report):* the composition of the 30 representations; the corpora
+  (project.pdf asks whether the result depends on the corpus); rare verbs and combined keys; class imbalance (96 A,
+  45 A/B, 37 B); who does the work.
+- *Known facts for the plan:*
+  - The lexicon has 178 core entries with the paper's class.
+  - §6 found no new verb to add (`SECTION_6.md` 6.6, 6.8).
+  - Our automatic §5 / §6 classes agree weakly with the paper, so they are not a reliable source of labels.
+  - Using the resolver's A / B decisions as features would be circular.
+- *Scope.* Ori opens the **planning** of §7: next session, in Plan Mode. Nothing is implemented before Ori approves the
+  plan. This supersedes "§7 is out of scope" (2026-11-19) for planning only. §1, §8, §9 and §10 stay closed; §5 and §6
+  stay COMPLETE; D4 and the old EA stay paused.
