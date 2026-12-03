@@ -177,8 +177,14 @@ completeness. Local docs commit; no push, no tag.
 - **2026-12-03: the language editing of §1–§7 is finished (D-088, D-089).**
   - Eight PDFs in `docs/report/` (chapters 1, 4, 5, 6, 7; appendices of 5, 6, 7); edited text in `docs/report/source/`.
   - The original §5 / §6 files stay unchanged (D-084). `docs/currentDOCfor1-4.docx` is never committed.
-  - **Open: Ori's final approval of the corrected §7, then the push.**
-  - §8, §9 and §10 stay closed until Ori opens them. D4 and EA stay paused.
+- **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE** (D-091): approved by Ori and pushed (`main` only).
+- **NEXT SESSION = §8** (D-091; opened by Ori for the next session, not started):
+  - Begin with the §8 instructions in `project.pdf`, possible research directions and the lecturer's suggestion, which **Ori
+    brings at the start of the session**. Do not guess it.
+  - Work exactly as in §7: choose a direction → an ordered plan → staged execution → check the results → a Hebrew chapter.
+    Same research quality and writing style.
+  - At the end, the §8 PDF (and an appendix only if needed) joins `docs/report/`.
+  - §9 and §10 stay closed until Ori opens them. D4 and EA stay paused.
 - **THE ORDERED WORKFLOW IS `docs/STAGES.md`** (both people, through §5 and §6 completion): every session starts with
   `start` (STAGES.md §1: sync, checks, the next eligible stage) and ends with `end-of-session` (STAGES.md §2: update
   the docs, then exactly one of CONTINUE / SEND TO PARTNER / WAIT). One stage per session. Plan files are not durable:
@@ -233,7 +239,7 @@ completeness. Local docs commit; no push, no tag.
   **Since D-061** Claude Code makes all data labels as SILVER, under the protocol, in isolated workspaces, with the
   user's own Claude Code login. It never makes human gold, never labels at run time, and never changes a frozen
   silver job.
-- **Still roadmap-only** (`docs/roadmap.md`) until Ori explicitly opens them: §7 classifiers (planning opened, D-085), the rest of §8, and §4
+- **Still roadmap-only** (`docs/roadmap.md`) until Ori explicitly opens them: §9, §10 and §4
   R7/Part B.
 
 - **New session? Type `start`** → `docs/STAGES.md` §1 (then `docs/HANDOFF.md` "Current position" for detail).
@@ -608,5 +614,5 @@ notebooks/     exploration only — never pipeline logic
   - then H1 (the historical corpora, centrally) → O4 (coverage) → ★ O5;
   - **CHECKPOINT 2** (G7, paused) = tag `s56-v1` for Efrat + the historical test-silver question only (D-079: no
     Ori/Adi split, no Adi workflow).
-  - Still closed until Ori opens them: §7, the rest of §8, §4 R7 extras (Part B); later §1 summaries, §9 report,
+  - §1 and §4–§7 are complete, §8 is next (D-091). Still closed until Ori opens them: §4 R7 extras (Part B), §9 report,
     §10 submission.

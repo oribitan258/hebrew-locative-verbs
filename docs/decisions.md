@@ -3152,5 +3152,28 @@ Design: [m6_design.md](m6_design.md).
 - *Result.* The 10 vector types that the limit never reaches (part of speech, morphology, the verb's own morphology, word2vec) and
   the binyan check are identical. Still 13 of 150 classifiers meet the conditions: "lemmas, window 2" in Modern no longer
   does (F1 0.478 → 0.443), and "words, window 1" in Haskala now does, barely (0.462; chance 0.460). **The conclusions are unchanged.**
-- *Updated.* `results/s7/`, `docs/SECTION_7.md` and its supplement (with review PDFs), and the report copies. Local commit; the push waits
-  for Ori's final approval.
+- *Updated.* `results/s7/`, `docs/SECTION_7.md` and its supplement (with review PDFs), and the report copies. Approved by Ori and
+  pushed: D-091.
+
+### D-091 · §7 and the language editing of §1–§7 are closed; how §8 begins (2026-12-03) · accepted by Ori
+- *Closed.* Ori approved the correction of D-090 and the updated results. §7 (D-086) and the language editing (D-088, D-089)
+  are COMPLETE. The eight PDFs in `docs/report/` equal a fresh build from their source, in text and appearance.
+- *Publication check before the push* (`scripts/publication_hygiene.py`, the 11 unpushed commits): no corpus text (positive
+  control 10 / 10), no secret, no oversized file. Two kinds of finding, both accepted:
+  - the PDFs lie outside `docs/pdf/`: they are the deliverables that D-089 places in `docs/report/`;
+  - the local user path in this file was already public (as in D-082).
+
+  The script is unchanged, so it will report the same two kinds again.
+- *§8 = the next session; not started.*
+  - It begins with the §8 instructions in `project.pdf`, possible research directions and the lecturer's suggestion, which Ori
+    brings at the start of the session.
+  - It is done exactly as §7 was (D-086): choose a direction; an ordered plan; staged execution; a check of the results; a Hebrew
+    chapter in the approved style (D-087). Ori approves the plan, the results, the chapter and the push.
+  - Its PDF, and an appendix only if needed, joins `docs/report/`.
+  - In force as before: no paid external API without Ori's separate approval (D-054), AI labels are SILVER (D-061), and the AI
+    disclosure in the report.
+- *Still open for the final report (§9):*
+  - the AI disclosure for §1 and §4;
+  - which draft of Jurafsky & Martin was used in §1 (a question for Efrat);
+  - page numbers restart in every PDF.
+- *Closed or paused.* §9 and §10 stay closed; D4 and the old EA stay paused.

@@ -269,8 +269,12 @@ only orders the approved work, names who hands what to whom, and says when the n
     - **D-084:** the final submission package (§9–§10) is a separate, clean, compact package built from the repo.
       It is recorded now and **not** started.
     - **2026-12-03: the language editing of §1–§7 is finished (D-088, D-089): eight PDFs in `docs/report/`.** The §7 results were corrected
-      (D-090). Next: Ori's final approval of the corrected §7, then the push.
-      §8, §9 and §10 stay closed. D4 and the old EA stay paused.
+      (D-090).
+    - **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE (D-091)**: approved by Ori and pushed (`main` only).
+    - **NEXT SESSION = §8 (D-091), not started.** Begin with the §8 instructions in `project.pdf`, possible research directions and
+      the lecturer's suggestion, which Ori brings. Then as in §7: direction → plan → stages → check of the results → Hebrew
+      chapter; the final PDF joins `docs/report/`.
+    - §9 and §10 stay closed. D4 and the old EA stay paused.
 - §6: **COMPLETE (2026-12-01, E-done; merge `0c44175`).** Earlier: Efrat has done EF, E3, E4, ES (parts 1 and 2), E5 and **E6** (deliveries 4–6 received 2026-11-24).
   **`s56-v1` is released (2026-11-28): her next stage is E7** (the §6 announcement), then E8–E12. **The Mikra audit draw was delivered (`data/outbox/ori-g6/`, M9),
   but EA is ON HOLD (D-076) until Ori decides after D2.** Her progress is in her `STATE.md`.

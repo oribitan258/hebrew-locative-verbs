@@ -1,4 +1,4 @@
-# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; §1–§7 chapters edited (D-089), final approval and push open; §8–§10 closed; D4 / old EA paused
+# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; ★ §1–§7 COMPLETE, pushed (D-091); NEXT = §8; §9–§10 closed; D4 / old EA paused
 
 ## ★ CURRENT POSITION (read first; updated by every `end-of-session`)
 
@@ -30,8 +30,12 @@
     No cleanup now.
   - Known tool issues recorded, not fixed (STAGES §9 B9).
   - **2026-12-03: the language editing of §1–§7 is finished (D-088, D-089): eight PDFs in `docs/report/`.** The §7 results were corrected
-    (D-090). Next: Ori's final approval of the corrected §7, then the push.
-    §8, §9 and §10 stay closed. D4 and the old EA stay paused.
+    (D-090).
+  - **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE (D-091)**: approved by Ori and pushed (`main` only).
+  - **NEXT SESSION = §8 (D-091), not started.** Begin with the §8 instructions in `project.pdf`, possible research directions and
+    the lecturer's suggestion, which Ori brings. Then as in §7: direction → plan → stages → check of the results → Hebrew
+    chapter; the final PDF joins `docs/report/`.
+  - §9 and §10 stay closed. D4 and the old EA stay paused.
 - **D-083 (2026-12-01; approved by Ori): how §6 ends.**
   - Efrat owns all of §6: the computations, statistics, tables, figures, analysis, the Hebrew chapter
     `docs/SECTION_6.md` (+ supplement) and its review PDFs, with the §5 conventions.
