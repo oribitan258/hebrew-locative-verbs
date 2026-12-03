@@ -29,9 +29,8 @@
 
     No cleanup now.
   - Known tool issues recorded, not fixed (STAGES §9 B9).
-  - **Next for Ori (2026-12-03, D-085): plan §7 (the classifier)** in a fresh session, in Plan Mode, from project.pdf §7
-    and the lecturer's answers in D-085. Nothing is implemented before Ori approves the plan. §1, §8, §9 and §10 stay
-    closed until Ori opens them. D4 and the old EA stay paused.
+  - **Next for Ori: §7 (the classifier), by the four stages of D-086** (plan approved 2026-12-03). §1, §8, §9 and §10
+    stay closed until Ori opens them. D4 and the old EA stay paused.
 - **D-083 (2026-12-01; approved by Ori): how §6 ends.**
   - Efrat owns all of §6: the computations, statistics, tables, figures, analysis, the Hebrew chapter
     `docs/SECTION_6.md` (+ supplement) and its review PDFs, with the §5 conventions.

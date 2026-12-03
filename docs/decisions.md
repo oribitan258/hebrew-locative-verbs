@@ -3059,3 +3059,27 @@ Design: [m6_design.md](m6_design.md).
 - *Scope.* Ori opens the **planning** of §7: next session, in Plan Mode. Nothing is implemented before Ori approves the
   plan. This supersedes "§7 is out of scope" (2026-11-19) for planning only. §1, §8, §9 and §10 stay closed; §5 and §6
   stay COMPLETE; D4 and the old EA stay paused.
+
+### D-086 · §7 (classifier): the plan, and the working principles from now on (2026-12-03) · accepted by Ori
+- *Method* (exact definitions: `config/section7.yaml`, fixed before any training).
+  - One example = one verb of the paper, labelled with the paper's class. Our automatic §5 / §6 classes are never labels
+    or features.
+  - 30 vector types, each its own classifier, with 10-fold cross-validation in each of the five corpora. Corpora are
+    compared on the verbs common to all five.
+  - Beyond the assignment: only two baselines and a chance control, needed to say which features "suffice".
+- *Tools.* scikit-learn ≤ 1.9.0 (1.9.1 is blocked by Smart App Control); the lecturer's two libraries are unknown.
+  word2vec = Dicta's Sefaria vectors from the BEREL paper; that the lecturer meant these is our assumption.
+- *Stages.*
+  1. Setup and fixed definitions.
+  2. Dataset and vectors (`src/hebloc/clf/`, `tests/test_clf.py`, `results/s7/verbs.csv`). Expected verbs: Mikra 100,
+     Hazal 135, Medieval 127, Haskala 135, Modern 134, common 97.
+  3. Training, evaluation, analysis (`results/s7/`) and a command that classifies a verb. **Ori approves the results.**
+  4. The Hebrew chapter `docs/SECTION_7.md` + PDF. **Ori approves the chapter and the push.**
+- *Approvals.* Local commits at stage ends are approved; a push is not.
+- *STOP* if the word2vec file is unusable or a frozen file would change. Weak results are reported, and never a reason to
+  change the list of 30.
+- *Team.* Ori works alone. A partner can join later: the training code (on artificial data), the figures or the chapter;
+  one owner per file and one add-only pull request (D-083).
+- *Limits to report.* Few B verbs (10–21 per corpus). The labels describe Biblical Hebrew. Some occurrences are not the
+  verb (זרע in Mikra: 7 of 30).
+- *Working principles (Ori):* `CLAUDE.md`, "Working with Ori".

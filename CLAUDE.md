@@ -172,10 +172,9 @@ completeness. Local docs commit; no push, no tag.
   - **D-084:** the final submission (§9–§10) = a separate, clean, compact package built from the repo (no internal
     workflow docs, abandoned experiments, temporary or duplicate files, prompts or agent logs; AI disclosure and
     reproducibility kept). **Not started; no cleanup now.**
-- **2026-12-03: D-085, NEXT = PLAN §7 (the classifier).**
-  - Fresh session, Plan Mode, on Ori's computer. **Read D-085 in `docs/decisions.md` first:** the lecturer's answers
-    verbatim, what they settle and what is still open. Then project.pdf §7.
-  - Nothing is implemented before Ori approves the plan. Never assume an answer to an open question.
+- **2026-12-03: §7 (the classifier) IN PROGRESS. Ori approved the plan (D-086); the lecturer's answers are in D-085.**
+  - Work by the four stages of D-086 and `config/section7.yaml`. Never assume an answer to an open question.
+  - Ori approves the results (stage 3), the chapter and any push (stage 4).
   - §1, §8, §9 and §10 stay closed until Ori opens them. D4 and EA stay paused.
 - **THE ORDERED WORKFLOW IS `docs/STAGES.md`** (both people, through §5 and §6 completion): every session starts with
   `start` (STAGES.md §1: sync, checks, the next eligible stage) and ends with `end-of-session` (STAGES.md §2: update
@@ -299,8 +298,19 @@ completeness. Local docs commit; no push, no tag.
 - No large run without an approved pilot (M3 gate). Runs are sharded, resumable, manifest-logged.
 - Modern corpus coverage: decided by the user — **Option A, all of Modern** (D-041).
 - Dicta output on historical Hebrew is NOT ground truth: measure and report its accuracy.
-- Talk to the user in English. End every milestone with a plain-language summary:
-  what was built, why, how it works, how we know it works. User approves before the next milestone.
+- Language (Ori, 2026-12-03): conversation with Ori in Hebrew; code, commits and technical docs in English; report
+  chapters in Hebrew.
+
+## Working with Ori (principles, 2026-12-03, D-086)
+- Follow the assignment and the lecturer's clarifications exactly. No research beyond them without a significant reason
+  and Ori's approval.
+- Plan clear stages in advance, each with a goal and a completion condition.
+- Prefer simple, efficient, reliable solutions. Avoid excess documentation, approval rounds and checks.
+- Make sure Ori understands the important research decisions before moving on.
+- Keep it possible for a team member to join later.
+- Replies are short, to the point and in Hebrew; technical detail only when a decision needs it or Ori asks.
+- End every stage with a short summary: what we did; why; whether it succeeded; how it advances the assignment; what
+  comes next.
 
 ## Team (Ori, Efrat, Adi) — read if you are helping a partner
 - **Workflow (plan approved, coverage A, D-041):** each person clones the PUBLIC repo (no invitation),

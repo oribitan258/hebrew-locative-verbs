@@ -1,0 +1,53 @@
+# Section 7 (classifier): definitions fixed BEFORE any training (D-086). Do not change them after seeing results.
+
+dataset:
+  lexicon: config/ident/I-3p-ee9b370a92/locative_verbs.yaml   # label = the paper's class (A, A/B, B), core entries only
+  min_occurrences: 5            # per corpus; occurrences whose verb_key is exactly one core entry
+  extractions:                  # frozen Section 5 outputs in data/loc/<corpus>/ (read-only)
+    mikra: mikra-lexicon-050bcb214f
+    hazal: hazal-lexicon-5e96e5fef0
+    medieval: medieval-lexicon-b3831ff285
+    haskala: haskala-lexicon-449ebadb17
+    modern: modern-lexicon-809d3c3aef
+
+# A vector = for each feature, the share of the verb's occurrences in which it appears in the context.
+# The verb itself and punctuation are not part of the context. Never a feature: the Section 5-6 A/B decisions,
+# or anything from the paper except the binyan.
+contexts:
+  w1: 1 word before and 1 after the verb      # before / after are kept apart
+  w2: 2 words before and 2 after
+  w3: 3 words before and 3 after
+  arc: words linked to the verb by one arc    # parent / child are kept apart
+families:
+  word: written form
+  lemma: Dicta lemma
+  pos: part of speech
+  morph: gender, number, person, tense
+  syntax: dependency relation, with its preposition if there is one
+
+vectors:                        # 30 types = 30 classifiers per corpus
+  - {families: [word, lemma, pos, morph, syntax], contexts: [w1, w2, w3, arc]}         # 5 x 4 = 20
+  - {tree_paths: [2, 3]}                                                               # 2: relation paths from the verb
+  - {own_morph: true}                                                                  # 1: the verb's inflection, suffixes, binyan
+  - {word2vec: true}                                                                   # 1
+  - combinations:                                                                      # 6, all in the arc context
+      - [lemma, pos]
+      - [lemma, morph]
+      - [lemma, syntax]
+      - [pos, morph, syntax]
+      - [lemma, pos, morph, syntax]
+      - [lemma, pos, morph, syntax, own_morph, word2vec]
+max_features: 1000              # per family and context: the features found with the most verbs (labels are not used)
+
+word2vec:                       # Dicta, BEREL paper (arXiv 2208.01875, section 6); Rabbinic Hebrew, 100 dimensions
+  file: data/external/word2vec_sefaria/vecs_Sefaria.txt
+  sha256: ad1499013cc225665acd12370d3b60e0b8a3c7e292594cd875849c3d6fef2414
+  verb_vector: average over the verb's written forms, weighted by frequency; a verb with no vector gets the training average
+
+evaluation:
+  classifier: scikit-learn LogisticRegression (C = 1, class_weight = balanced) after standardization
+  folds: 10                     # stratified; verbs of the same root stay in the same fold
+  seed: 7
+  measures: [accuracy, precision, recall, f1]   # per class and macro; macro-F1 is the main measure
+  baselines: [always_A, frequency]
+  label_shuffles: 200           # chance level = 95th percentile of the best shuffled classifier
