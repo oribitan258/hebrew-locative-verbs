@@ -3087,3 +3087,9 @@ Design: [m6_design.md](m6_design.md).
   added after the results were known** (the binyan alone vs the verb's own morphology; `results/s7/binyan_check.csv`),
   labelled as such in the chapter. Stage 4: `docs/SECTION_7.md`, its supplement and review PDFs are written and wait for
   Ori's approval; no push before it.
+
+### D-087 · Writing principles for the whole final report (2026-12-03) · accepted by Ori
+- The principles are in `CLAUDE.md`, "Writing the report". They apply to every chapter when the report is assembled (§9),
+  including §5 and §6; their chapter files stay unchanged until then (D-084).
+- First applied to the §7 chapter and its appendix: language and style only, no change to the research. One AI disclosure
+  that was missing was added (the check of the 30 occurrences of זרע).

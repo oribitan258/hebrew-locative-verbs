@@ -312,6 +312,17 @@ completeness. Local docs commit; no push, no tag.
 - End every stage with a short summary: what we did; why; whether it succeeded; how it advances the assignment; what
   comes next.
 
+## Writing the report (Ori, 2026-12-03, D-087; applies to every chapter of the final report)
+- Natural, human academic Hebrew, at the level of computer science students submitting a research paper to a lecturer.
+- Clear, precise, concise sentences, with natural connectives, syntax and punctuation. No inflated or showy wording.
+- No template sentences, repetitions, artificial expressions or mechanical structures.
+- Bold, dashes, colons and lists only where they are needed. Sentences and paragraphs follow from one another; they are
+  not a series of disconnected statements.
+- Technical terms only when required.
+- No internal file names, extensions, paths, development stages or project-management details. Refer to appendices and
+  tables as in any academic paper; reproduction commands go in the README.
+- Never at the cost of accuracy: keep every number, conclusion, reservation and the AI disclosure. No deliberate errors.
+
 ## Team (Ori, Efrat, Adi) — read if you are helping a partner
 - **Workflow (plan approved, coverage A, D-041):** each person clones the PUBLIC repo (no invitation),
   opens it in VS Code + Claude Code and says "Read PARTNER_START.md and follow it". Claude Code sets up

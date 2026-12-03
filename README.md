@@ -13,6 +13,18 @@ Academic NLP mini-project (Ben-Gurion University, 2027). It tests Doron & Dubnov
 - Full roadmap: [docs/roadmap.md](docs/roadmap.md)
 - Decision log: [docs/decisions.md](docs/decisions.md)
 
+## Section 7 (the classifier)
+
+Definitions: `config/section7.yaml`. Results: `results/s7/`.
+
+```
+uv run python -m hebloc.clf build          # verb table and feature vectors
+uv run python -m hebloc.clf train          # training and evaluation
+uv run python -m hebloc.clf binyan-check   # supplementary analysis of the binyan
+uv run python scripts/section7_figures.py  # figure and results by binyan
+uv run python -m hebloc.clf classify VERB --corpus mikra   # VERB: column `verb` of results/s7/verbs.csv
+```
+
 ## Setup
 
 Requires [uv](https://docs.astral.sh/uv/). Python 3.12 is pinned.
