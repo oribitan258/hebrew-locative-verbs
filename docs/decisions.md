@@ -3131,3 +3131,5 @@ Design: [m6_design.md](m6_design.md).
 - *AI disclosure* for §1 and §4 is handled in the final report.
 - *§1 sources:* Ori approved adding Doron & Dubnov (2017).
 - *§1.1:* Ori approved one content addition, the two central claims of the paper (pp. 1–10). No further additions.
+- *§4 approved (2026-12-03).* The dep share in Hazal is 4.9% everywhere (`deprel.csv`: 4.852%). The verb share in Haskala gets no
+  unsupported explanation; the recommendation on the Aramaic verses stays; 4.2.2 makes no causal claim about the period.
