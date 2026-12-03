@@ -12,7 +12,7 @@ only orders the approved work, names who hands what to whom, and says when the n
 > recorded in the repo (this file, `docs/decisions.md`, `docs/HANDOFF.md`, the protocol). Never rely on a plan file.
 
 **Current position (updated by Ori's `end-of-session`):**
-- **★ NEXT for Ori: plan §9, the final report, in Plan Mode (D-094).** Eligible in the next session. §8 is COMPLETE and pushed.
+- **★ NEXT for Ori: plan §10, the submission package, in Plan Mode (D-097). §1–§9 are complete.** The final report is approved and private (`data/submission/`, never in git).
 - §5: **P0** done and pushed (2026-11-21). **P1** = the D-062 fix, released as tag `s56-r1.2` (0396a2b, pushed
   2026-11-21).
   - **O1 done (2026-11-21):** job `noun-mikra-r2` frozen (979 lemmas; final sha256 `47dc464e…c064`; κ 0.907;

@@ -3256,3 +3256,50 @@ structure, the length and the stages). Ori's instructions, verbatim:
 
 - *Inputs:* the nine approved PDFs in `docs/report/` (chapters 1, 4, 5, 6, 7, 8; appendices of 5, 6, 7) and their text in `docs/report/source/`.
 - *Also in force:* the writing style (D-087), the open points in D-091 and D-093, and the submission package (D-084).
+
+### D-095 · §9, the final report: the approved plan; the AI disclosure stays open (2026-12-03) · accepted by Ori
+- *Scope.* One continuous report, as concise as project.pdf §9 allows, with a thorough language edit of all chapters (D-087). No finding or
+  reservation changes. All stages run in sequence; Ori approves the complete PDF at the end. No push; §10 stays closed.
+- *Structure.* 1 introduction (new), 2 literature review (the old chapter 1), 3 corpora and Dicta's analysis (new, short), 4–8 as in
+  project.pdf, 9 summary (new), one reference list, appendices. Of the 16 additional analyses of 4.2, eight stay in chapter 4 (4.2.1, 4.2.2,
+  4.2.3, 4.2.5, 4.2.6, 4.2.9, 4.2.13, 4.2.16) and eight move to an appendix. The cuts of the D-084 addendum apply.
+- *Files.* The report (private since D-097) and `scripts/final_report.py`. The approved chapters are unchanged.
+- **The AI disclosure is OPEN (Ori).** Ori asked the lecturer about the AI policy and how to state AI use. Until the answer: no existing
+  disclosure is deleted, no final wording is set, and the report is not delayed. Ori then decides, uniformly for the whole report.
+  Places (numbers of the approved chapters):
+  - *Preparing the work* (code, analyses, wording): only 8.6, kept word for word. Chapters 1, 4, 5, 6 and 7 have no such statement.
+  - *Part of the research method* (always kept): 5.3, 5.8 and the appendix of 5 (SILVER labels, noun-type list); 6.2.4, 6.5–6.7 and the appendix
+    of 6 (SILVER labels, checks of verb units); 7.6 (the 30 occurrences of זרע); Dicta's models in chapters 4, 7 and 8.
+
+### D-096 · The lecturer approved the use of AI; one disclosure for the whole report; the final corrections of §9 (2026-12-03) · accepted by Ori
+- *The lecturer's answer, as reported by Ori:* "כן לכל השאלות", to Ori's question about using AI for the code, the data analysis and the wording of
+  the report. No format for the disclosure was set. This closes the open disclosure point of D-095, and the report no longer keeps 8.6 word for word.
+- *The disclosure:* one short paragraph after chapter 9 covers the whole work and replaces 8.6 of the approved chapter 8, in the report only. It names
+  Claude Code and ChatGPT (its uses: as stated by Ori) and attributes no use and no approval to any team member. Every description of AI models that is
+  part of the research method stays.
+- *Final corrections (Ori approved everything else in the report):* 4.2.5 (subject first) softened; 4.2.8 (`dep` is not a measure of accuracy); 8.4.3 (the F1
+  gain is not attributed to one category); chapter 9 (automatic classification neither confirms nor refutes the paper's categories); the cover.
+- *ID numbers are private:* never in git. D-097 extends this to the whole report.
+- *Jurafsky & Martin:* cited as the third-edition draft with the official link and no date (Ori); closed. No push and no §10 without Ori's approval.
+
+### D-097 · §9 is closed; the final report is private; §10 is next (2026-12-03) · accepted by Ori
+- *Closed.* Ori gave the final approval of the report. No further change to its content or language.
+- **The unified report is never published, in any version, also not without ID numbers** (Ori). It stays on Ori's computer, in `data/submission/`:
+  `final_report.pdf` (the approved copy for submission, sha256 `ff1948d5…2d14`), `final_report.md` (its source) and `ids.json`.
+  - *Guards:* `.gitignore` (`data/` and the name `final_report*`), a test in `tests/test_repo_hygiene.py`, and a local `pre-push` hook on Ori's computer that
+    refuses the report and the ID numbers.
+  - The report was in three local commits that were never pushed. They were replaced by one commit without it. A backup of the three is in `data/backups/` (local).
+  - The separate chapters (`docs/report/chapter_*.pdf`) were published earlier with Ori's approval and are unchanged.
+- *Privacy check:* no ID number in any object of the repository, including the text inside the PDF files. The publication check found no corpus text
+  and no secret. Its one remaining finding, the local user path in this file, is already public (D-091, D-093).
+- **Next session = §10, the submission; not started.** It begins in **Plan Mode**: the package is planned exactly by project.pdf §10 and approved by Ori before
+  anything is built. Ori's instructions, verbatim:
+
+> בסשן הבא נתכנן את חבילת ההגשה הסופית בדיוק לפי הוראות המטלה: הדוח הפרטי המאושר, הנתונים הרלוונטיים והקוד הרלוונטי.
+>
+> חבילת ההגשה תהיה נפרדת, נקייה, מסודרת ותמציתית, ללא קובצי עבודה פנימיים, כפילויות, ניסויים שננטשו או תיעוד מיותר. יש לשמור על יכולת שחזור המחקר ועל הגילוי הנאות.
+>
+> אל תשנה או תמחק את המאגר המקורי.
+
+- *Also in force:* D-084 (the contents of the package) and D-034 / D-042 / D-083 (no corpus text or restricted data leaves the computer without Ori's decision). The package
+  holds the private report, so it is built outside git. D4 and the old EA stay paused.

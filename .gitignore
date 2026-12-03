@@ -69,3 +69,10 @@ QC_STOP.md
 /annotation/gold/mikra_paper_examples.csv
 # Withdrawn / unsent drafts (the A7 draft for Efrat was withdrawn by D-061)
 /docs/drafts/
+
+# The final report is private, in every version and format (D-097). It lives in /data/submission/.
+final_report*.pdf
+final_report*.md
+final_report*.docx
+final_report*.html
+final_report*.zip

@@ -92,3 +92,8 @@ def test_silver_private_material_is_ignored_and_approved_files_are_not():
 def test_no_silver_labels_or_transcripts_tracked():
     bad = [p for p in _tracked() if p.endswith(("_silver.csv", ".jsonl")) or "/silver/jobs/" in p or "silver-ws/" in p]
     assert not bad, f"private SILVER material tracked: {bad[:10]}"
+
+
+def test_final_report_not_tracked():
+    """The final report (names and ID numbers) is private, in every version (D-097)."""
+    assert not [p for p in _tracked() if re.search(r"final_report[^/]*\.(pdf|md|docx|html|zip)$", p)]

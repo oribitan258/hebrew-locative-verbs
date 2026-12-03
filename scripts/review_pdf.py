@@ -297,7 +297,7 @@ def check(pdf_path: Path, html: str) -> list[str]:
         text += page.get_text() + "\n"
     if any(f[1] == "n/a" or not f[0] for p in d for f in p.get_fonts()):
         problems.append("a font is not embedded")
-    raw = b""
+    raw = bytearray()
     for x in range(1, d.xref_length()):
         try:
             raw += d.xref_object(x).encode("utf-8", "replace")

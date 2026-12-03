@@ -1,8 +1,12 @@
-# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; ★ §1–§8 COMPLETE (D-093); NEXT = §9 (D-094); §10 closed; D4 / old EA paused
+# Session Handoff: stage 3 — §5 COMPLETE (D-081) and §6 COMPLETE (E-done 2026-12-01, PR #1 merged as `0c44175`); D-084: final submission package recorded, not started; ★ §1–§9 COMPLETE (D-097); NEXT = §10 in Plan Mode; D4 / old EA paused
 
 ## ★ CURRENT POSITION (read first; updated by every `end-of-session`)
 
-- **★ NEXT: `start` → plan §9 (the final report) in Plan Mode, by Ori's instructions in D-094.**
+- **★ NEXT SESSION = §10, the submission package, in Plan Mode (D-097). §1–§9 are complete.**
+  - Ori's instructions are in **D-097**, the contents of the package in **D-084**, the requirement in project.pdf §10: the report, the relevant data, the relevant code.
+  - First a plan for Ori's approval; nothing is built before it. The package is separate and outside git. The repository is not changed or deleted.
+  - The approved report: `data/submission/final_report.pdf` (private, never in git). Its source and the ID numbers are in the same folder.
+  - For Ori to decide in the plan: which data count as relevant (the results only, or also processed data), and how the package is handed in.
 - **The ordered workflow is [STAGES.md](STAGES.md).** Every session: `start` (STAGES.md §1) → one stage →
   `end-of-session` (STAGES.md §2: CONTINUE / SEND TO PARTNER / WAIT).
 - **2026-12-01: E-done DONE → ★ §6 COMPLETE** (D-083 addendum E-done).
@@ -35,8 +39,7 @@
   - **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE (D-091)**: approved by Ori and pushed (`main` only).
   - **★ 2026-12-03: §8 is COMPLETE (D-092, D-093)**: DictaBERT vectors in the §7 classifier; chapter `docs/report/chapter_8.pdf`, approved by Ori.
     Pushed with Ori's approval (`main` only; the two exceptions are in D-093).
-  - **NEXT SESSION = §9, the final report, not started.** Start in **Plan Mode** and follow Ori's instructions in **D-094**
-    (`docs/decisions.md`): first a plan for Ori's approval. §10 stays closed. D4 and the old EA stay paused.
+  - **★ 2026-12-03: §9 is COMPLETE (D-097).** D4 and the old EA stay paused.
 - **D-083 (2026-12-01; approved by Ori): how §6 ends.**
   - Efrat owns all of §6: the computations, statistics, tables, figures, analysis, the Hebrew chapter
     `docs/SECTION_6.md` (+ supplement) and its review PDFs, with the §5 conventions.
