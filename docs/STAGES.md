@@ -268,8 +268,10 @@ only orders the approved work, names who hands what to whom, and says when the n
     - **Final sync verified (2026-12-01):** Ori and Efrat both at `0ad9ea3` = `origin/main`, tracked trees clean, tags = remote, all four review PDFs present. D-083 item 8 is met; E-done is closed.
     - **D-084:** the final submission package (§9–§10) is a separate, clean, compact package built from the repo.
       It is recorded now and **not** started.
-    - **Next for Ori: §7 (the classifier), by the four stages of D-086** (stages 1–3 done; the chapter `docs/SECTION_7.md` waits for Ori's approval, then the push). §1, §8, §9 and §10
-      need Ori's opening. D4 and the old EA stay paused.
+    - **Next for Ori (2026-12-03): D-088 = language and academic editing of the written chapters of §1–§7**, one section
+      at a time, by the principles of D-087. Start by asking Ori for the §1 material and for Efrat's §2–§4 material.
+      The §7 chapter (`docs/SECTION_7.md`) is the style model; its approval and the push are still open.
+      §8, §9 and §10 stay closed. D4 and the old EA stay paused.
 - §6: **COMPLETE (2026-12-01, E-done; merge `0c44175`).** Earlier: Efrat has done EF, E3, E4, ES (parts 1 and 2), E5 and **E6** (deliveries 4–6 received 2026-11-24).
   **`s56-v1` is released (2026-11-28): her next stage is E7** (the §6 announcement), then E8–E12. **The Mikra audit draw was delivered (`data/outbox/ori-g6/`, M9),
   but EA is ON HOLD (D-076) until Ori decides after D2.** Her progress is in her `STATE.md`.

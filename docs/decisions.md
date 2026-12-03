@@ -3090,6 +3090,29 @@ Design: [m6_design.md](m6_design.md).
 
 ### D-087 · Writing principles for the whole final report (2026-12-03) · accepted by Ori
 - The principles are in `CLAUDE.md`, "Writing the report". They apply to every chapter when the report is assembled (§9),
-  including §5 and §6; their chapter files stay unchanged until then (D-084).
+  including §5 and §6; their chapter files stay unchanged until then (D-084). D-088: edited copies are made earlier.
 - First applied to the §7 chapter and its appendix: language and style only, no change to the research. One AI disclosure
   that was missing was added (the check of the 30 occurrences of זרע).
+
+### D-088 · Next stage: language and academic editing of the written chapters of §1–§7 (2026-12-03) · accepted by Ori
+- *Goal.* Every written deliverable required for §1–§7 is ready, uniform in style and approved by Ori.
+- *Per section:*
+  - **§1:** Ori brings the material already prepared (not in the repo yet).
+  - **§2–§4:** Ori brings Efrat's material (not in the repo yet). First check what project.pdf requires in the report,
+    then write accordingly.
+  - **§5–§6:** language editing of the existing chapters; no change to the research results.
+  - **§7:** the updated chapter is the model for the writing style. Ori's approval of the chapter itself and of the push
+    is still open.
+- *Style.* The principles of D-087 (`CLAUDE.md`, "Writing the report"). Remove mechanical wording and unneeded internal
+  documentation; keep all content, numbers, conclusions, accuracy and the required AI disclosure.
+- *Method.* One section at a time. A separate PDF for each section that project.pdf requires in the report, with an
+  appendix only if needed. No unnecessary chapters.
+- *What project.pdf §9 requires* (checked 2026-12-03): the research question; a literature review (§1); the §4
+  statistics **and their analysis**; the results and conclusions of §5–§8; a summary. §2 and §3 need no chapter of their
+  own; a short description of the corpora and of Dicta's analysis is enough (its place is decided in the session).
+- *Where.* All edited documents go in one central folder that Ori can pass to the team, who will merge the report.
+  Proposed: `docs/report/` (created when editing starts).
+- *D-084 is kept.* The original chapters, review PDFs and research artefacts of §5 and §6 stay unchanged: the edited
+  versions are new files in the central folder. The editorial cuts of the D-084 addendum still wait for the assembly (§9).
+- *Not now.* No editing or PDF before the next session. §8, §9 and §10 stay closed; D4 and the old EA stay paused; no push
+  without Ori's approval.

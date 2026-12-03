@@ -174,8 +174,12 @@ completeness. Local docs commit; no push, no tag.
     reproducibility kept). **Not started; no cleanup now.**
 - **2026-12-03: §7 (the classifier) IN PROGRESS. Ori approved the plan (D-086); the lecturer's answers are in D-085.**
   - Work by the four stages of D-086 and `config/section7.yaml`. Never assume an answer to an open question.
-  - Ori approves the results (stage 3), the chapter and any push (stage 4).
-  - §1, §8, §9 and §10 stay closed until Ori opens them. D4 and EA stay paused.
+  - Ori approved the results (stage 3). The chapter is written; its approval and any push (stage 4) are still open.
+- **2026-12-03: NEXT STAGE = language and academic editing of the written chapters of §1–§7 (D-088).**
+  - One section at a time, by "Writing the report" below; the §7 chapter is the style model.
+  - Ori brings the §1 material and Efrat's §2–§4 material. No research result changes.
+  - Edited versions are new files in one central folder; the original §5 / §6 files stay unchanged (D-084).
+  - §8, §9 and §10 stay closed until Ori opens them. D4 and EA stay paused.
 - **THE ORDERED WORKFLOW IS `docs/STAGES.md`** (both people, through §5 and §6 completion): every session starts with
   `start` (STAGES.md §1: sync, checks, the next eligible stage) and ends with `end-of-session` (STAGES.md §2: update
   the docs, then exactly one of CONTINUE / SEND TO PARTNER / WAIT). One stage per session. Plan files are not durable:
