@@ -1,0 +1,4 @@
+﻿new,reference,f1_new,f1_reference,difference,low,high,improvement,difference_haskala,difference_hazal,difference_medieval,difference_mikra,difference_modern
+bert_verb,word2vec,0.5361,0.3631,0.1730,0.0731,0.2704,True,0.2333,0.1049,0.1439,0.1483,0.2348
+bert_verb,own_morph,0.5361,0.4915,0.0446,-0.0489,0.1397,False,0.0734,0.0287,0.1099,-0.0113,0.0225
+bert_verb+own_morph,own_morph,0.5396,0.4915,0.0481,-0.0402,0.1363,False,0.0602,0.0593,0.0872,0.0006,0.0331
