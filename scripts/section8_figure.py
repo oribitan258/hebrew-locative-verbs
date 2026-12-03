@@ -15,9 +15,9 @@ from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[1] / "results" / "s8"
 CORPORA = {"mikra": "מקרא", "hazal": 'חז"ל', "medieval": "ימי הביניים", "haskala": "השכלה", "modern": "מודרנית"}
-ROWS = {"always_A": "בסיס: תמיד A", "frequency": "בסיס: שכיחות", "word2vec": "word2vec (פרק 7)",
-        "own_morph": "מורפולוגיה של הפועל (פרק 7)", "bert_context": "DictaBERT: המשפט, הפועל מוסתר",
-        "bert_verb": "DictaBERT: הפועל במשפט", "bert_verb+own_morph": "DictaBERT + מורפולוגיה של הפועל"}
+ROWS = {"always_A": "בסיס: תמיד A", "frequency": "בסיס: שכיחות", "word2vec": "word2vec",
+        "own_morph": "מורפולוגיה של הפועל עצמו", "bert_verb": "הפועל במשפט", "bert_context": "המשפט בלבד",
+        "bert_verb+own_morph": "שילוב: הפועל במשפט + מורפולוגיה"}
 
 
 def main() -> None:

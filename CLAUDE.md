@@ -5,7 +5,7 @@ Test Doron & Dubnov (2017) "Locative Alternation Preposition Identity" (verbs th
 Frame A [Locatum = direct object] and Frame B [Location = direct object] keep the same preposition:
 ב- for putting, מן/מ- for removal) on 5 Hebrew corpora, using Dicta's parser.
 
-**★ NEXT (2026-12-03): `start` → plan §8 with Ori (D-091). §1–§7 are complete; the history follows.**
+**★ NEXT: `start` → plan §9 (the final report) with Ori (D-093). §1–§8 are complete; the history follows.**
 
 **CURRENT SCOPE (2026-11-21): stage 3, Phase B + the AI-only SILVER workflow (D-061) RELEASED as R1.1 = tag `s56-r1.1`
 (G1 done: commits ebabdfc + 5341964, pushed). Efrat runs her silver steps (EFRAT_SECTION_6 §9.2 steps 4–9). Ori's
@@ -180,13 +180,10 @@ completeness. Local docs commit; no push, no tag.
   - Eight PDFs in `docs/report/` (chapters 1, 4, 5, 6, 7; appendices of 5, 6, 7); edited text in `docs/report/source/`.
   - The original §5 / §6 files stay unchanged (D-084). `docs/currentDOCfor1-4.docx` is never committed.
 - **★ 2026-12-03: §7 and the language editing of §1–§7 are COMPLETE** (D-091): approved by Ori and pushed (`main` only).
-- **NEXT SESSION = §8** (D-091; opened by Ori for the next session, not started):
-  - Begin with the §8 instructions in `project.pdf`, possible research directions and the lecturer's suggestion, which **Ori
-    brings at the start of the session**. Do not guess it.
-  - Work exactly as in §7: choose a direction → an ordered plan → staged execution → check the results → a Hebrew chapter.
-    Same research quality and writing style.
-  - At the end, the §8 PDF (and an appendix only if needed) joins `docs/report/`.
-  - §9 and §10 stay closed until Ori opens them. D4 and EA stay paused.
+- **★ 2026-12-03: §8 is COMPLETE (D-092, D-093)**: DictaBERT vectors in the §7 classifier; chapter `docs/report/chapter_8.pdf`, approved by Ori.
+  Committed locally; **not pushed** (the push needs Ori's approval and a hygiene exception for the PDF).
+- **NEXT SESSION = §9, the final report (D-093), not started.** Begin with the §9 instructions in `project.pdf` and the open points of
+  D-093; then a plan for Ori's approval. §10 stays closed. D4 and the old EA stay paused.
 - **THE ORDERED WORKFLOW IS `docs/STAGES.md`** (both people, through §5 and §6 completion): every session starts with
   `start` (STAGES.md §1: sync, checks, the next eligible stage) and ends with `end-of-session` (STAGES.md §2: update
   the docs, then exactly one of CONTINUE / SEND TO PARTNER / WAIT). One stage per session. Plan files are not durable:
@@ -241,7 +238,7 @@ completeness. Local docs commit; no push, no tag.
   **Since D-061** Claude Code makes all data labels as SILVER, under the protocol, in isolated workspaces, with the
   user's own Claude Code login. It never makes human gold, never labels at run time, and never changes a frozen
   silver job.
-- **Still roadmap-only** (`docs/roadmap.md`) until Ori explicitly opens them: §9, §10 and §4
+- **Still roadmap-only** (`docs/roadmap.md`) until Ori explicitly opens them: §10 and §4
   R7/Part B.
 
 - **New session? Type `start`** → `docs/STAGES.md` §1 (then `docs/HANDOFF.md` "Current position" for detail).
@@ -616,5 +613,5 @@ notebooks/     exploration only — never pipeline logic
   - then H1 (the historical corpora, centrally) → O4 (coverage) → ★ O5;
   - **CHECKPOINT 2** (G7, paused) = tag `s56-v1` for Efrat + the historical test-silver question only (D-079: no
     Ori/Adi split, no Adi workflow).
-  - §1 and §4–§7 are complete, §8 is next (D-091). Still closed until Ori opens them: §4 R7 extras (Part B), §9 report,
+  - §1 and §4–§8 are complete, §9 (the report) is next (D-093). Still closed until Ori opens them: §4 R7 extras (Part B),
     §10 submission.

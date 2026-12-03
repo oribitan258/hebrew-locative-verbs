@@ -3209,3 +3209,22 @@ Design: [m6_design.md](m6_design.md).
   (**Ori approves the chapter, and separately the push**).
 - *STOP* if the model does not load, the verb cannot be located, or a frozen file would change. Weak results are reported; they are never a
   reason to add models or change definitions. §1–§7 stay unchanged.
+
+### D-093 · §8 is closed; §9 is next (2026-12-03) · accepted by Ori
+- *Closed.* Ori approved the results and the chapter. The definitions of D-092 did not change after the results.
+  Files: `docs/report/chapter_8.pdf`, `docs/report/source/chapter_8.md` (the only source of the chapter), `results/s8/`,
+  `config/section8.yaml`, `hebloc.clf.{embed,section8}`, `scripts/section8_figure.py`. No appendix.
+- *Checks.* The model's sha256 values match. A rerun gives identical results, the §7 predictions are reproduced exactly, and 408 tests passed.
+- *Result* (mean macro-F1 over the five corpora):
+  - The verb in its sentence 0.54, word2vec 0.36, the verb's own morphology 0.49.
+  - Against word2vec the improvement is significant (+0.17; interval 0.07 to 0.27). It is not attributed to context alone: the
+    models also differ in architecture and training data.
+  - Against the verb's own morphology it is numerical only (+0.04; −0.05 to 0.14), also when the two are combined (+0.05; −0.04 to 0.14).
+  - On the 97 common verbs the advantage over morphology disappears (0.47 and 0.47). The sentence alone gives inconsistent results.
+- *Dropped:* 385 of 46,591 occurrences (0.8%), in texts longer than the model's 512 tokens.
+- *Push: NOT done, not approved.* Before it: `scripts/publication_hygiene.py` on the unpushed commits, and Ori's approval of the exception for
+  `docs/report/chapter_8.pdf` (`11bdd91fee`), as D-091 requires.
+- *Next session = §9, the final report; not started.* Begin with the §9 instructions in `project.pdf`, then a plan for Ori's approval.
+  Open points: those of D-091 (the AI disclosure for §1 and §4; the Jurafsky & Martin draft; page numbers), and a uniform AI disclosure:
+  8.6 names Claude Code for the code, the analyses and the text, and chapters 1–7 have no such statement. D-084 (the submission package) belongs to
+  §9–§10. §10 stays closed; D4 and the old EA stay paused.

@@ -20,7 +20,7 @@ Status: **living document.** Part 1 (M0–M6) is done; M7 review is pending.
       (G2), and follows the pre-registered rules of D-059 (addendum).
 - Efrat does no manual data work (D-061); her steps are EFRAT_SECTION_6 §9.2 as amended.
 - **No paid external API** (D-054).
-- **2026-12-03: §1–§7 are complete; §8 is next (D-091).** Still closed until Ori opens them: §9, §10 and §4 R7.
+- **2026-12-03: §1–§8 are complete; §9 is next (D-093).** Still closed until Ori opens them: §10 and §4 R7.
 
 Authoritative spec: `project.pdf` (Hebrew; local copy, not in git). Paper: Doron & Dubnov (2017), *The locative alternation
 in Biblical (and Modern) Hebrew*, `DoronDubnov_revised.pdf`.
@@ -62,8 +62,8 @@ Assignment stages (`project.pdf`):
 | §6 | Extend to all verbs in one corpus | **★ COMPLETE (2026-12-01, E-done; PR #1 squash-merged as `0c44175`):** [SECTION_6.md](SECTION_6.md) + [SECTION_6_SUPPLEMENT.md](SECTION_6_SUPPLEMENT.md), review PDFs in [pdf/](pdf/), results in `results/s6/` (Efrat; D-083 addendum E-done). History: **Handoff ready:** [EFRAT_SECTION_6.md](EFRAT_SECTION_6.md). Owner: Efrat; corpus = **Modern** (D-055). Her silver deliveries (E1–E6 + ES: Modern noun types, the sentence silver of both samples and the supplements, D-061) are **all received (deliveries 1–6, 2026-11-24)**; her §6 runs after R2 (`s56-v1`). **R2 released 2026-11-28 (G7, D-082):
 tag `s56-v1`; her next stage is E7.** Optional D3 task (2026-11-24): the Modern nouns-r3 list → `noun-modern-r3` (stage EN, M11) → noun types v2.1. **D-083 (2026-12-01): Efrat owns all of §6 (computations, analysis, the Hebrew chapter `docs/SECTION_6.md` + review PDFs); no intermediate deliveries; she stays at `s56-v1` until E11; E12 = one pull request from her fork after a private backup of the restricted data and a publication-hygiene PASS; E-done = Ori's light merge check, then the squash merge and the sync of both computers.** Stages: [STAGES.md](STAGES.md) §4 |
 | §7 | Classifiers (lexical, morphological, syntactic and word2vec features; 10-fold CV; Acc/P/R/F1) | **★ COMPLETE (2026-12-03, D-091):** [SECTION_7.md](SECTION_7.md) and its appendix. Features chosen inside every fold, everything rerun (D-090); approved and pushed |
-| §8 | LLM integration | **NEXT (D-091)**; not started (R7). It begins with the assignment's instructions and the lecturer's suggestion, which Ori brings. Policy (D-054): no paid external API without Ori's separate approval. Claude Code assists only human-reviewed steps of §5–§6, disclosed in the report |
-| §9 | Report | Partial: the §4 part (`stats_report.md` + draft `stats_analysis.md`), the §5 chapter ([SECTION_5.md](SECTION_5.md), COMPLETE) and the §6 chapter ([SECTION_6.md](SECTION_6.md), COMPLETE); integration and final formatting wait for Ori's opening (D-081, D-084). **The §1–§7 chapters are edited: [report/](report/) (D-089)** |
+| §8 | LLM integration | **★ COMPLETE (2026-12-03, D-092, D-093):** DictaBERT vectors in the §7 classifier; [chapter](report/source/chapter_8.md), results in `results/s8/`. Significantly better than word2vec; not shown to be better than the verb's own morphology |
+| §9 | Report | Partial: the §4 part (`stats_report.md` + draft `stats_analysis.md`), the §5 chapter ([SECTION_5.md](SECTION_5.md), COMPLETE) and the §6 chapter ([SECTION_6.md](SECTION_6.md), COMPLETE); integration and final formatting wait for Ori's opening (D-081, D-084). **The §1–§8 chapters are ready: [report/](report/) (D-089, D-093). §9 is next** |
 | §10 | Submission (report, data, code) | Not started. Code is in the public repo. **D-084 (2026-12-01):** the submission is a separate, clean, compact package built from the repo (report, research code, dependencies, cited results, reproduction instructions, AI disclosure; no internal workflow docs, abandoned experiments, temporary/duplicate files, prompts or agent logs). The editorial decisions for integrating §5 and §6 (main report / shared appendix / package / omitted) are in the D-084 addendum. Planned and built only when Ori opens §9–§10 |
 | §11 | Personal initiative | Ongoing. Examples: parser accuracy on all of Mikra vs BHSA; full provenance; exact-units merge |
 
@@ -183,7 +183,7 @@ Apply a minimum-frequency threshold and report which verbs it excludes.
 - Analysis: ablations, and whether the results depend on verb class or corpus. The dataset is small (~180 verbs), so report variance.
 
 ### R7 — LLM integration (§8)
-- *An early draft, not a plan (D-091): the direction is chosen with Ori at the start of §8.*
+- *An early draft, superseded: §8 was done as in D-092 and is COMPLETE (D-093).*
 - **Policy (D-054):** no paid external API without Ori's separate approval. Locally run models are a possible
   option, to be decided if §8 is opened.
 - Use DictaLM (or another LLM) as an *evaluated annotator*: Locatum/Location role labelling, frame judgments, and noun semantic classes.
