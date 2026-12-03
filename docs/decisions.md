@@ -3083,3 +3083,7 @@ Design: [m6_design.md](m6_design.md).
 - *Limits to report.* Few B verbs (10–21 per corpus). The labels describe Biblical Hebrew. Some occurrences are not the
   verb (זרע in Mikra: 7 of 30).
 - *Working principles (Ori):* `CLAUDE.md`, "Working with Ori".
+- *Addendum (2026-12-03).* Stages 1–3 done; Ori approved the results. Ori also approved one **supplementary analysis,
+  added after the results were known** (the binyan alone vs the verb's own morphology; `results/s7/binyan_check.csv`),
+  labelled as such in the chapter. Stage 4: `docs/SECTION_7.md`, its supplement and review PDFs are written and wait for
+  Ori's approval; no push before it.

@@ -104,6 +104,23 @@ def run() -> None:
         df.to_csv(dataset.RESULTS / file, index=False, encoding="utf-8-sig", lineterminator="\n", float_format="%.4f")
 
 
+def binyan_check() -> None:
+    """Supplementary analysis, added after the results were known (D-086 addendum): how much of ``own_morph`` is the
+    binyan? Same verbs, folds and classifier as ``run``."""
+    cfg, rows = dataset.config()["evaluation"], []
+    for corpus in CORPORA:
+        verbs = dataset.eligible(corpus)
+        y = verbs.label.to_numpy(dtype="U3")
+        fold = make_folds(y, verbs.root.to_numpy(), cfg["folds"], cfg["seed"])
+        own = pd.read_parquet(dataset.OUT / f"{corpus}.parquet").query("block == 'own_morph'")
+        binyan = own.feature.str.startswith("binyan=")
+        for name, part in (("binyan_only", own[binyan]), ("own_morph_without_binyan", own[~binyan])):
+            pred = held_out(features.matrix(part, list(verbs.verb), ["own_morph"]), fold, y[None])[0]
+            rows.append({"corpus": corpus, "vector": name, **scores(y, pred)})
+    pd.DataFrame(rows).to_csv(dataset.RESULTS / "binyan_check.csv", index=False, encoding="utf-8-sig",
+                              lineterminator="\n", float_format="%.4f")
+
+
 def classify(verb: str, corpus: str, vector: str) -> str:
     """The category of one verb, from a classifier trained on the verbs of all other roots."""
     verbs = dataset.eligible(corpus)

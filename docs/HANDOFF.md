@@ -29,7 +29,7 @@
 
     No cleanup now.
   - Known tool issues recorded, not fixed (STAGES §9 B9).
-  - **Next for Ori: §7 (the classifier), by the four stages of D-086** (stages 1–3 done 2026-12-03; Ori reviews the results before stage 4). §1, §8, §9 and §10
+  - **Next for Ori: §7 (the classifier), by the four stages of D-086** (stages 1–3 done; the chapter `docs/SECTION_7.md` waits for Ori's approval, then the push). §1, §8, §9 and §10
     stay closed until Ori opens them. D4 and the old EA stay paused.
 - **D-083 (2026-12-01; approved by Ori): how §6 ends.**
   - Efrat owns all of §6: the computations, statistics, tables, figures, analysis, the Hebrew chapter
