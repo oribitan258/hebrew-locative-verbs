@@ -98,22 +98,18 @@ def count_run(con: duckdb.DuckDBPyConnection, occurrences: str, tokens: str) -> 
     return pd.concat(parts, ignore_index=True)
 
 
-def blocks(con: duckdb.DuckDBPyConnection, verbs: pd.DataFrame, max_features: int) -> pd.DataFrame:
-    """Final blocks (block, feature, verb, share) from the counts in relation ``c`` (one or more parse runs).
-    ``verbs``: verb, binyan, occurrences. Labels are not used."""
-    con.register("verbs", verbs[["verb", "occurrences"]])
+def blocks(con: duckdb.DuckDBPyConnection, verbs: pd.DataFrame) -> duckdb.DuckDBPyRelation:
+    """All features (block, feature, verb, n, share) from the counts in relation ``c`` (one or more parse runs).
+    ``verbs``: verb, binyan, occurrences. The limit on their number is applied in training (``select``)."""
+    con.register("verbs", verbs[["verb", "binyan", "occurrences"]])
     sel = [f"SELECT family || '_w{k}' AS block, feature, verb, n FROM c WHERE block = 'w' AND dist <= {k}" for k in WINDOWS]
     sel += ["SELECT family || '_arc' AS block, feature, verb, n FROM c WHERE block = 'arc'",
             "SELECT family AS block, feature, verb, n FROM c WHERE block = 'own'"]
     sel += [f"SELECT 'path_{k}' AS block, feature, verb, n FROM c WHERE block = 'path' AND dist <= {k}" for k in PATHS]
-    out = con.execute(f"""
-        WITH s AS (SELECT block, feature, verb, sum(n) AS n FROM ({' UNION ALL '.join(sel)}) GROUP BY ALL),
-        f AS (SELECT block, feature, row_number() OVER (PARTITION BY block ORDER BY count(*) DESC, sum(n) DESC, feature) AS r
-              FROM s GROUP BY block, feature)
-        SELECT s.block, s.feature, s.verb, s.n / v.occurrences AS share
-        FROM s JOIN f USING (block, feature) JOIN verbs v USING (verb) WHERE f.r <= {int(max_features)}""").df()
-    binyan = pd.DataFrame({"block": "own_morph", "feature": "binyan=" + verbs.binyan, "verb": verbs.verb, "share": 1.0})
-    return pd.concat([out, binyan], ignore_index=True)
+    return con.sql(f"""
+        WITH s AS (SELECT block, feature, verb, sum(n)::BIGINT AS n FROM ({' UNION ALL '.join(sel)}) GROUP BY ALL)
+        SELECT s.block, s.feature, s.verb, s.n, s.n / v.occurrences AS share FROM s JOIN verbs v USING (verb)
+        UNION ALL SELECT 'own_morph', 'binyan=' || binyan, verb, occurrences, 1.0 FROM verbs""")
 
 
 def load_word2vec(words: set[str]) -> dict[str, np.ndarray]:
@@ -138,7 +134,7 @@ def word2vec_block(forms: pd.DataFrame, vectors: dict[str, np.ndarray]) -> pd.Da
     return pd.DataFrame(rows, columns=["block", "feature", "verb", "share"])
 
 
-def build(corpus: str) -> pd.DataFrame:
+def build(corpus: str) -> None:
     """Build and save all feature blocks of one corpus in ``data/clf/<corpus>.parquet``."""
     verbs, source, con = dataset.eligible(corpus), Source.repo(), duckdb.connect()
     con.register("eligible", verbs[["verb"]])
@@ -156,19 +152,35 @@ def build(corpus: str) -> pd.DataFrame:
     found = forms.groupby("verb")["n"].sum()
     if not (found.reindex(verbs.verb).to_numpy() == verbs.occurrences.to_numpy()).all():
         raise RuntimeError(f"{corpus}: some occurrences were not found in the parsed tokens")
-    out = pd.concat([blocks(con, verbs, dataset.config()["max_features"]),
-                     word2vec_block(forms, load_word2vec(set(forms.feature)))])
-    out = out.sort_values(["block", "feature", "verb"], ignore_index=True)
-    out.to_parquet(dataset.OUT / f"{corpus}.parquet", index=False)
+    con.register("w2v", word2vec_block(forms, load_word2vec(set(forms.feature))))
+    blocks(con, verbs).create_view("b")
+    con.execute(f"""COPY (SELECT * FROM b UNION ALL SELECT block, feature, verb, 1, share FROM w2v
+                          ORDER BY block, feature, verb) TO '{(dataset.OUT / f"{corpus}.parquet").as_posix()}' (FORMAT parquet)""")
     con.close()
     tmp.cleanup()
-    return out
 
 
-def matrix(features: pd.DataFrame, verbs: list[str], block_names: list[str]) -> np.ndarray:
-    """One row per verb. A missing feature is 0; a verb without a word2vec vector is NaN (filled during training)."""
+def select(path: Path, verbs: list[str], fold: np.ndarray) -> tuple[pd.DataFrame, dict[int, pd.MultiIndex]]:
+    """For every fold, the features of each block found with the most TRAINING verbs (at most ``max_features``).
+    Neither the labels nor the held-out verbs are used. Returns the rows of all chosen features, and the choice per fold."""
+    con, limit, chosen = duckdb.connect(), int(dataset.config()["max_features"]), {}
+    con.register("v", pd.DataFrame({"verb": verbs, "fold": fold}))
+    con.execute(f"CREATE TEMP TABLE p AS SELECT p.*, v.fold FROM read_parquet('{path.as_posix()}') p JOIN v USING (verb)")
+    con.execute("CREATE TEMP TABLE chosen (fold INTEGER, block VARCHAR, feature VARCHAR)")
+    for f in np.unique(fold):
+        con.execute(f"""INSERT INTO chosen SELECT {int(f)}, block, feature FROM p WHERE fold <> {int(f)} GROUP BY block, feature
+            QUALIFY row_number() OVER (PARTITION BY block ORDER BY count(*) DESC, sum(n) DESC, feature) <= {limit}""")
+        chosen[int(f)] = pd.MultiIndex.from_frame(con.execute("SELECT block, feature FROM chosen WHERE fold = ?", [int(f)]).df())
+    rows = con.execute("""SELECT block, feature, verb, share FROM p SEMI JOIN chosen USING (block, feature)
+                          ORDER BY block, feature, verb""").df()
+    con.close()
+    return rows, chosen
+
+
+def matrix(features: pd.DataFrame, verbs: list[str], block_names: list[str]) -> pd.DataFrame:
+    """One row per verb, one column per (block, feature). A missing feature is 0; a verb without a word2vec vector is NaN (filled during training)."""
     parts = []
     for b in block_names:
         m = features[features.block == b].pivot(index="verb", columns="feature", values="share").reindex(verbs)
-        parts.append((m if b == "word2vec" else m.fillna(0.0)).to_numpy(dtype=float))
-    return np.hstack(parts)
+        parts.append((m if b == "word2vec" else m.fillna(0.0)).astype(float))
+    return pd.concat(parts, axis=1, keys=block_names)

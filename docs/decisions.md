@@ -3137,3 +3137,20 @@ Design: [m6_design.md](m6_design.md).
   report copy spells the verb "היזה", as the text does; its data and the original figure are unchanged.
 - *§6 and its appendix approved (2026-12-03).* The path-verb reading in 6.6.2 is worded as an interpretation that was not checked
   directly; "no new verb" refers to the checked sample only. The recommendations in 6.8 stay as recommendations for later work.
+- *§7, its appendix and the uniformity edits approved for language and layout (2026-12-03).* Report copies: `docs/report/chapter_7*`.
+  The uniformity edits touch chapters 1, 4, 5 and 6 (notes, references, headings, spaces). The numbers of §7 then changed
+  slightly: D-090.
+
+### D-090 · §7: the 1,000 features are chosen inside every fold (2026-12-03) · decided by Claude Code at Ori's request
+- *Finding.* Ori asked whether the limit of 1,000 features per family and context was applied to the training data only. It was
+  not: it was applied once per corpus, over all verbs, before the folds. Labels were never used.
+- *Decision: correct and rerun*, not only disclose. Label-free screening before cross-validation is often accepted, but it can bias
+  the estimate (Moscovich & Rosset, arXiv 1901.08974). There are few verbs, some classifiers passed by 0.003, and a full rerun takes about
+  12 minutes.
+- *Change.* `hebloc.clf.features.select` chooses the features in every fold from the training verbs only, also in `classify`.
+  The limit and every other definition of `config/section7.yaml` are unchanged.
+- *Result.* The 10 vector types that the limit never reaches (part of speech, morphology, the verb's own morphology, word2vec) and
+  the binyan check are identical. Still 13 of 150 classifiers meet the conditions: "lemmas, window 2" in Modern no longer
+  does (F1 0.478 → 0.443), and "words, window 1" in Haskala now does, barely (0.462; chance 0.460). **The conclusions are unchanged.**
+- *Updated.* `results/s7/`, `docs/SECTION_7.md` and its supplement (with review PDFs), and the report copies. Local commit; the push waits
+  for Ori's final approval.

@@ -39,12 +39,13 @@ def classifier() -> LogisticRegression:
     return LogisticRegression(C=1.0, class_weight="balanced", max_iter=1000)
 
 
-def held_out(x: np.ndarray, fold: np.ndarray, labelings: np.ndarray) -> np.ndarray:
-    """Held-out predictions for each labeling (row) of the verbs."""
+def held_out(x: np.ndarray, fold: np.ndarray, labelings: np.ndarray, keep: dict[int, np.ndarray] | None = None) -> np.ndarray:
+    """Held-out predictions for each labeling (row) of the verbs. ``keep``: the columns chosen in each fold."""
     out = np.empty_like(labelings)
     for f in np.unique(fold):
         test = fold == f
-        z_train, z_test = prepare(x[~test], x[test])
+        xf = x if keep is None else x[:, keep[f]]
+        z_train, z_test = prepare(xf[~test], xf[test])
         for i, y in enumerate(labelings):
             out[i, test] = classifier().fit(z_train, y[~test]).predict(z_test)
     return out
@@ -67,13 +68,14 @@ def shuffled(y: np.ndarray, fold: np.ndarray, n: int, seed: int) -> np.ndarray:
     return out
 
 
-def evaluate(matrices: dict[str, np.ndarray], verbs: pd.DataFrame, jobs: int = -2) -> tuple[pd.DataFrame, pd.DataFrame]:
+def evaluate(matrices: dict[str, np.ndarray], verbs: pd.DataFrame, jobs: int = -2,
+             keep: dict[str, dict[int, np.ndarray]] | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Scores and held-out predictions of all classifiers and baselines on the same folds."""
     cfg = dataset.config()["evaluation"]
     y = verbs.label.to_numpy(dtype="U3")
     fold = make_folds(y, verbs.root.to_numpy(), cfg["folds"], cfg["seed"])
     labelings = np.vstack([y, shuffled(y, fold, cfg["label_shuffles"], cfg["seed"])])
-    preds = dict(zip(matrices, Parallel(n_jobs=jobs)(delayed(held_out)(x, fold, labelings) for x in matrices.values())))
+    preds = dict(zip(matrices, Parallel(n_jobs=jobs)(delayed(held_out)(x, fold, labelings, (keep or {}).get(v)) for v, x in matrices.items())))
     best = np.max([[scores(t, p)["f1"] for t, p in zip(labelings[1:], a[1:])] for a in preds.values()], axis=0)
     held = {"always_A": np.full(len(y), "A", dtype="U3"),
             "frequency": held_out(np.log(verbs.occurrences.to_numpy(float))[:, None], fold, y[None])[0]}
@@ -88,13 +90,15 @@ def evaluate(matrices: dict[str, np.ndarray], verbs: pd.DataFrame, jobs: int = -
 
 def run() -> None:
     """All corpora, on all their verbs and on the verbs common to the five."""
-    table, all_scores, all_preds = dataset.verb_table(), [], []
+    cfg, table, all_scores, all_preds = dataset.config()["evaluation"], dataset.verb_table(), [], []
     for corpus in CORPORA:
-        feats = pd.read_parquet(dataset.OUT / f"{corpus}.parquet")
         for name in ("all", "common"):
             verbs = table[(table.corpus == corpus) & (table.common | (name == "all"))].reset_index(drop=True)
+            fold = make_folds(verbs.label.to_numpy(dtype="U3"), verbs.root.to_numpy(), cfg["folds"], cfg["seed"])
+            feats, chosen = features.select(dataset.OUT / f"{corpus}.parquet", list(verbs.verb), fold)
             mats = {v: features.matrix(feats, list(verbs.verb), b) for v, b in features.vector_types().items()}
-            s, p = evaluate(mats, verbs)
+            keep = {v: {f: m.columns.isin(c) for f, c in chosen.items()} for v, m in mats.items()}
+            s, p = evaluate({v: m.to_numpy() for v, m in mats.items()}, verbs, keep=keep)
             all_scores.append(s.assign(verbs=name, corpus=corpus))
             all_preds.append(p.assign(verbs=name, corpus=corpus))
             print(corpus, name, len(verbs), flush=True)
@@ -112,10 +116,10 @@ def binyan_check() -> None:
         verbs = dataset.eligible(corpus)
         y = verbs.label.to_numpy(dtype="U3")
         fold = make_folds(y, verbs.root.to_numpy(), cfg["folds"], cfg["seed"])
-        own = pd.read_parquet(dataset.OUT / f"{corpus}.parquet").query("block == 'own_morph'")
+        own = pd.read_parquet(dataset.OUT / f"{corpus}.parquet", filters=[("block", "==", "own_morph")])
         binyan = own.feature.str.startswith("binyan=")
         for name, part in (("binyan_only", own[binyan]), ("own_morph_without_binyan", own[~binyan])):
-            pred = held_out(features.matrix(part, list(verbs.verb), ["own_morph"]), fold, y[None])[0]
+            pred = held_out(features.matrix(part, list(verbs.verb), ["own_morph"]).to_numpy(), fold, y[None])[0]
             rows.append({"corpus": corpus, "vector": name, **scores(y, pred)})
     pd.DataFrame(rows).to_csv(dataset.RESULTS / "binyan_check.csv", index=False, encoding="utf-8-sig",
                               lineterminator="\n", float_format="%.4f")
@@ -126,9 +130,10 @@ def classify(verb: str, corpus: str, vector: str) -> str:
     verbs = dataset.eligible(corpus)
     if verb not in set(verbs.verb):
         raise SystemExit(f"{verb}: no vectors in {corpus}. Known verbs: results/s7/verbs.csv")
-    x = features.matrix(pd.read_parquet(dataset.OUT / f"{corpus}.parquet"), list(verbs.verb),
-                        features.vector_types()[vector])
     this = (verbs.verb == verb).to_numpy()
     train = (verbs.root != verbs.root[this].item()).to_numpy()
+    feats, chosen = features.select(dataset.OUT / f"{corpus}.parquet", list(verbs.verb), train.astype(int))
+    m = features.matrix(feats, list(verbs.verb), features.vector_types()[vector])
+    x = m.loc[:, m.columns.isin(chosen[0])].to_numpy()       # chosen with fold 0 (this root) left out
     z_train, z = prepare(x[train], x[this])
     return str(classifier().fit(z_train, verbs.label[train]).predict(z)[0])

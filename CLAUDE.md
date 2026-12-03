@@ -172,13 +172,12 @@ completeness. Local docs commit; no push, no tag.
   - **D-084:** the final submission (§9–§10) = a separate, clean, compact package built from the repo (no internal
     workflow docs, abandoned experiments, temporary or duplicate files, prompts or agent logs; AI disclosure and
     reproducibility kept). **Not started; no cleanup now.**
-- **2026-12-03: §7 (the classifier) IN PROGRESS. Ori approved the plan (D-086); the lecturer's answers are in D-085.**
-  - Work by the four stages of D-086 and `config/section7.yaml`. Never assume an answer to an open question.
-  - Ori approved the results (stage 3). The chapter is written; its approval and any push (stage 4) are still open.
-- **2026-12-03: NEXT STAGE = language and academic editing of the written chapters of §1–§7 (D-088).**
-  - One section at a time, by "Writing the report" below; the §7 chapter is the style model.
-  - Ori brings the §1 material and Efrat's §2–§4 material. No research result changes.
-  - Edited versions are new files in one central folder; the original §5 / §6 files stay unchanged (D-084).
+- **2026-12-03: §7 (the classifier) is written** (plan D-086; the lecturer's answers D-085). Its features are now chosen inside every
+  fold, and everything was rerun (D-090); the conclusions are unchanged.
+- **2026-12-03: the language editing of §1–§7 is finished (D-088, D-089).**
+  - Eight PDFs in `docs/report/` (chapters 1, 4, 5, 6, 7; appendices of 5, 6, 7); edited text in `docs/report/source/`.
+  - The original §5 / §6 files stay unchanged (D-084). `docs/currentDOCfor1-4.docx` is never committed.
+  - **Open: Ori's final approval of the corrected §7, then the push.**
   - §8, §9 and §10 stay closed until Ori opens them. D4 and EA stay paused.
 - **THE ORDERED WORKFLOW IS `docs/STAGES.md`** (both people, through §5 and §6 completion): every session starts with
   `start` (STAGES.md §1: sync, checks, the next eligible stage) and ends with `end-of-session` (STAGES.md §2: update

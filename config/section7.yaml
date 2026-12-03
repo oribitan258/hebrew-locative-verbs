@@ -37,7 +37,8 @@ vectors:                        # 30 types = 30 classifiers per corpus
       - [pos, morph, syntax]
       - [lemma, pos, morph, syntax]
       - [lemma, pos, morph, syntax, own_morph, word2vec]
-max_features: 1000              # per family and context: the features found with the most verbs (labels are not used)
+max_features: 1000              # per family and context: the features found with the most training verbs, chosen again in
+                                # every fold (labels and held-out verbs are not used)
 
 word2vec:                       # Dicta, BEREL paper (arXiv 2208.01875, section 6); Rabbinic Hebrew, 100 dimensions
   file: data/external/word2vec_sefaria/vecs_Sefaria.txt

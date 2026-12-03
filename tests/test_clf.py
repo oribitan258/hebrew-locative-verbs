@@ -36,7 +36,7 @@ def shares():
     con.register("occurrences", pd.DataFrame({"verb": ["v", "v"], "sent_id": ["s1", "s2"], "piece_idx": [0, 0],
                                               "word_idx": [1, 0]}))
     con.register("c", features.count_run(con, "occurrences", "tokens"))
-    out = features.blocks(con, pd.DataFrame({"verb": ["v"], "binyan": ["Intensive"], "occurrences": [2]}), 1000)
+    out = features.blocks(con, pd.DataFrame({"verb": ["v"], "binyan": ["Intensive"], "occurrences": [2]})).df()
     return {b: dict(zip(g.feature, g.share)) for b, g in out.groupby("block")}
 
 
@@ -54,6 +54,17 @@ def test_arcs_syntax_and_paths(shares):
 
 def test_thirty_vector_types():
     assert len(features.vector_types()) == 30
+
+
+def test_features_are_chosen_from_the_training_verbs_only(tmp_path, monkeypatch):
+    cfg = dataset.config() | {"max_features": 1}
+    monkeypatch.setattr(dataset, "config", lambda: cfg)
+    rows = [("x", "a"), ("x", "b"), ("x", "c"), ("y", "d"), ("y", "e")]      # x: 3 verbs of fold 0 ; y: 2 verbs of fold 1
+    df = pd.DataFrame([{"block": "b", "feature": f, "verb": v, "n": 1, "share": 1.0} for f, v in rows])
+    df.to_parquet(tmp_path / "f.parquet", index=False)
+    feats, chosen = features.select(tmp_path / "f.parquet", list("abcde"), np.array([0, 0, 0, 1, 1]))
+    assert {f: c.tolist() for f, c in chosen.items()} == {0: [("b", "y")], 1: [("b", "x")]}
+    assert set(feats.feature) == {"x", "y"}
 
 
 def test_word2vec_is_weighted_by_frequency():
